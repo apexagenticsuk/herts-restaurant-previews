@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Valle D'Oro Restaurant — Italian cuisine &amp; Spanish tapas, Newbury</title>
+<meta name="description" content="Family-run restaurant at 29 Oxford Street, Newbury RG14 1JG, open since 1987.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,dl,dd{margin-top:0}
+.concept{font:500 12px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;text-align:center;padding:6px 12px;letter-spacing:.02em;background:rgba(0,0,0,.8);color:#f1f1f1}
+.socials{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.soc{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;text-decoration:none}
+.mbar{display:none}
+@media (max-width:760px){
+ .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:var(--bar-bg,#111);box-shadow:0 -4px 16px rgba(0,0,0,.25)}
+ .mbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;border-radius:var(--bar-r,8px);text-decoration:none;font-weight:700;font-size:16px}
+ .mbar .mc{background:var(--bar-call,#fff);color:var(--bar-call-t,#111)}
+ .mbar .mb{background:var(--bar-book,#e0b04a);color:var(--bar-book-t,#111)}
+ body{padding-bottom:78px}
+}
+
+:root{--bar-bg:#26301f;--bar-call:#f4ecd8;--bar-call-t:#26301f;--bar-book:#c9a24d;--bar-book-t:#26301f;--bar-r:2px}
+body{background:#f4ecd8;color:#2d2a22;font-family:'Karla',sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:'Italiana',serif;font-weight:400;line-height:1.05}
+.hd{text-align:center;padding:22px 16px 14px;border-bottom:1px solid #c9a24d;margin:0 14px}
+.hd .est{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#7a6a3a}
+.hd .nm{font-family:'Italiana',serif;font-size:clamp(34px,9vw,56px);letter-spacing:.06em;margin-top:4px}
+.hero{max-width:1140px;margin:0 auto;padding:34px 18px 0;display:grid;gap:26px;justify-items:center;text-align:center}
+.hero .arch{width:min(100%,420px);aspect-ratio:3/4;border-radius:999px 999px 8px 8px;overflow:hidden;border:1px solid #c9a24d;padding:8px;background:#f4ecd8}
+.hero .arch img{width:100%;height:100%;object-fit:cover;border-radius:999px 999px 4px 4px}
+.hero h1{font-size:clamp(40px,10vw,72px);margin:0 0 12px;color:#3f4a2e}
+.hero h1 span{display:block;font-family:'Karla',sans-serif;font-size:14px;letter-spacing:.32em;text-transform:uppercase;color:#9a3f2c;margin-top:12px}
+.hero p{max-width:30em;margin:0 auto 18px}
+.btn{display:inline-block;padding:12px 26px;border:1px solid #3f4a2e;text-decoration:none;letter-spacing:.14em;text-transform:uppercase;font-size:14px;font-weight:700;color:#3f4a2e}
+section{max-width:1140px;margin:0 auto;padding:64px 18px 0}
+.ttl{text-align:center;margin-bottom:26px}
+.ttl h2{font-size:clamp(36px,9vw,58px);margin:0;color:#3f4a2e}
+.ttl .rule{width:70px;height:1px;background:#c9a24d;margin:14px auto 0}
+.offer{background:#9a3f2c;color:#f9efd9;text-align:center;padding:22px 18px;margin-bottom:22px}
+.offer strong{font-family:'Italiana',serif;font-weight:400;font-size:clamp(32px,8vw,48px);display:block}
+.offer span{letter-spacing:.2em;text-transform:uppercase;font-size:12px}
+.menu{border:1px solid #c9a24d;padding:8px 20px;background:#faf5e8}
+.row{display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px dotted #b9a56e;font-size:18px}
+.row:last-child{border-bottom:0}
+.row .p{font-weight:700;color:#9a3f2c;white-space:nowrap}
+.note{font-size:14px;color:#6d6348;text-align:center;margin-top:12px}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:1140px;margin:56px auto 0;padding:0 18px}
+.pics img{width:100%;aspect-ratio:1/1;object-fit:cover;border:1px solid #c9a24d;padding:6px;background:#faf5e8}
+.info{display:grid;gap:18px;padding-bottom:60px}
+.box{text-align:center;padding:26px 18px;border-top:3px double #c9a24d;border-bottom:3px double #c9a24d}
+.box h3{font-size:32px;margin-bottom:10px;color:#3f4a2e}
+.box dl{margin:0;display:grid;gap:6px}
+.box dt{font-weight:700}
+.box dd{margin:0}
+.box a{color:#9a3f2c}
+footer{background:#26301f;color:#e6dcc0;text-align:center;padding:22px 16px;font-size:14px}
+@media(min-width:820px){.hero{grid-template-columns:1fr 1fr;text-align:left;align-items:center}.hero .arch{justify-self:end}.hero p{margin-left:0}.info{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="concept">Private design concept by Apex Agentics — not an official site</div>
+
+<header class="hd"><div class="est">Family-run · Open since 1987</div><div class="nm">Valle D'Oro</div></header>
+<div class="hero">
+ <div class="arch"><img src="https://images.unsplash.com/photo-1515443961218-a51367888e4b?w=1400&q=80&fm=jpg" alt="A pan of seafood paella" width="1400" height="1860"></div>
+ <div>
+  <h1>Valle D'Oro<span>Italian cuisine · Spanish tapas</span></h1>
+  <p>A family-run restaurant on Oxford Street, Newbury, open since 1987.</p>
+  <a class="btn" href="tel:0163547425">Call 01635 47425</a>
+ </div>
+</div>
+<section>
+ <div class="ttl"><h2>From the menu</h2><div class="rule"></div></div>
+ <div class="offer"><span>Special offer</span><strong>3 Tapas For £22.90</strong></div>
+ <div class="menu">
+  <div class="row"><span>Iced Melon</span><span class="p">£8.90</span></div>
+  <div class="row"><span>Home made liver paté</span><span class="p">£8.90</span></div>
+  <div class="row"><span>Prawn cocktail</span><span class="p">£9.90</span></div>
+  <div class="row"><span>Grilled sardines</span><span class="p">£9.90</span></div>
+  <div class="row"><span>Parma ham &amp; melon</span><span class="p">£10.90</span></div>
+ </div>
+ <p class="note">Prices from the menu on the restaurant's homepage.</p>
+</section>
+<div class="pics"><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1400&q=80&fm=jpg" alt="A plate of pasta" loading="lazy"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=1400&q=80&fm=jpg" alt="Glasses of red wine being raised" loading="lazy"></div>
+<section class="info">
+ <div class="box"><h3>Opening hours</h3><dl><dt>Monday – Friday</dt><dd>12pm – 2.30pm &amp; 6pm – 11pm</dd><dt>Saturday</dt><dd>6pm – 11pm</dd><dt>Sunday</dt><dd>12pm – 2.30pm &amp; 6pm – 10.30pm</dd></dl></div>
+ <div class="box"><h3>Find us</h3><p>29 Oxford Street<br>Newbury<br>Berkshire RG14 1JG</p></div>
+ <div class="box"><h3>Reservations</h3><p>To book a table, please call<br><a href="tel:0163547425">01635 47425</a></p></div>
+</section>
+<footer>Valle D'Oro Restaurant · 29 Oxford Street, Newbury RG14 1JG · 01635 47425</footer>
+<nav class="mbar" aria-label="Quick actions"><a class="mc" href="tel:0163547425"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.2 2.2z"/></svg> Call</a><a class="mb" href="tel:0163547425">Book</a></nav>
+</body>
+</html>
