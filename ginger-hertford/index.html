@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Ginger Bar &amp; Restaurant — Award-Winning Indian Dining, Hertford</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #141110;
+      --surface: #1e1917;
+      --surface-2: #28211e;
+      --ember: #d95d2b;
+      --ember-hover: #bf4d1f;
+      --gold: #e5a93c;
+      --ivory: #f4eee8;
+      --muted: #b6aaa0;
+      --line: rgba(255,255,255,0.09);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ivory);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    .concept-bar {
+      background: #0b0908; color: #bdb2a8; text-align: center;
+      font-size: 12px; padding: 7px 14px; border-bottom: 1px solid var(--line);
+    }
+    .concept-bar strong { color: #ffffff; }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(20,17,16,0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      max-width: 1120px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { text-decoration: none; color: var(--ivory); }
+    .brand-name {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.55rem; font-weight: 700; letter-spacing: 0.01em; display: block; line-height: 1;
+    }
+    .brand-name span { color: var(--ember); }
+    .brand-sub { font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); margin-top: 3px; display: block; }
+    .nav-links { display: none; gap: 24px; }
+    .nav-links a { color: var(--ivory); text-decoration: none; font-size: 0.9rem; font-weight: 500; opacity: 0.85; }
+    .nav-links a:hover { color: var(--gold); opacity: 1; }
+    .nav-actions { display: flex; gap: 8px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 11px 20px; border-radius: 10px; font-weight: 600; font-size: 0.9rem;
+      text-decoration: none; transition: all 0.2s ease; white-space: nowrap;
+    }
+    .btn-ember { background: var(--ember); color: #ffffff; }
+    .btn-ember:hover { background: var(--ember-hover); }
+    .btn-ghost { background: rgba(255,255,255,0.08); color: var(--ivory); border: 1px solid rgba(255,255,255,0.18); }
+    .btn-ghost:hover { background: rgba(255,255,255,0.15); }
+    .btn-sm { padding: 9px 14px; font-size: 0.82rem; }
+
+    /* Hero */
+    .hero { max-width: 1120px; margin: 0 auto; padding: 40px 20px 64px; display: grid; gap: 36px; align-items: center; }
+    .award-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(229,169,60,0.12); border: 1px solid rgba(229,169,60,0.35);
+      color: var(--gold); font-size: 12px; font-weight: 600; letter-spacing: 0.06em;
+      padding: 7px 14px; border-radius: 999px; margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(2.4rem, 6vw, 3.9rem); font-weight: 700; line-height: 1.08;
+      margin-bottom: 16px;
+    }
+    .hero h1 em { color: var(--ember); font-style: italic; font-weight: 500; }
+    .hero p { color: var(--muted); font-size: 1.02rem; max-width: 520px; margin-bottom: 28px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .hero-info {
+      display: flex; flex-wrap: wrap; gap: 22px; padding-top: 20px; border-top: 1px solid var(--line);
+      font-size: 0.88rem; color: var(--muted);
+    }
+    .hero-info strong { color: var(--ivory); display: block; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+    .hero-visual { position: relative; border-radius: 22px; overflow: hidden; aspect-ratio: 4/3; border: 1px solid var(--line); }
+    .hero-visual img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* Buffet Spotlight */
+    .buffet-wrap { padding: 0 20px 64px; }
+    .buffet {
+      max-width: 1120px; margin: 0 auto;
+      background: linear-gradient(135deg, #2b1d17 0%, #1d1614 100%);
+      border: 1px solid rgba(229,169,60,0.3); border-radius: 20px;
+      padding: 30px 26px; display: grid; gap: 20px; align-items: center;
+    }
+    .buffet-kicker { color: var(--gold); font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px; }
+    .buffet h2 { font-family: 'Fraunces', serif; font-size: clamp(1.7rem, 4vw, 2.3rem); margin-bottom: 8px; }
+    .buffet p { color: var(--muted); font-size: 0.96rem; }
+    .buffet-price {
+      background: rgba(255,255,255,0.05); border: 1px solid var(--line);
+      border-radius: 16px; padding: 20px 24px; text-align: center;
+    }
+    .buffet-price .num { font-family: 'Fraunces', serif; font-size: 2.3rem; font-weight: 700; color: var(--gold); line-height: 1; }
+    .buffet-price .sub { font-size: 0.85rem; color: var(--muted); margin-top: 6px; }
+
+    /* Ways to enjoy */
+    section { padding: 64px 20px; }
+    .container { max-width: 1120px; margin: 0 auto; }
+    .sec-head { margin-bottom: 32px; max-width: 600px; }
+    .kicker { color: var(--ember); font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 8px; }
+    .sec-head h2 { font-family: 'Fraunces', serif; font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1.12; margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); }
+
+    .cards-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+      overflow: hidden; display: flex; flex-direction: column;
+    }
+    .card img { width: 100%; height: 190px; object-fit: cover; display: block; }
+    .card-body { padding: 22px; flex: 1; display: flex; flex-direction: column; gap: 10px; }
+    .card h3 { font-family: 'Fraunces', serif; font-size: 1.35rem; color: var(--ivory); }
+    .card p { font-size: 0.92rem; color: var(--muted); flex: 1; }
+    .card a.link { color: var(--gold); font-weight: 600; font-size: 0.9rem; text-decoration: none; }
+    .card a.link:hover { text-decoration: underline; }
+
+    /* Visit */
+    .visit-grid { display: grid; gap: 20px; }
+    .box { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 26px; }
+    .box h3 { font-family: 'Fraunces', serif; font-size: 1.5rem; color: var(--gold); margin-bottom: 12px; }
+
+    footer { border-top: 1px solid var(--line); padding: 40px 20px 30px; background: #0e0c0b; }
+    .foot-inner {
+      max-width: 1120px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px;
+    }
+    .socials { display: flex; gap: 10px; }
+    .socials a {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: rgba(255,255,255,0.08); color: var(--ivory);
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .socials a:hover { background: var(--ember); }
+    .foot-legal {
+      max-width: 1120px; margin: 22px auto 0; padding-top: 16px; border-top: 1px solid var(--line);
+      font-size: 0.8rem; color: #8c8279; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    }
+
+    @media (min-width: 820px) {
+      .nav-links { display: flex; }
+      .hero { grid-template-columns: 1.05fr 0.95fr; padding: 60px 20px 72px; }
+      .buffet { grid-template-columns: 1.4fr 0.6fr; padding: 36px 40px; }
+      .visit-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by <strong>Apex Agentics</strong> — not an official site</div>
+
+  <header>
+    <div class="nav">
+      <a class="brand" href="#">
+        <span class="brand-name">Ginger<span>.</span></span>
+        <span class="brand-sub">Bar &amp; Restaurant · Hertford</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#buffet">Sunday Buffet</a>
+        <a href="#dining">Dine &amp; Takeaway</a>
+        <a href="#visit">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="tel:01992677170">01992 677170</a>
+        <a class="btn btn-ember btn-sm" href="https://www.chefonline.co.uk/ginger-bar-restaurant-hertford-stevenage-sg13/reservations" target="_blank" rel="noopener">Book Table</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="award-pill">★ ARTA 2024 Winner · Best Curry Chef in Herts</span>
+        <h1>Award-winning <em>Indian</em> dining in Hertford.</h1>
+        <p>Freshly prepared regional Indian cuisine, vibrant spices and warm hospitality on Hornsmill Road — whether you’re joining us for dinner, Sunday lunch buffet, or ordering takeaway across Hertford.</p>
+        <div class="hero-cta">
+          <a class="btn btn-ember" href="https://www.chefonline.co.uk/ginger-bar-restaurant-hertford-stevenage-sg13/reservations" target="_blank" rel="noopener">Reserve a Table</a>
+          <a class="btn btn-ghost" href="https://www.chefonline.co.uk/ginger-bar-restaurant-hertford-stevenage-sg13/menu" target="_blank" rel="noopener">Order Online</a>
+        </div>
+        <div class="hero-info">
+          <div><strong>Location</strong>86 Hornsmill Road, Hertford, SG13 8HJ</div>
+          <div><strong>Telephone</strong><a href="tel:01992677170" style="color:inherit;text-decoration:none;">01992 677170</a></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1600&q=80" alt="Rich Indian curries, naan and spices">
+      </div>
+    </section>
+
+    <div class="buffet-wrap" id="buffet">
+      <div class="buffet">
+        <div>
+          <div class="buffet-kicker">Weekend Favourite</div>
+          <h2>The Ginger Sunday Lunch Buffet</h2>
+          <p>Gather family and friends for our popular Sunday buffet — freshly cooked curries, tandoori favourites, rice and warm naan, served in a relaxed Hertford setting.</p>
+        </div>
+        <div class="buffet-price">
+          <div class="num">£17.95</div>
+          <div class="sub">Adults · Sunday Lunch</div>
+          <div style="margin-top:14px;">
+            <a class="btn btn-ember btn-sm" href="https://www.chefonline.co.uk/ginger-bar-restaurant-hertford-stevenage-sg13/reservations" target="_blank" rel="noopener">Book Sunday Table</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="dining" style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">Dine In · Collect · Delivery</div>
+          <h2>Freshly cooked to order, every evening.</h2>
+          <p>Crafted by Hertfordshire’s Best Curry Chef (ARTA 2024), our kitchen brings together timeless classics and house specialities without compromise.</p>
+        </div>
+        <div class="cards-3">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" alt="Warm evening restaurant dining room">
+            <div class="card-body">
+              <h3>Restaurant &amp; Bar</h3>
+              <p>Enjoy an intimate dinner for two or a lively celebration with drinks from our bar and attentive table service.</p>
+              <a class="link" href="https://www.chefonline.co.uk/ginger-bar-restaurant-hertford-stevenage-sg13/reservations" target="_blank" rel="noopener">Book a table &rarr;</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=1200&q=80" alt="Freshly prepared Indian dishes">
+            <div class="card-body">
+              <h3>Hertford Takeaway &amp; Delivery</h3>
+              <p>Order directly online for swift collection from Hornsmill Road or local home delivery across Hertford and nearby areas.</p>
+              <a class="link" href="https://www.chefonline.co.uk/ginger-bar-restaurant-hertford-stevenage-sg13/menu" target="_blank" rel="noopener">Browse full menu &rarr;</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body" style="justify-content:center;background:var(--surface-2);">
+              <span style="color:var(--gold);font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;">Food Hygiene &amp; Recognition</span>
+              <h3>Recognised Across Hertfordshire</h3>
+              <p>Proud winner at the Asian Restaurant and Takeaway Awards (ARTA) 2024 — thank you to our Hertford guests for your continued support.</p>
+              <a class="link" href="tel:01992677170">Call 01992 677170 &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">Visit Ginger</div>
+          <h2>Location &amp; Bookings</h2>
+        </div>
+        <div class="visit-grid">
+          <div class="box">
+            <h3>Find Us in Hertford</h3>
+            <p style="color:var(--muted);margin-bottom:14px;">86 Hornsmill Road, Hertford, Hertfordshire, SG13 8HJ</p>
+            <p style="margin-bottom:18px;"><strong>Direct Phone:</strong> <a href="tel:01992677170" style="color:var(--gold);font-weight:600;text-decoration:none;">01992 677170</a></p>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <a class="btn btn-ember" href="tel:01992677170">Call 01992 677170</a>
+              <a class="btn btn-ghost" href="https://www.chefonline.co.uk/ginger-bar-restaurant-hertford-stevenage-sg13/reservations" target="_blank" rel="noopener">Book Online</a>
+            </div>
+          </div>
+          <div class="box">
+            <h3>Evening &amp; Seasonal Hours</h3>
+            <p style="color:var(--muted);margin-bottom:14px;">Open evenings from 5:00 PM – 11:00 PM, plus our popular Sunday Lunch Buffet. Please call ahead for Christmas Day, Boxing Day and New Year’s Eve sittings.</p>
+            <a class="btn btn-ghost" href="https://www.chefonline.co.uk/ginger-bar-restaurant-hertford-stevenage-sg13/menu" target="_blank" rel="noopener">View Live Menu &amp; Ordering &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot-inner">
+      <div>
+        <div class="brand-name">Ginger<span>.</span></div>
+        <div style="font-size:0.85rem;color:var(--muted);margin-top:4px;">86 Hornsmill Road, Hertford, SG13 8HJ · 01992 677170</div>
+      </div>
+      <div class="socials" aria-label="Social media">
+        <a href="https://www.facebook.com/gingerrestaurant.co.uk" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.13 8.44 9.88v-6.99H7.9v-2.89h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.19 2.24.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.89h-2.34v6.99C18.34 21.13 22 16.99 22 12z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/ginger_bar_restaurant" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4 1.3-.1 1.6-.1 4.9-.1zm0 3.6a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zm0 10.2a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z"/></svg>
+        </a>
+        <a href="https://twitter.com/GingerBarSG13/" target="_blank" rel="noopener" aria-label="X (Twitter)">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.tripadvisor.com/Restaurant_Review-g186305-d8463205-Reviews-Ginger_Bar_Restaurant-Hertford_Hertfordshire_England.html" target="_blank" rel="noopener" aria-label="TripAdvisor">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 5C8.5 5 5.4 6.2 3 8.1L1 6.7c.7 1.3 1.2 2.7 1.3 4.2C2.1 11.6 2 12.3 2 13c0 3.3 2.7 6 6 6 1.7 0 3.2-.7 4-1.9.8 1.2 2.3 1.9 4 1.9 3.3 0 6-2.7 6-6 0-.7-.1-1.4-.3-2.1.1-1.5.6-2.9 1.3-4.2l-2 1.4C18.6 6.2 15.5 5 12 5zm-4 11.5c-1.9 0-3.5-1.6-3.5-3.5S6.1 9.5 8 9.5s3.5 1.6 3.5 3.5-1.6 3.5-3.5 3.5zm8 0c-1.9 0-3.5-1.6-3.5-3.5s1.6-3.5 3.5-3.5 3.5 1.6 3.5 3.5-1.6 3.5-3.5 3.5zM8 11a2 2 0 100 4 2 2 0 000-4zm8 0a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <span>© 2026 Ginger Bar Herts Ltd · Hertford</span>
+      <span>Design concept by Apex Agentics — not an official site</span>
+    </div>
+  </footer>
+</body>
+</html>
