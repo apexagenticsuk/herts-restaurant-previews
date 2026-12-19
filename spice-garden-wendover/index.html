@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Spice Garden in Wendover — fully licensed Indian restaurant and takeaway on Tring Road with free local delivery. Rated 4.6 stars.">
+  <title>Spice Garden | Indian Restaurant &amp; Takeaway in Wendover</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --forest: #173026;
+      --sage: #2e5243;
+      --sage-soft: #e6eee9;
+      --cream: #f8f5ee;
+      --brass: #b88435;
+      --ink: #1e2521;
+      --muted: #58665e;
+      --white: #ffffff;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    .concept-bar {
+      background: #0f2019;
+      color: #c8dcd1;
+      font-size: 12px;
+      text-align: center;
+      padding: 8px 16px;
+      letter-spacing: 0.02em;
+    }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(248, 245, 238, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(23, 48, 38, 0.1);
+    }
+    .nav-wrap {
+      max-width: 1140px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.65rem; font-weight: 700; color: var(--forest);
+      text-decoration: none; letter-spacing: 0.01em;
+    }
+    .brand span { color: var(--brass); font-style: italic; font-weight: 600; }
+    .nav-links { display: none; gap: 28px; list-style: none; }
+    .nav-links a {
+      text-decoration: none; color: var(--ink); font-size: 0.9rem; font-weight: 500;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--brass); }
+    .nav-cta {
+      background: var(--forest); color: var(--white);
+      text-decoration: none; font-size: 0.86rem; font-weight: 600;
+      padding: 10px 18px; border-radius: 999px; white-space: nowrap;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: var(--sage); }
+    @media (min-width: 768px) { .nav-links { display: flex; } }
+
+    .hero {
+      max-width: 1140px; margin: 0 auto; padding: 40px 20px 64px;
+      display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center;
+    }
+    @media (min-width: 900px) {
+      .hero { grid-template-columns: 1.05fr 0.95fr; padding: 64px 20px 88px; gap: 56px; }
+    }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--sage-soft); color: var(--forest);
+      font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 6px 14px; border-radius: 999px; margin-bottom: 18px;
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.5rem, 6vw, 4.1rem);
+      line-height: 1.06; font-weight: 700; color: var(--forest);
+      margin-bottom: 18px;
+    }
+    .hero p { color: var(--muted); font-size: 1.04rem; max-width: 520px; margin-bottom: 28px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .btn-primary {
+      background: var(--forest); color: var(--white); text-decoration: none;
+      padding: 14px 26px; border-radius: 10px; font-weight: 600; font-size: 0.95rem;
+      display: inline-flex; align-items: center; gap: 8px; border: none; cursor: pointer;
+    }
+    .btn-primary:hover { background: var(--sage); }
+    .btn-outline {
+      background: transparent; color: var(--forest); text-decoration: none;
+      padding: 14px 24px; border-radius: 10px; font-weight: 600; font-size: 0.95rem;
+      border: 1.5px solid var(--forest); display: inline-flex; align-items: center; gap: 8px;
+    }
+    .btn-outline:hover { background: var(--sage-soft); }
+    .trust-strip {
+      display: flex; flex-wrap: wrap; gap: 20px; padding-top: 20px;
+      border-top: 1px solid rgba(23, 48, 38, 0.12); font-size: 0.88rem; color: var(--muted);
+    }
+    .trust-strip strong { color: var(--forest); }
+    .hero-visual { position: relative; }
+    .hero-img {
+      width: 100%; height: 420px; object-fit: cover; border-radius: 22px;
+      box-shadow: 0 24px 60px rgba(23, 48, 38, 0.16); display: block;
+    }
+    @media (min-width: 900px) { .hero-img { height: 500px; } }
+    .hero-badge {
+      position: absolute; bottom: 18px; left: 18px; right: 18px;
+      background: rgba(23, 48, 38, 0.92); color: var(--white);
+      backdrop-filter: blur(8px); padding: 16px 20px; border-radius: 14px;
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    .hero-badge small { display: block; color: #b7d0c3; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; }
+    .hero-badge strong { font-size: 0.98rem; }
+
+    section { padding: 64px 20px; }
+    .container { max-width: 1140px; margin: 0 auto; }
+    .section-head { margin-bottom: 36px; max-width: 640px; }
+    .section-head .eyebrow {
+      font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--brass); margin-bottom: 8px;
+    }
+    .section-head h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2rem, 4vw, 2.8rem); color: var(--forest); line-height: 1.12;
+      margin-bottom: 10px;
+    }
+    .section-head p { color: var(--muted); }
+
+    .pillars { background: var(--forest); color: var(--white); }
+    .pillars .section-head h2 { color: var(--white); }
+    .pillars .section-head p { color: #bdd2c6; }
+    .tab-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+    .tab-btn {
+      background: rgba(255,255,255,0.08); color: #d8e6de; border: 1px solid rgba(255,255,255,0.16);
+      padding: 10px 18px; border-radius: 999px; font-size: 0.9rem; font-weight: 600; cursor: pointer;
+      transition: all 0.2s;
+    }
+    .tab-btn.active { background: var(--brass); color: #111; border-color: var(--brass); }
+    .tab-panel {
+      display: none; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 18px; padding: 28px;
+    }
+    .tab-panel.active { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center; }
+    @media (min-width: 768px) { .tab-panel.active { grid-template-columns: 1.1fr 0.9fr; } }
+    .tab-panel h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.85rem; margin-bottom: 10px; }
+    .tab-panel p { color: #cfe0d6; margin-bottom: 16px; }
+    .tab-panel ul { list-style: none; display: grid; gap: 8px; color: #e8f1ec; font-size: 0.95rem; }
+    .tab-panel li::before { content: "✦ "; color: var(--brass); }
+    .tab-panel img { width: 100%; height: 240px; object-fit: cover; border-radius: 14px; }
+
+    .info-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    @media (min-width: 768px) { .info-grid { grid-template-columns: repeat(3, 1fr); } }
+    .info-card {
+      background: var(--white); border: 1px solid rgba(23, 48, 38, 0.1);
+      border-radius: 16px; padding: 26px;
+    }
+    .info-card h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.5rem; color: var(--forest); margin-bottom: 12px;
+    }
+    .hours-list { list-style: none; display: grid; gap: 8px; font-size: 0.93rem; }
+    .hours-list li { display: flex; justify-content: space-between; gap: 12px; padding-bottom: 8px; border-bottom: 1px solid #eef1ee; }
+    .hours-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .phone-link {
+      display: block; color: var(--forest); font-weight: 700; font-size: 1.15rem;
+      text-decoration: none; margin-bottom: 6px;
+    }
+    .phone-link:hover { color: var(--brass); }
+
+    .booking-box {
+      background: var(--sage-soft); border-radius: 22px; padding: 36px 24px;
+      display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center;
+    }
+    @media (min-width: 820px) { .booking-box { grid-template-columns: 1.1fr 0.9fr; padding: 48px; } }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .form-grid input, .form-grid select {
+      width: 100%; padding: 12px 14px; border-radius: 10px;
+      border: 1px solid rgba(23, 48, 38, 0.2); background: var(--white);
+      font-family: inherit; font-size: 0.92rem;
+    }
+    .form-grid .full { grid-column: 1 / -1; }
+    #book-msg { font-size: 0.88rem; color: var(--forest); font-weight: 600; margin-top: 8px; min-height: 20px; }
+
+    footer {
+      background: #10211a; color: #b5cabf; padding: 40px 20px; font-size: 0.88rem;
+    }
+    .foot-wrap {
+      max-width: 1140px; margin: 0 auto; display: flex; flex-wrap: wrap;
+      justify-content: space-between; align-items: center; gap: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">Spice <span>Garden</span></a>
+      <ul class="nav-links">
+        <li><a href="#experience">Dining &amp; Takeaway</a></li>
+        <li><a href="#visit">Hours &amp; Location</a></li>
+        <li><a href="#book">Reserve</a></li>
+      </ul>
+      <a class="nav-cta" href="tel:01296620500">Call 01296 620 500</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div>
+        <div class="pill">Wendover, Buckinghamshire · Fully Licensed</div>
+        <h1>Authentic Indian dining &amp; takeaway in the heart of Wendover.</h1>
+        <p>Welcome to Spice Garden on Tring Road — a fully licensed neighbourhood Indian restaurant serving freshly prepared dishes for relaxed evening dining, collection, and free local delivery.</p>
+        <div class="cta-row">
+          <a class="btn-primary" href="#book">Book a Table</a>
+          <a class="btn-outline" href="tel:01296620500">Order Takeaway</a>
+        </div>
+        <div class="trust-strip">
+          <span><strong>4.6 ★</strong> (135 local reviews)</span>
+          <span><strong>Fully Licensed</strong> dining room</span>
+          <span><strong>Free Delivery</strong> for local orders</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-img" src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1400&q=80" alt="Freshly prepared Indian curries, rice and warm breads at Spice Garden">
+        <div class="hero-badge">
+          <div>
+            <small>Tonight's Service</small>
+            <strong>Open from 5:30pm (5:00pm Sun)</strong>
+          </div>
+          <a href="tel:01296620500" style="color:#f4d38c;font-weight:700;text-decoration:none;white-space:nowrap;">Call Now →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="pillars" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Indian Kitchen &amp; Hospitality</div>
+          <h2>Dine in, collect, or enjoy free local delivery</h2>
+          <p>Fresh Indian cooking made to order every evening — no confusing placeholders, just clear ways to dine with us.</p>
+        </div>
+        <div class="tab-bar" role="tablist">
+          <button class="tab-btn active" data-tab="dine" role="tab">Dine-In Restaurant</button>
+          <button class="tab-btn" data-tab="takeaway" role="tab">Takeaway &amp; Free Delivery</button>
+          <button class="tab-btn" data-tab="menus" role="tab">Our Indian Menu</button>
+        </div>
+
+        <div class="tab-panel active" id="tab-dine">
+          <div>
+            <h3>Warm, fully licensed evening dining</h3>
+            <p>Set on Tring Road in Wendover, our dining room welcomes couples, families, and group celebrations seven evenings a week.</p>
+            <ul>
+              <li>Fully licensed bar with beers, wines, and soft drinks</li>
+              <li>Open Monday to Sunday for evening service</li>
+              <li>Easy table reservations by phone or online request</li>
+            </ul>
+          </div>
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80" alt="Warm evening restaurant dining room">
+        </div>
+
+        <div class="tab-panel" id="tab-takeaway">
+          <div>
+            <h3>Hot takeaway &amp; free local delivery</h3>
+            <p>Enjoy Spice Garden at home. Call either of our Wendover lines to place your order for speedy collection or free local delivery.</p>
+            <ul>
+              <li>Two direct order lines: 01296 620 500 &amp; 01296 620 050</li>
+              <li>Free delivery across our local Wendover area</li>
+              <li>Freshly packed to stay piping hot until your table</li>
+            </ul>
+          </div>
+          <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=1400&q=80" alt="Indian curry bowls ready for serving">
+        </div>
+
+        <div class="tab-panel" id="tab-menus">
+          <div>
+            <h3>Our authentic Indian menu</h3>
+            <p>Your live Indian menu — starters, tandoori specialities, house curries, biryanis, sundries, and vegetarian favourites — slots straight in here in clean, mobile-friendly text so guests can browse on any phone without squinting at a PDF.</p>
+            <ul>
+              <li>Instant search &amp; allergen notes ready to add</li>
+              <li>Updated directly from Spice Garden's current menu sheet</li>
+              <li>Call 01296 620 500 for tonight's specials &amp; dietary options</li>
+            </ul>
+          </div>
+          <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=1400&q=80" alt="Spiced Indian dishes and accompaniments">
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Plan Your Visit</div>
+          <h2>Opening hours &amp; how to find us</h2>
+        </div>
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>Opening Hours</h3>
+            <ul class="hours-list">
+              <li><span>Mon – Thu</span><strong>5:30pm – 11:00pm</strong></li>
+              <li><span>Fri – Sat</span><strong>5:30pm – 11:30pm</strong></li>
+              <li><span>Sunday</span><strong>5:00pm – 11:00pm</strong></li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h3>Direct Phone Lines</h3>
+            <p style="color:var(--muted);font-size:0.9rem;margin-bottom:12px;">For table bookings, takeaway orders, and delivery queries:</p>
+            <a class="phone-link" href="tel:01296620500">01296 620 500</a>
+            <a class="phone-link" href="tel:01296620050">01296 620 050</a>
+          </div>
+          <div class="info-card">
+            <h3>Find Us in Wendover</h3>
+            <p style="color:var(--muted);margin-bottom:14px;"><strong>Spice Garden</strong><br>57 Tring Road<br>Wendover<br>HP22 6NU</p>
+            <a class="btn-outline" style="padding:10px 16px;font-size:0.86rem;" href="https://maps.google.com/?q=57+Tring+Road,+Wendover,+HP22+6NU" target="_blank" rel="noopener">Open in Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" style="padding-top:16px;">
+      <div class="container">
+        <div class="booking-box">
+          <div>
+            <div class="pill" style="background:var(--white);">Quick Table Enquiry</div>
+            <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.9rem,4vw,2.6rem);color:var(--forest);margin-bottom:10px;">Reserve your table in Wendover</h2>
+            <p style="color:var(--muted);">Prefer to speak directly? Call us on <strong>01296 620 500</strong> or send a quick table request below.</p>
+          </div>
+          <form class="form-grid" id="sg-form">
+            <input type="text" placeholder="Your name" required aria-label="Your name">
+            <input type="tel" placeholder="Phone number" required aria-label="Phone number">
+            <input type="date" required aria-label="Preferred date">
+            <select aria-label="Party size">
+              <option>2 Guests</option><option>4 Guests</option><option>6 Guests</option><option>8+ Guests</option>
+            </select>
+            <button class="btn-primary full" type="submit" style="justify-content:center;">Request Table</button>
+            <div id="book-msg" class="full" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot-wrap">
+      <div><strong>Spice Garden</strong> · 57 Tring Road, Wendover, HP22 6NU · Fully Licensed</div>
+      <div>© 2026 Spice Garden Wendover · Concept preview by Apex Agentics</div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+    document.getElementById('sg-form').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('book-msg').textContent = 'Demo preview: in the live site this sends your booking straight to Spice Garden (or call 01296 620 500).';
+    });
+  </script>
+</body>
+</html>

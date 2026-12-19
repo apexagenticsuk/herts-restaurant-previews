@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Dinnio Restaurant — Mediterranean &amp; Italian Kitchen in Hertford</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #1A1418;
+      --surface: #241C21;
+      --parchment: #FAF6F0;
+      --amber: #D9822B;
+      --amber-hi: #EE9B43;
+      --rose: #A64234;
+      --text: #F9F4ED;
+      --muted: #C6B9B2;
+      --line: rgba(249, 244, 237, 0.13);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: clip;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .concept-bar {
+      background: #120D10; color: #E2C5A5; text-align: center;
+      font-size: 0.74rem; padding: 0.45rem 1rem; border-bottom: 1px solid var(--line);
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 0 1.25rem; }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(26, 20, 24, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; min-height: 68px; gap: 1rem; }
+    .brand { font-family: 'Bodoni Moda', Georgia, serif; font-size: 1.65rem; font-weight: 700; letter-spacing: 0.06em; color: var(--text); }
+    .brand span { color: var(--amber); }
+    /* Streamlined 4-link nav replacing the bloated 20-link nav */
+    .nav-links { display: none; gap: 1.75rem; font-size: 0.92rem; color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--amber-hi); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem;
+      padding: 0.72rem 1.25rem; border-radius: 999px; font-weight: 600; font-size: 0.9rem;
+      border: 1px solid transparent; cursor: pointer;
+    }
+    .btn-amber { background: var(--amber); color: #1A1418; }
+    .btn-amber:hover { background: var(--amber-hi); }
+    .btn-outline { border-color: var(--line); color: var(--text); background: transparent; }
+    .btn-outline:hover { border-color: var(--amber); color: var(--amber-hi); }
+    .btn-sm { padding: 0.52rem 0.95rem; font-size: 0.84rem; }
+
+    .hero {
+      background:
+        linear-gradient(110deg, rgba(26,20,24,0.92) 0%, rgba(26,20,24,0.68) 60%, rgba(26,20,24,0.88) 100%),
+        url('https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      padding: 4.25rem 0 3.75rem;
+    }
+    .hero-inner { max-width: 650px; }
+    .kicker { color: var(--amber-hi); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 0.7rem; }
+    h1, h2, h3 { font-family: 'Bodoni Moda', Georgia, serif; margin: 0; line-height: 1.14; }
+    .hero h1 { font-size: clamp(2.35rem, 6vw, 3.85rem); margin-bottom: 1rem; }
+    .hero p { color: #E2D8D2; font-size: 1.05rem; margin: 0 0 1.65rem; }
+
+    section.pad { padding: 3.25rem 0; }
+    .section-head { margin-bottom: 1.65rem; }
+    .section-head h2 { font-size: clamp(1.9rem, 4.5vw, 2.65rem); margin-bottom: 0.45rem; }
+    .section-head p { color: var(--muted); margin: 0; }
+
+    .tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+    .tab {
+      background: var(--surface); border: 1px solid var(--line); color: var(--muted);
+      padding: 0.58rem 1.1rem; border-radius: 999px; font-family: inherit; font-weight: 600; cursor: pointer;
+    }
+    .tab.active { background: var(--amber); color: #1A1418; border-color: var(--amber); }
+    .menu-grid { display: none; grid-template-columns: 1fr; gap: 0.95rem; }
+    .menu-grid.active { display: grid; }
+    .dish {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+      padding: 1.2rem 1.3rem; display: flex; justify-content: space-between; gap: 1rem;
+    }
+    .dish h3 { font-size: 1.2rem; margin-bottom: 0.25rem; }
+    .dish p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+    .dish .price { font-weight: 700; color: var(--amber-hi); white-space: nowrap; }
+
+    .light-band { background: var(--parchment); color: #1F191C; }
+    .light-band .muted { color: #5C5056; }
+    .split { display: grid; grid-template-columns: 1fr; gap: 1.75rem; align-items: center; }
+    .split img { border-radius: 16px; width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+
+    .visit-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+    .visit-card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 1.65rem; }
+    .info { display: grid; gap: 0.85rem; margin-top: 1rem; color: var(--muted); font-size: 0.95rem; }
+    .info div { display: flex; gap: 0.7rem; align-items: flex-start; }
+    .info strong { color: var(--text); display: block; }
+    .socials { display: flex; gap: 0.6rem; margin-top: 1.2rem; }
+    .socials a {
+      width: 40px; height: 40px; border-radius: 999px; border: 1px solid var(--line);
+      display: inline-flex; align-items: center; justify-content: center; color: var(--amber-hi);
+    }
+    .socials a:hover { background: var(--amber); color: #1A1418; }
+    footer { border-top: 1px solid var(--line); padding: 2rem 0 2.5rem; text-align: center; color: var(--muted); font-size: 0.85rem; }
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .menu-grid { grid-template-columns: 1fr 1fr; }
+      .split { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+      .visit-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="brand">DINNIO<span>.</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#menu">Main Menu</a>
+        <a href="#about">Our Kitchen</a>
+        <a href="#visit">Hours</a>
+        <a href="#visit">Book</a>
+      </nav>
+      <div style="display:flex;gap:0.55rem;">
+        <a href="tel:01992677790" class="btn btn-outline btn-sm"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
+        <a href="#visit" class="btn btn-amber btn-sm">Book Table</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-inner">
+          <div class="kicker">12-16 Fore Street · Hertford · ★ 4.5 (182 Reviews)</div>
+          <h1>Contemporary Mediterranean &amp; Italian Kitchen</h1>
+          <p>Passionate cooking built on local ingredients, warm mosaic-lit evenings, and vibrant dishes designed to amaze your guests — loading instantly on any phone.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a href="#visit" class="btn btn-amber">Book a Table</a>
+            <a href="tel:01992677790" class="btn btn-outline"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01992 677790</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="pad">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">Mediterranean Main Menu</div>
+          <h2>Hot Mezes, Seafood &amp; Salads</h2>
+          <p>Clean, simple navigation with zero broken code or verification delays.</p>
+        </div>
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-d="hot">Hot Mezes</button>
+          <button class="tab" data-d="seafood">Seafood Starters</button>
+          <button class="tab" data-d="cold">Cold Mezes &amp; Salads</button>
+        </div>
+
+        <div class="menu-grid active" id="d-hot">
+          <div class="dish"><div><h3>Lahmacun / Turkish Pizza</h3><p>Crisp thin flatbread topped with minced lamb, tomatoes and herbs.</p></div><div class="price">£7.95</div></div>
+          <div class="dish"><div><h3>Dinnio Hummus</h3><p>House-prepared warm Mediterranean hummus.</p></div><div class="price">£7.95</div></div>
+          <div class="dish"><div><h3>Halloumi Cheese (V)</h3><p>Grilled Cyprus halloumi cheese served with fresh salad.</p></div><div class="price">£8.45</div></div>
+          <div class="dish"><div><h3>Grilled Spicy Sausage (Sucuk)</h3><p>Chargrilled spicy garlic Turkish beef sausage.</p></div><div class="price">£8.45</div></div>
+        </div>
+
+        <div class="menu-grid" id="d-seafood">
+          <div class="dish"><div><h3>Battered Squid — Calamari</h3><p>Crisp golden squid rings served hot.</p></div><div class="price">£10.45</div></div>
+          <div class="dish"><div><h3>King Prawn Tempura</h3><p>Lightly crisped king prawns served with dipping sauce.</p></div><div class="price">£11.45</div></div>
+          <div class="dish"><div><h3>Grilled Marinated Prawns</h3><p>Five chargrilled king prawns marinated in coriander, chilli and garlic on rocket with sweet chilli sauce.</p></div><div class="price">£12.45</div></div>
+        </div>
+
+        <div class="menu-grid" id="d-cold">
+          <div class="dish"><div><h3>Greek Salad (V)</h3><p>Fresh seasonal salad with feta, olives and Mediterranean dressing.</p></div><div class="price">£8.45</div></div>
+          <div class="dish"><div><h3>Full Mediterranean &amp; Italian Menus</h3><p>Seasonal set menus, Italian pasta dishes, grills and festive dining.</p></div><a href="#visit" class="btn btn-amber btn-sm">Reserve</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="pad light-band">
+      <div class="wrap split">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=80" alt="Mediterranean and Italian freshly cooked sharing dishes" />
+        <div>
+          <div class="kicker" style="color:var(--rose);">Good Food, Good Time</div>
+          <h2 style="font-size:clamp(1.9rem,4.5vw,2.6rem); margin-bottom:0.75rem;">Amaze Your Guests on Fore Street</h2>
+          <p class="muted" style="margin:0 0 1.25rem;">When you go out, you want a great atmosphere, generous Mediterranean and Italian cooking, and effortless booking. Join us seven days a week in Hertford town centre.</p>
+          <a href="#visit" class="btn btn-amber">Book Your Table</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="pad">
+      <div class="wrap visit-grid">
+        <div class="visit-card">
+          <div class="kicker">Location &amp; Hours</div>
+          <h2>12-16 Fore Street, Hertford</h2>
+          <div class="info">
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span><strong>Address</strong>12-16 Fore Street, Hertford, SG14 1BZ</span></div>
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span><strong>Telephone</strong><a href="tel:01992677790">01992 677790</a></span></div>
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span><strong>Opening Hours</strong>Mon–Thu: 12:00pm – 10:30pm<br/>Fri–Sat: 12:00pm – 11:00pm<br/>Sun: 12:00pm – 10:00pm</span></div>
+          </div>
+          <div class="socials" aria-label="Social media">
+            <a href="https://www.facebook.com/dinniorestaurant/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/></svg></a>
+            <a href="https://www.instagram.com/dinniorestaurant/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.22.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.05.41 2.22.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.22a3.7 3.7 0 0 1-.9 1.38 3.7 3.7 0 0 1-1.38.9c-.42.16-1.05.36-2.22.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.22-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.05-.41-2.22C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.22.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.05-.36 2.22-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.12 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.71 1.46 1.38 2.12a5.88 5.88 0 0 0 2.12 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.12-1.38 5.88 5.88 0 0 0 1.38-2.12c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.12A5.88 5.88 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
+          </div>
+        </div>
+        <div class="visit-card">
+          <div class="kicker">Reservations</div>
+          <h2>Reserve Without Delay</h2>
+          <p style="color:var(--muted); margin:0.65rem 0 1.25rem;">Call us on 01992 677790 or email our team directly to book lunch, dinner or celebratory group tables.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a href="tel:01992677790" class="btn btn-amber"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01992 677790</a>
+            <a href="mailto:info@dinnio.co.uk" class="btn btn-outline">Email info@dinnio.co.uk</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 Dinnio Restaurant, Hertford · Private design concept by Apex Agentics — not an official site.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.menu-grid').forEach(g => g.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('d-' + btn.dataset.d).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

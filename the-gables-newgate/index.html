@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>The Gables Restaurant — Newgate Street Village, Hertfordshire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F7F3EB;
+      --surface: #FFFFFF;
+      --forest: #1E3A2F;
+      --forest-dark: #142820;
+      --gold: #B8924A;
+      --ink: #1D231F;
+      --muted: #58615B;
+      --line: rgba(30, 58, 47, 0.13);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      margin: 0;
+      font-family: 'Lato', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: clip;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .concept-bar {
+      background: var(--forest-dark); color: #E4DFD3; text-align: center;
+      font-size: 0.74rem; padding: 0.45rem 1rem;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 0 1.25rem; }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(247, 243, 235, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; min-height: 68px; gap: 1rem; }
+    .brand { font-family: 'EB Garamond', Georgia, serif; font-size: 1.55rem; font-weight: 700; color: var(--forest); }
+    .nav-links { display: none; gap: 1.6rem; font-size: 0.92rem; color: var(--muted); font-weight: 700; }
+    .nav-links a:hover { color: var(--forest); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem;
+      padding: 0.72rem 1.25rem; border-radius: 6px; font-weight: 700; font-size: 0.9rem;
+      border: 1px solid transparent; cursor: pointer;
+    }
+    .btn-forest { background: var(--forest); color: #FFF; }
+    .btn-forest:hover { background: var(--forest-dark); }
+    .btn-gold { background: var(--gold); color: #FFF; }
+    .btn-gold:hover { background: #9F7C3B; }
+    .btn-sm { padding: 0.52rem 0.95rem; font-size: 0.84rem; }
+
+    .hero { padding: 2.5rem 0 3.25rem; }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; }
+    .kicker { color: var(--gold); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 0.65rem; }
+    h1, h2, h3 { font-family: 'EB Garamond', Georgia, serif; margin: 0; line-height: 1.15; }
+    .hero h1 { font-size: clamp(2.35rem, 6vw, 3.7rem); color: var(--forest); margin-bottom: 0.9rem; }
+    .hero p { color: var(--muted); font-size: 1.05rem; margin: 0 0 1.6rem; max-width: 52ch; }
+    .hero-photo { border-radius: 14px; overflow: hidden; aspect-ratio: 4/3; box-shadow: 0 18px 36px rgba(30,58,47,0.14); }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* Set Menu Spotlight (replaces annoying full-screen popup!) */
+    .set-band { background: var(--forest); color: #FFF; padding: 2.5rem 0; }
+    .set-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1.25rem; }
+    .set-card {
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(184,146,74,0.45);
+      border-radius: 12px; padding: 1.4rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    }
+    .set-card h3 { font-size: 1.4rem; color: #F7F3EB; margin-bottom: 0.2rem; }
+    .set-card p { margin: 0; color: #CFDAD4; font-size: 0.92rem; }
+    .set-price { font-family: 'EB Garamond', serif; font-size: 1.65rem; font-weight: 700; color: #E4C27D; white-space: nowrap; }
+
+    section.pad { padding: 3.25rem 0; }
+    .section-head { margin-bottom: 1.65rem; }
+    .section-head h2 { font-size: clamp(1.95rem, 4.5vw, 2.7rem); color: var(--forest); margin-bottom: 0.4rem; }
+    .section-head p { color: var(--muted); margin: 0; }
+
+    .tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+    .tab {
+      background: var(--surface); border: 1px solid var(--line); color: var(--muted);
+      padding: 0.55rem 1.1rem; border-radius: 6px; font-family: inherit; font-weight: 700; cursor: pointer;
+    }
+    .tab.active { background: var(--forest); color: #FFF; border-color: var(--forest); }
+    .alacarte { display: none; grid-template-columns: 1fr; gap: 0.95rem; }
+    .alacarte.active { display: grid; }
+    .plate {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+      padding: 1.15rem 1.3rem; display: flex; justify-content: space-between; gap: 1rem;
+    }
+    .plate h3 { font-size: 1.25rem; margin-bottom: 0.2rem; }
+    .plate p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+    .plate .price { font-weight: 700; color: var(--forest); white-space: nowrap; }
+
+    .visit-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.65rem; }
+    .info { display: grid; gap: 0.85rem; margin-top: 1rem; color: var(--muted); }
+    .info div { display: flex; gap: 0.7rem; align-items: flex-start; }
+    .info strong { color: var(--ink); display: block; }
+    .socials { display: flex; gap: 0.6rem; margin-top: 1.2rem; }
+    .socials a {
+      width: 40px; height: 40px; border-radius: 6px; background: var(--bg); border: 1px solid var(--line);
+      display: inline-flex; align-items: center; justify-content: center; color: var(--forest);
+    }
+    .socials a:hover { background: var(--forest); color: #FFF; }
+    footer { border-top: 1px solid var(--line); padding: 2rem 0 2.5rem; text-align: center; color: var(--muted); font-size: 0.86rem; }
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 2.75rem; }
+      .set-grid { grid-template-columns: 1fr 1fr; }
+      .alacarte { grid-template-columns: 1fr 1fr; }
+      .visit-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="brand">The Gables</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#set-menus">Set Menus</a>
+        <a href="#a-la-carte">À La Carte</a>
+        <a href="#visit">Reservations</a>
+      </nav>
+      <div style="display:flex;gap:0.55rem;">
+        <a href="tel:01707874000" class="btn btn-gold btn-sm"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
+        <a href="#visit" class="btn btn-forest btn-sm">Reserve</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="kicker">Newgate Street Village · ★ 4.7 (119 Reviews)</div>
+          <h1>Village Dining, Garden Tables &amp; Mediterranean Classics</h1>
+          <p>A cherished Hertfordshire village restaurant and social hub serving fresh fish, steaks, handmade pasta, set menus and private functions — with no pop-ups getting in the way.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a href="#visit" class="btn btn-forest">Book a Table</a>
+            <a href="tel:01707874000" class="btn btn-gold"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01707 874 000</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1400&q=80" alt="Country village restaurant garden dining atmosphere" />
+        </div>
+      </div>
+    </section>
+
+    <section id="set-menus" class="set-band">
+      <div class="wrap">
+        <div class="kicker" style="color:#E4C27D;">Seasonal Set Menus</div>
+        <h2 style="font-size:clamp(1.85rem,4.5vw,2.5rem); color:#FFF;">Lunch &amp; Midweek Dining</h2>
+        <div class="set-grid">
+          <div class="set-card">
+            <div><h3>Set Menu Lunch</h3><p>Served Friday &amp; Saturday lunchtime.</p></div>
+            <div class="set-price">£24.95 pp</div>
+          </div>
+          <div class="set-card">
+            <div><h3>Set Menu Evening</h3><p>Served Tuesday to Thursday evenings.</p></div>
+            <div class="set-price">£29.95 pp</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="a-la-carte" class="pad">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">À La Carte Menu</div>
+          <h2>Starters, Pasta, Steaks &amp; Fish</h2>
+          <p>Clear, consistent pricing across every dish.</p>
+        </div>
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-gb="starters">Starters</button>
+          <button class="tab" data-gb="pasta">Pasta &amp; Seafood</button>
+          <button class="tab" data-gb="events">Garden &amp; Private Functions</button>
+        </div>
+
+        <div class="alacarte active" id="gb-starters">
+          <div class="plate"><div><h3>Padron Peppers (V)</h3><p>Finished with Maldon sea salt and extra virgin olive oil.</p></div><div class="price">£7.90</div></div>
+          <div class="plate"><div><h3>Soup of the Week</h3><p>Freshly prepared seasonal soup served warm.</p></div><div class="price">£9.00</div></div>
+          <div class="plate"><div><h3>Whipped Feta (V)</h3><p>Baked beetroot, feta, toasted pine nuts and balsamic vinegar dressing.</p></div><div class="price">£12.50</div></div>
+          <div class="plate"><div><h3>Parma Ham &amp; Burrata</h3><p>Creamy burrata with Parma ham and honey dressing.</p></div><div class="price">£14.00</div></div>
+          <div class="plate"><div><h3>Tiger King Prawns</h3><p>Succulent tiger king prawns cooked to order.</p></div><div class="price">£14.50</div></div>
+        </div>
+
+        <div class="alacarte" id="gb-pasta">
+          <div class="plate"><div><h3>Rigatoni Arrabbiata (V)</h3><p>Classic spicy tomato sauce with al dente rigatoni.</p></div><div class="price">£19.00</div></div>
+          <div class="plate"><div><h3>Seafood Pasta</h3><p>Prawns, calamari, clams and mussels with garlic, chilli and shellfish sauce.</p></div><div class="price">£26.00</div></div>
+          <div class="plate"><div><h3>Grilled Jumbo King Prawns</h3><p>Black spaghetti with cherry tomatoes and spicy shellfish butter sauce.</p></div><div class="price">£28.00</div></div>
+        </div>
+
+        <div class="alacarte" id="gb-events">
+          <div class="plate"><div><h3>Garden Dining &amp; Social Hub</h3><p>Relax in our village garden for weekend lunches, evening drinks and summer gatherings.</p></div><a href="#visit" class="btn btn-forest btn-sm">Reserve</a></div>
+          <div class="plate"><div><h3>Private Functions &amp; Celebrations</h3><p>Tailored menus for birthdays, anniversaries and family occasions.</p></div><a href="tel:01707874000" class="btn btn-gold btn-sm">Enquire</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="pad" style="padding-top:1rem;">
+      <div class="wrap visit-grid">
+        <div class="card">
+          <div class="kicker">Find The Gables</div>
+          <h2>Newgate Street Village</h2>
+          <div class="info">
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span><strong>Address</strong>14-16 Newgate Street Village, Hertfordshire, SG13 8RA</span></div>
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span><strong>Telephone</strong><a href="tel:01707874000">01707 874 000</a></span></div>
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span><strong>Dining</strong>Tuesday to Saturday evenings, plus Friday &amp; Saturday lunches. Call 01707 874 000 to confirm seasonal hours.</span></div>
+          </div>
+          <div class="socials" aria-label="Social media">
+            <a href="https://www.facebook.com/gablesrestaurant" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/></svg></a>
+            <a href="https://instagram.com/gablesrestaurant" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.22.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.05.41 2.22.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.22a3.7 3.7 0 0 1-.9 1.38 3.7 3.7 0 0 1-1.38.9c-.42.16-1.05.36-2.22.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.22-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.05-.41-2.22C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.22.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.05-.36 2.22-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.12 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.71 1.46 1.38 2.12a5.88 5.88 0 0 0 2.12 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.12-1.38 5.88 5.88 0 0 0 1.38-2.12c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.12A5.88 5.88 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="kicker">Reservations</div>
+          <h2>Book Your Table</h2>
+          <p style="color:var(--muted); margin:0.65rem 0 1.25rem;">Call us directly or email our reservations desk for dining tables and private function enquiries.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a href="tel:01707874000" class="btn btn-forest"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01707 874 000</a>
+            <a href="mailto:bookings@gablesrestaurant.com" class="btn btn-gold">Email Bookings</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 The Gables Restaurant, Newgate Street Village · Private design concept by Apex Agentics — not an official site.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.alacarte').forEach(a => a.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('gb-' + btn.dataset.gb).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

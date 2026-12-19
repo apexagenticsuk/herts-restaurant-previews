@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Apex Agentics — Hertfordshire Restaurant Preview Concepts</title>
+  <title>Apex Agentics — Restaurant Website Preview Hub (38 Concepts)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -12,76 +12,68 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: #0d1014;
-      color: #edf0f4;
-      line-height: 1.6;
-      min-height: 100vh;
-      overflow-x: hidden;
+      background: #0d1014; color: #edf0f4; line-height: 1.55; min-height: 100vh; overflow-x: hidden;
     }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 48px 20px 80px; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 44px 20px 80px; }
     .eyebrow {
       display: inline-flex; align-items: center; gap: 8px;
       font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
       color: #8bb8ff; background: rgba(139,184,255,0.1); border: 1px solid rgba(139,184,255,0.22);
-      padding: 6px 14px; border-radius: 999px; margin-bottom: 20px;
+      padding: 6px 14px; border-radius: 999px; margin-bottom: 18px;
     }
     h1 {
       font-family: 'Instrument Serif', Georgia, serif;
-      font-size: clamp(2.2rem, 5vw, 3.6rem);
-      font-weight: 400; line-height: 1.1; letter-spacing: -0.01em;
-      margin-bottom: 14px;
+      font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 400; line-height: 1.08; margin-bottom: 12px;
     }
-    .lead { color: #9ba5b4; max-width: 680px; font-size: 1.02rem; margin-bottom: 36px; }
+    .lead { color: #9ba5b4; max-width: 720px; font-size: 1rem; margin-bottom: 28px; }
+    .controls {
+      display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between;
+      background: #141920; border: 1px solid rgba(255,255,255,0.08); border-radius: 14px;
+      padding: 14px 16px; margin-bottom: 28px;
+    }
+    .filter-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .filter-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #7f8b9c; margin-right: 4px; }
+    .fbtn {
+      background: rgba(255,255,255,0.05); color: #cfd7e3; border: 1px solid rgba(255,255,255,0.1);
+      padding: 7px 13px; border-radius: 999px; font-size: 12.5px; font-weight: 600; cursor: pointer;
+      transition: all 0.15s;
+    }
+    .fbtn.active { background: #8bb8ff; color: #0c1118; border-color: #8bb8ff; }
+    .count-bar { font-size: 13px; color: #9ba5b4; margin-bottom: 12px; }
     .section-label {
       font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
-      color: #9ba5b4; margin: 36px 0 16px; display: flex; align-items: center; gap: 10px;
+      color: #9ba5b4; margin: 32px 0 16px; display: flex; align-items: center; gap: 10px;
     }
-    .section-label::after {
-      content: ""; flex: 1; height: 1px; background: rgba(255,255,255,0.08);
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 20px;
-    }
+    .section-label::after { content: ""; flex: 1; height: 1px; background: rgba(255,255,255,0.08); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
     .card {
-      background: #151a21;
-      border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 16px;
-      padding: 24px;
-      display: flex; flex-direction: column; gap: 12px;
-      text-decoration: none; color: inherit;
-      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+      background: #151a21; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px;
+      padding: 20px 22px; display: flex; flex-direction: column; gap: 11px;
+      text-decoration: none; color: inherit; transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
     }
-    .card:hover {
-      transform: translateY(-3px);
-      border-color: rgba(139,184,255,0.4);
-      background: #1a2029;
-    }
-    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .card:hover { transform: translateY(-3px); border-color: rgba(139,184,255,0.42); background: #1a2029; }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .card h2 { font-size: 1.12rem; font-weight: 600; color: #ffffff; line-height: 1.28; }
     .town {
-      font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-      color: #a9b4c4; background: rgba(255,255,255,0.06); padding: 4px 10px; border-radius: 999px;
-      white-space: nowrap;
+      font-size: 11px; font-weight: 600; color: #a9b4c4; background: rgba(255,255,255,0.06);
+      padding: 4px 9px; border-radius: 999px; white-space: nowrap;
     }
-    .card h2 { font-size: 1.22rem; font-weight: 600; color: #ffffff; }
-    .cuisine { font-size: 0.88rem; color: #8bb8ff; font-weight: 500; }
+    .meta-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 0.86rem; }
+    .cuisine { color: #8bb8ff; font-weight: 500; }
+    .rating { color: #f6c478; font-weight: 600; white-space: nowrap; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
     .pecr {
-      display: inline-flex; align-items: center; gap: 6px; width: fit-content;
-      font-size: 11px; font-weight: 600; padding: 3px 10px; border-radius: 999px;
+      display: inline-flex; align-items: center; font-size: 11px; font-weight: 600;
+      padding: 3px 9px; border-radius: 999px;
     }
-    .pecr-ok {
-      color: #7ee2a8; background: rgba(46, 160, 97, 0.14); border: 1px solid rgba(126, 226, 168, 0.28);
-    }
-    .pecr-check {
-      color: #f6c478; background: rgba(230, 155, 55, 0.14); border: 1px solid rgba(246, 196, 120, 0.3);
-    }
-    .notes { font-size: 0.88rem; color: #9ba5b4; flex: 1; }
+    .pecr-ok { color: #7ee2a8; background: rgba(46, 160, 97, 0.14); border: 1px solid rgba(126, 226, 168, 0.28); }
+    .pecr-check { color: #f6c478; background: rgba(230, 155, 55, 0.14); border: 1px solid rgba(246, 196, 120, 0.3); }
+    .area-pill { font-size: 11px; color: #96a2b3; background: rgba(255,255,255,0.04); padding: 3px 8px; border-radius: 999px; }
     .cta {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: 0.88rem; font-weight: 600; color: #ffffff;
-      padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.07);
+      font-size: 0.86rem; font-weight: 600; color: #ffffff;
+      padding-top: 10px; margin-top: auto; border-top: 1px solid rgba(255,255,255,0.07);
     }
+    .hidden { display: none !important; }
     footer {
       margin-top: 56px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08);
       font-size: 0.84rem; color: #7b8696; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
@@ -91,150 +83,681 @@
 </head>
 <body>
   <div class="wrap">
-    <span class="eyebrow">Private Unlisted Previews · 13 Hertfordshire Concepts</span>
-    <h1>Apex Agentics — Restaurant Preview Concepts</h1>
-    <p class="lead">Bespoke, mobile-first sample front pages crafted for independent Hertfordshire restaurants. Every concept is unlisted, marked noindex, and built around verified restaurant details.</p>
+    <div class="eyebrow">Private Unlisted Preview Hub · noindex</div>
+    <h1>Restaurant Website Concepts</h1>
+    <p class="lead">38 bespoke, mobile-first sample front pages built by Apex Agentics Web — covering 31 Hertfordshire restaurants and 7 outer-ring restaurants expanding outward from St Albans. Every concept is unlisted and for private review only.</p>
 
-    <div class="section-label">Batch 1A · Confirmed Ltd Companies (5)</div>
-    <div class="grid">
-      <a class="card" href="./bar-meze/">
-        <div class="card-top">
-          <div><h2>Bar Mezé</h2><div class="cuisine">Greek Cypriot &amp; Mediterranean Meze</div></div>
-          <span class="town">St Albans</span>
-        </div>
-        <span class="pecr pecr-ok">Ltd Confirmed</span>
-        <p class="notes">Sunlit Aegean refresh: interactive on-page meze menu replacing PDF-only menus, clear hero Book &amp; Call buttons, 15% collection offer, and updated © 2026 footer.</p>
-        <span class="cta">Open concept preview &rarr;</span>
-      </a>
-
-      <a class="card" href="./la-cosa-nostra/">
-        <div class="card-top">
-          <div><h2>La Cosa Nostra</h2><div class="cuisine">Family-Run Italian Trattoria</div></div>
-          <span class="town">St Albans</span>
-        </div>
-        <span class="pecr pecr-ok">Ltd Confirmed</span>
-        <p class="notes">Classic warm Italian refresh: phone, hours &amp; address surfaced up front, tabbed mobile menu replacing PDFs, weekly offers spotlight, typos &amp; template links fixed.</p>
-        <span class="cta">Open concept preview &rarr;</span>
-      </a>
-
-      <a class="card" href="./ginger-hertford/">
-        <div class="card-top">
-          <div><h2>Ginger Bar &amp; Restaurant</h2><div class="cuisine">Award-Winning Indian Dining &amp; Bar</div></div>
-          <span class="town">Hertford</span>
-        </div>
-        <span class="pecr pecr-ok">Ltd Confirmed</span>
-        <p class="notes">Refined dark dining concept: removes stacked mobile pop-ups, fixes the broken US tel: link and "Hereford" typo, highlights ARTA 2024 win &amp; Sunday buffet cleanly.</p>
-        <span class="cta">Open concept preview &rarr;</span>
-      </a>
-
-      <a class="card" href="./terranova-wgc/">
-        <div class="card-top">
-          <div><h2>Terranova Italian</h2><div class="cuisine">Lakeside Italian Dining</div></div>
-          <span class="town">Welwyn Garden City</span>
-        </div>
-        <span class="pecr pecr-ok">Ltd Confirmed</span>
-        <p class="notes">Stanborough Park lakeside refresh: clear hero booking &amp; click-to-call buttons, tabbed menu replacing the endless homepage menu wall, and clean HTTPS links.</p>
-        <span class="cta">Open concept preview &rarr;</span>
-      </a>
-
-      <a class="card" href="./bosphorus-hitchin/">
-        <div class="card-top">
-          <div><h2>Bosphorus Restaurant</h2><div class="cuisine">Turkish Meze &amp; Charcoal Grill</div></div>
-          <span class="town">Hitchin</span>
-        </div>
-        <span class="pecr pecr-ok">Ltd Confirmed</span>
-        <p class="notes">Modern Ottoman grill concept: fixes 390px sideways scroll, corrects "Turskish / dinning / tradishional" typos, showcases set menus &amp; KuulSeats booking cleanly.</p>
-        <span class="cta">Open concept preview &rarr;</span>
-      </a>
+    <div class="controls">
+      <div class="filter-group" id="area-filters">
+        <span class="filter-label">Area</span>
+        <button class="fbtn active" data-area="all">All (38)</button>
+        <button class="fbtn" data-area="herts">Hertfordshire (31)</button>
+        <button class="fbtn" data-area="outer">Expanding from St Albans (7)</button>
+      </div>
+      <div class="filter-group" id="pecr-filters">
+        <span class="filter-label">PECR</span>
+        <button class="fbtn active" data-pecr="all">All</button>
+        <button class="fbtn" data-pecr="ltd">Ltd Confirmed (13)</button>
+        <button class="fbtn" data-pecr="check">Confirm Ltd First (25)</button>
+      </div>
     </div>
 
-    <div class="section-label">Batch 1B · PECR Verification Required Before Cold Email (8)</div>
-    <div class="grid">
-      <a class="card" href="./old-siam-hertford/">
+    <div class="count-bar" id="count-bar">Showing 38 of 38 concepts</div>
+
+    <div id="sec-herts">
+      <div class="section-label">Hertfordshire — 31 Concepts</div>
+      <div class="grid">
+      <a class="card" href="./bar-meze/" data-area="herts" data-pecr="ltd">
         <div class="card-top">
-          <div><h2>Old Siam</h2><div class="cuisine">Authentic Thai Restaurant</div></div>
+          <h2>Bar Mezé</h2>
+          <span class="town">St Albans</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Greek Cypriot / Meze</span>
+          <span class="rating">4.4 ★ (248)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-ok">Ltd Confirmed</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./la-cosa-nostra/" data-area="herts" data-pecr="ltd">
+        <div class="card-top">
+          <h2>La Cosa Nostra</h2>
+          <span class="town">St Albans</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Italian</span>
+          <span class="rating">4.6 ★ (114)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-ok">Ltd Confirmed</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./ginger-hertford/" data-area="herts" data-pecr="ltd">
+        <div class="card-top">
+          <h2>Ginger Bar & Restaurant</h2>
           <span class="town">Hertford</span>
         </div>
-        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
-        <p class="notes">Royal plum &amp; gold refresh: replaces 980px desktop-only layout and 2018–2020 stale PDF links with a mobile-first tabbed menu and instant click-to-call.</p>
-        <span class="cta">Open concept preview &rarr;</span>
-      </a>
-
-      <a class="card" href="./thai-cottage-berkhamsted/">
-        <div class="card-top">
-          <div><h2>Thai Cottage</h2><div class="cuisine">Authentic Thai Restaurant</div></div>
-          <span class="town">Berkhamsted</span>
+        <div class="meta-row">
+          <span class="cuisine">Indian</span>
+          <span class="rating">4.5 ★ (83)</span>
         </div>
-        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
-        <p class="notes">Botanical emerald &amp; saffron concept: mobile-first HTTPS layout replacing 980px plain HTTP pages, broken menu 404, and 2019–2020 seasonal notices.</p>
-        <span class="cta">Open concept preview &rarr;</span>
-      </a>
-
-      <a class="card" href="./lolivo-wheathampstead/">
-        <div class="card-top">
-          <div><h2>L'Olivo Ristorante Italiano</h2><div class="cuisine">Southern Italian (Campania / Amalfi)</div></div>
-          <span class="town">Wheathampstead</span>
+        <div class="badge-row">
+          <span class="pecr pecr-ok">Ltd Confirmed</span>
+          <span class="area-pill">Hertfordshire</span>
         </div>
-        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
-        <p class="notes">High-contrast Amalfi parchment editorial: replaces dark-on-dark contrast, plain HTTP, © 2020 footer and PDF menu with full 4-tab on-page pricing and tel: links.</p>
-        <span class="cta">Open concept preview &rarr;</span>
+        <div class="cta">Open Sample Front Page →</div>
       </a>
 
-      <a class="card" href="./olive-tree-berkhamsted/">
+      <a class="card" href="./terranova-wgc/" data-area="herts" data-pecr="ltd">
         <div class="card-top">
-          <div><h2>The Olive Tree</h2><div class="cuisine">Greek Taverna &amp; Meze</div></div>
-          <span class="town">Berkhamsted</span>
+          <h2>Terranova Italian</h2>
+          <span class="town">Welwyn Garden City</span>
         </div>
-        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
-        <p class="notes">Sunlit Kalamata taverna refresh: clears the full-screen expired Christmas pop-up, updates © 2022 footer, adds click-to-call and interactive midweek meze tabs.</p>
-        <span class="cta">Open concept preview &rarr;</span>
-      </a>
-
-      <a class="card" href="./sarakh-harpenden/">
-        <div class="card-top">
-          <div><h2>Sarakh – The Roadside Indian</h2><div class="cuisine">Indian Street Food &amp; Tandoor</div></div>
-          <span class="town">Harpenden</span>
+        <div class="meta-row">
+          <span class="cuisine">Italian</span>
+          <span class="rating">4.4 ★ (114)</span>
         </div>
-        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
-        <p class="notes">Peacock-teal &amp; brass roadside concept: replaces 2017 WordPress 4.9.1 &amp; giant announcement pop-up with hours, ordering, Travellers' Choice awards and 4-tab menu.</p>
-        <span class="cta">Open concept preview &rarr;</span>
-      </a>
-
-      <a class="card" href="./namaste-watford/">
-        <div class="card-top">
-          <div><h2>Namaste Watford</h2><div class="cuisine">Indian Restaurant &amp; Bar</div></div>
-          <span class="town">Watford</span>
+        <div class="badge-row">
+          <span class="pecr pecr-ok">Ltd Confirmed</span>
+          <span class="area-pill">Hertfordshire</span>
         </div>
-        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
-        <p class="notes">Obsidian &amp; saffron lounge concept: removes the 1093-partner cookie wall and 5.7 MB image PDF, unifies booking, and fixes the "restaurat" parking typo.</p>
-        <span class="cta">Open concept preview &rarr;</span>
+        <div class="cta">Open Sample Front Page →</div>
       </a>
 
-      <a class="card" href="./dalchini-hemel/">
+      <a class="card" href="./bosphorus-hitchin/" data-area="herts" data-pecr="ltd">
         <div class="card-top">
-          <div><h2>Dalchini</h2><div class="cuisine">Old Town Indian Restaurant</div></div>
-          <span class="town">Hemel Hempstead</span>
-        </div>
-        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
-        <p class="notes">Warm cinnamon Old Town concept: fixes the overlapping mobile slideshow, showcases the £16.95 Sun–Thu Banquet Night, and replaces the 2023 menu PDF.</p>
-        <span class="cta">Open concept preview &rarr;</span>
-      </a>
-
-      <a class="card" href="./mevan-hitchin/">
-        <div class="card-top">
-          <div><h2>Mevan Restaurant &amp; Bar</h2><div class="cuisine">Turkish Charcoal Grill &amp; Cocktails</div></div>
+          <h2>Bosphorus Restaurant</h2>
           <span class="town">Hitchin</span>
         </div>
-        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
-        <p class="notes">Nocturnal onyx &amp; gold concept: removes the stray hero "a", template junk ("DOWNLOAD FOR DOWNLOAD FOR"), typos ("Adress", "DESSERTMENU"), and © Pro Web Design LTD footer.</p>
-        <span class="cta">Open concept preview &rarr;</span>
+        <div class="meta-row">
+          <span class="cuisine">Turkish Meze & Grill</span>
+          <span class="rating">4.3 ★ (129)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-ok">Ltd Confirmed</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
       </a>
+
+      <a class="card" href="./isot-radlett/" data-area="herts" data-pecr="ltd">
+        <div class="card-top">
+          <h2>Isot Mediterranean Kurdish Restaurant</h2>
+          <span class="town">Radlett</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Mediterranean / Turkish / Kurdish</span>
+          <span class="rating">4.9 ★ (126)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-ok">Ltd Confirmed</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./marmaris-hemel/" data-area="herts" data-pecr="ltd">
+        <div class="card-top">
+          <h2>Marmaris Turkish Restaurant</h2>
+          <span class="town">Hemel Hempstead</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Turkish Meze & Grill</span>
+          <span class="rating">4.3 ★ (171)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-ok">Ltd Confirmed</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./saffron-hemel/" data-area="herts" data-pecr="ltd">
+        <div class="card-top">
+          <h2>Saffron Indian Restaurant</h2>
+          <span class="town">Hemel Hempstead</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Indian</span>
+          <span class="rating">4.5 ★ (174)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-ok">Ltd Confirmed</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./raj-garden-bushey/" data-area="herts" data-pecr="ltd">
+        <div class="card-top">
+          <h2>Raj Garden</h2>
+          <span class="town">Bushey</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Indian</span>
+          <span class="rating">4.6 ★ (164)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-ok">Ltd Confirmed</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./sfizio-ware/" data-area="herts" data-pecr="ltd">
+        <div class="card-top">
+          <h2>Sfizio</h2>
+          <span class="town">Ware</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Italian</span>
+          <span class="rating">4.4 ★ (70)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-ok">Ltd Confirmed</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./indian-sizzler-watford/" data-area="herts" data-pecr="ltd">
+        <div class="card-top">
+          <h2>Indian Sizzler</h2>
+          <span class="town">Watford</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Indian Buffet & À La Carte</span>
+          <span class="rating">4.4 ★ (407)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-ok">Ltd Confirmed</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./the-mexican-ware/" data-area="herts" data-pecr="ltd">
+        <div class="card-top">
+          <h2>The Mexican</h2>
+          <span class="town">Ware</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Mexican</span>
+          <span class="rating">4.4 ★ (158)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-ok">Ltd Confirmed</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./bua-thai-st-albans/" data-area="herts" data-pecr="ltd">
+        <div class="card-top">
+          <h2>Bua Thai Restaurant</h2>
+          <span class="town">St Albans</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Thai</span>
+          <span class="rating">4.5 ★ (90)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-ok">Ltd Confirmed</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./old-siam-hertford/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>Old Siam</h2>
+          <span class="town">Hertford</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Thai</span>
+          <span class="rating">4.7 ★ (122)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./thai-cottage-berkhamsted/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>Thai Cottage</h2>
+          <span class="town">Berkhamsted</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Thai</span>
+          <span class="rating">4.5 ★ (120)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./lolivo-wheathampstead/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>L'Olivo Ristorante Italiano</h2>
+          <span class="town">Wheathampstead</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Southern Italian</span>
+          <span class="rating">4.8 ★ (118)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./olive-tree-berkhamsted/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>The Olive Tree</h2>
+          <span class="town">Berkhamsted</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Greek Taverna</span>
+          <span class="rating">4.5 ★ (215)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./sarakh-harpenden/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>Sarakh – The Roadside Indian</h2>
+          <span class="town">Harpenden</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Indian</span>
+          <span class="rating">4.6 ★ (156)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./namaste-watford/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>Namaste Watford</h2>
+          <span class="town">Watford</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Indian</span>
+          <span class="rating">4.8 ★ (290)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./dalchini-hemel/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>Dalchini</h2>
+          <span class="town">Hemel Hempstead</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Indian</span>
+          <span class="rating">4.8 ★ (235)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./mevan-hitchin/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>Mevan Restaurant & Bar</h2>
+          <span class="town">Hitchin</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Turkish</span>
+          <span class="rating">4.6 ★ (112)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./aspava-st-albans/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>Aspava Restaurant</h2>
+          <span class="town">St Albans</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Turkish</span>
+          <span class="rating">4.3 ★ (189)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./havin-st-albans/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>Havin Turkish Kitchen</h2>
+          <span class="town">St Albans</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Turkish / Mediterranean</span>
+          <span class="rating">4.6 ★ (216)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./ibos-hitchin/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>IBO'S Bar & Restaurant</h2>
+          <span class="town">Hitchin</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Mediterranean & Cocktail Lounge</span>
+          <span class="rating">4.7 ★ (174)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./village-taverna-ware/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>The Village Taverna</h2>
+          <span class="town">Ware</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Greek</span>
+          <span class="rating">4.6 ★ (239)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./el-bar-de-tapas-stevenage/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>El bar de tapas</h2>
+          <span class="town">Stevenage</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Spanish Tapas</span>
+          <span class="rating">4.8 ★ (580)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./the-arch-borehamwood/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>The Arch Restaurant</h2>
+          <span class="town">Borehamwood</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Turkish Meze & Mangal</span>
+          <span class="rating">4.5 ★ (146)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./oishii-hertford/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>Oishii by Elle</h2>
+          <span class="town">Hertford</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Japanese</span>
+          <span class="rating">4.3 ★ (144)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./tarla-stevenage/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>Tarla Restaurant</h2>
+          <span class="town">Stevenage</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Turkish Meze & Grill</span>
+          <span class="rating">4.8 ★ (210)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./the-gables-newgate/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>The Gables Restaurant</h2>
+          <span class="town">Newgate Street Village</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Mediterranean, Steaks & Fish</span>
+          <span class="rating">4.7 ★ (119)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./dinnio-hertford/" data-area="herts" data-pecr="check">
+        <div class="card-top">
+          <h2>Dinnio Restaurant</h2>
+          <span class="town">Hertford</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Mediterranean & Italian</span>
+          <span class="rating">4.5 ★ (182)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Hertfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+      </div>
+    </div>
+
+    <div id="sec-outer">
+      <div class="section-label">Expanding from St Albans (Beds / Bucks / Essex / North London Border) — 7 Concepts</div>
+      <div class="grid">
+      <a class="card" href="./baltistan-luton/" data-area="outer" data-pecr="check">
+        <div class="card-top">
+          <h2>Baltistan</h2>
+          <span class="town">Luton (9.9 mi)</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Indian & Balti</span>
+          <span class="rating">4.9 ★ (185)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Bedfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./izgara-hatch-end/" data-area="outer" data-pecr="check">
+        <div class="card-top">
+          <h2>Izgara</h2>
+          <span class="town">Hatch End (10.1 mi)</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Turkish</span>
+          <span class="rating">4.6 ★ (246)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">North-West London</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./jay-raj-luton/" data-area="outer" data-pecr="check">
+        <div class="card-top">
+          <h2>Jay Raj Indian Cuisine</h2>
+          <span class="town">Stopsley, Luton (10.6 mi)</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Indian</span>
+          <span class="rating">4.8 ★ (258)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Bedfordshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./jasmine-thai-chesham/" data-area="outer" data-pecr="check">
+        <div class="card-top">
+          <h2>Jasmine Thai Kitchen</h2>
+          <span class="town">Chesham (12.2 mi)</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Thai</span>
+          <span class="rating">4.7 ★ (119)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Buckinghamshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./aksular-enfield/" data-area="outer" data-pecr="check">
+        <div class="card-top">
+          <h2>Aksular Enfield Town</h2>
+          <span class="town">Enfield (13.0 mi)</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Turkish</span>
+          <span class="rating">4.5 ★ (245)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">North London</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./ting-tong-thai-waltham-abbey/" data-area="outer" data-pecr="check">
+        <div class="card-top">
+          <h2>Ting Tong Thai Cafe</h2>
+          <span class="town">Waltham Abbey (15.2 mi)</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Thai</span>
+          <span class="rating">4.9 ★ (103)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Essex</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+
+      <a class="card" href="./spice-garden-wendover/" data-area="outer" data-pecr="check">
+        <div class="card-top">
+          <h2>Spice Garden</h2>
+          <span class="town">Wendover (17.1 mi)</span>
+        </div>
+        <div class="meta-row">
+          <span class="cuisine">Indian</span>
+          <span class="rating">4.6 ★ (135)</span>
+        </div>
+        <div class="badge-row">
+          <span class="pecr pecr-check">Confirm Ltd First</span>
+          <span class="area-pill">Buckinghamshire</span>
+        </div>
+        <div class="cta">Open Sample Front Page →</div>
+      </a>
+      </div>
     </div>
 
     <footer>
-      <span>Private design concepts by <strong>Apex Agentics Web</strong> — not official restaurant websites.</span>
-      <a href="https://apexagentics.co.uk/web/" target="_blank" rel="noopener">apexagentics.co.uk</a>
+      <div>Apex Agentics Web · Private preview index (noindex, nofollow)</div>
+      <div><a href="https://apexagentics.co.uk" target="_blank" rel="noopener">apexagentics.co.uk</a></div>
     </footer>
   </div>
+
+  <script>
+    let areaVal = 'all';
+    let pecrVal = 'all';
+    function applyFilters() {
+      let shown = 0, hertsShown = 0, outerShown = 0;
+      document.querySelectorAll('.card').forEach(c => {
+        const ok = (areaVal === 'all' || c.dataset.area === areaVal) && (pecrVal === 'all' || c.dataset.pecr === pecrVal);
+        c.classList.toggle('hidden', !ok);
+        if (ok) {
+          shown++;
+          if (c.dataset.area === 'herts') hertsShown++;
+          else outerShown++;
+        }
+      });
+      document.getElementById('sec-herts').classList.toggle('hidden', hertsShown === 0);
+      document.getElementById('sec-outer').classList.toggle('hidden', outerShown === 0);
+      document.getElementById('count-bar').textContent = 'Showing ' + shown + ' of 38 concepts';
+    }
+    document.querySelectorAll('#area-filters .fbtn').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('#area-filters .fbtn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      areaVal = b.dataset.area;
+      applyFilters();
+    }));
+    document.querySelectorAll('#pecr-filters .fbtn').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('#pecr-filters .fbtn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      pecrVal = b.dataset.pecr;
+      applyFilters();
+    }));
+  </script>
 </body>
 </html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>IBO'S Bar &amp; Restaurant — Hitchin High Street</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0B0E17;
+      --card: #131826;
+      --card-2: #1A2133;
+      --amber: #E09F3E;
+      --amber-hi: #F2B85B;
+      --ink: #F8FAFC;
+      --muted: #B6C0D2;
+      --line: rgba(248, 250, 252, 0.12);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: clip;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .concept-bar {
+      background: #141A2B;
+      color: #D7E0F2;
+      text-align: center;
+      font-size: 0.74rem;
+      padding: 0.45rem 1rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(11, 14, 23, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; min-height: 68px; gap: 1rem; }
+    .brand { font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800; letter-spacing: 0.08em; }
+    .brand span { color: var(--amber); }
+    .nav-links { display: none; gap: 1.6rem; font-size: 0.9rem; color: var(--muted); }
+    .nav-links a:hover { color: var(--amber); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem;
+      padding: 0.72rem 1.25rem; border-radius: 10px; font-weight: 600; font-size: 0.9rem;
+      border: 1px solid transparent; cursor: pointer;
+    }
+    .btn-amber { background: var(--amber); color: #0B0E17; }
+    .btn-amber:hover { background: var(--amber-hi); }
+    .btn-line { border-color: var(--line); color: var(--ink); background: rgba(255,255,255,0.03); }
+    .btn-line:hover { border-color: var(--amber); color: var(--amber); }
+    .btn-sm { padding: 0.52rem 0.9rem; font-size: 0.84rem; }
+
+    .hero { padding: 2.75rem 0 3.25rem; }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: rgba(224, 159, 62, 0.14); color: var(--amber-hi);
+      border: 1px solid rgba(224, 159, 62, 0.35);
+      padding: 0.38rem 0.85rem; border-radius: 999px;
+      font-size: 0.8rem; font-weight: 600; margin-bottom: 1rem;
+    }
+    h1, h2, h3 { font-family: 'Syne', sans-serif; margin: 0; line-height: 1.12; }
+    .hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin-bottom: 1rem; }
+    .hero p { color: var(--muted); font-size: 1.02rem; margin: 0 0 1.6rem; max-width: 50ch; }
+    .hero-media {
+      border-radius: 20px; overflow: hidden; border: 1px solid var(--line);
+      aspect-ratio: 4/3; position: relative;
+    }
+    .hero-media img { width: 100%; height: 100%; object-fit: cover; }
+
+    section.pad { padding: 3rem 0; }
+    .eyebrow { color: var(--amber); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 0.45rem; }
+    .section-head { margin-bottom: 1.65rem; }
+    .section-head h2 { font-size: clamp(1.85rem, 4.5vw, 2.5rem); margin-bottom: 0.45rem; }
+    .section-head p { color: var(--muted); margin: 0; }
+
+    /* Interactive Experience Tabs */
+    .exp-tabs { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-bottom: 1.35rem; }
+    .exp-tab {
+      background: var(--card); color: var(--muted); border: 1px solid var(--line);
+      padding: 0.6rem 1.05rem; border-radius: 10px; font-family: inherit; font-weight: 600; cursor: pointer;
+    }
+    .exp-tab.active { background: var(--amber); color: #0B0E17; border-color: var(--amber); }
+    .exp-panel {
+      display: none; background: var(--card); border: 1px solid var(--line);
+      border-radius: 18px; padding: 1.5rem; gap: 1.5rem; align-items: center;
+    }
+    .exp-panel.active { display: grid; grid-template-columns: 1fr; }
+    .exp-panel img { border-radius: 12px; width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+
+    /* Menu Category Cards (no invented dishes) */
+    .cat-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+    .cat-card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+      padding: 1.35rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem;
+    }
+    .cat-card h3 { font-size: 1.2rem; margin-bottom: 0.35rem; }
+    .cat-card p { color: var(--muted); font-size: 0.9rem; margin: 0; }
+
+    .visit-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+    .visit-box { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 1.6rem; }
+    .info-rows { display: grid; gap: 0.85rem; margin-top: 1rem; color: var(--muted); font-size: 0.95rem; }
+    .info-rows div { display: flex; gap: 0.7rem; align-items: flex-start; }
+    .info-rows strong { color: var(--ink); display: block; }
+    .socials { display: flex; gap: 0.6rem; margin-top: 1.2rem; }
+    .socials a {
+      width: 40px; height: 40px; border-radius: 10px; background: var(--card-2);
+      border: 1px solid var(--line); display: inline-flex; align-items: center; justify-content: center; color: var(--amber);
+    }
+    .socials a:hover { background: var(--amber); color: #0B0E17; }
+    footer { border-top: 1px solid var(--line); padding: 2rem 0 2.5rem; text-align: center; color: var(--muted); font-size: 0.84rem; }
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 2.75rem; }
+      .exp-panel.active { grid-template-columns: 1.1fr 0.9fr; }
+      .cat-grid { grid-template-columns: repeat(3, 1fr); }
+      .visit-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="brand">IBO'S<span>.</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#experience">Lounge &amp; Dining</a>
+        <a href="#menus">Menus</a>
+        <a href="#visit">Hours &amp; Location</a>
+      </nav>
+      <div style="display:flex;gap:0.55rem;">
+        <a href="tel:01462654321" class="btn btn-line btn-sm"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
+        <a href="#visit" class="btn btn-amber btn-sm">Book Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="badge">★ 4.7 · 174 Reviews · Hitchin High Street</div>
+          <h1>Mediterranean Dining &amp; Late-Night Cocktail Lounge</h1>
+          <p>All-day Mediterranean plates, handcrafted cocktails, and a lively Hitchin atmosphere from midday lunch through to late-evening drinks.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a href="#visit" class="btn btn-amber">Book a Table</a>
+            <a href="tel:01462654321" class="btn btn-line"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01462 654 321</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1400&q=80" alt="Handcrafted cocktails at an evening bar" />
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="pad">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">All-Day Venue</div>
+          <h2>From Lunch to Late-Night Cocktails</h2>
+        </div>
+        <div class="exp-tabs" role="tablist">
+          <button class="exp-tab active" data-e="dining">Mediterranean Dining</button>
+          <button class="exp-tab" data-e="cocktails">Cocktail Lounge</button>
+          <button class="exp-tab" data-e="weekends">Weekend Late Nights</button>
+        </div>
+        <div class="exp-panel active" id="e-dining">
+          <div>
+            <h3>Relaxed All-Day Kitchen</h3>
+            <p style="color:var(--muted); margin-top:0.6rem;">Enjoy freshly prepared Mediterranean dishes for lunch, dinner, or sharing with friends right on Hitchin High Street. Open daily from 11:30am.</p>
+            <a href="#menus" class="btn btn-amber btn-sm" style="margin-top:0.75rem;">Browse Menu Sections</a>
+          </div>
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1400&q=80" alt="Mediterranean sharing dishes" />
+        </div>
+        <div class="exp-panel" id="e-cocktails">
+          <div>
+            <h3>Lavish Cocktail List</h3>
+            <p style="color:var(--muted); margin-top:0.6rem;">Dive deep into our cocktail list — from timeless classics to house signatures shaken to order at the bar, paired with a curated wine selection.</p>
+            <a href="#visit" class="btn btn-amber btn-sm" style="margin-top:0.75rem;">Reserve Bar Table</a>
+          </div>
+          <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=1000&q=80" alt="Signature cocktail served over ice" />
+        </div>
+        <div class="exp-panel" id="e-weekends">
+          <div>
+            <h3>Friday &amp; Saturday Until 12:30am</h3>
+            <p style="color:var(--muted); margin-top:0.6rem;">Start with dinner and stay for drinks — on Fridays and Saturdays IBO'S stays open until 12:30am for celebratory nights out in Hitchin.</p>
+            <a href="tel:01462654321" class="btn btn-amber btn-sm" style="margin-top:0.75rem;">Call for Group Bookings</a>
+          </div>
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80" alt="Evening lounge ambience" />
+        </div>
+      </div>
+    </section>
+
+    <section id="menus" class="pad" style="padding-top:1rem;">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Explore Our Menus</div>
+          <h2>Five Clear Menus, Ready for Mobile</h2>
+          <p>Clean, readable menu categories ready to connect to your live dish listings.</p>
+        </div>
+        <div class="cat-grid">
+          <article class="cat-card">
+            <div><h3>Main Menu</h3><p>Mediterranean starters, charcoal grills, sharing platters and house mains.</p></div>
+            <a href="#visit" class="btn btn-line btn-sm">View Full Menu</a>
+          </article>
+          <article class="cat-card">
+            <div><h3>Lunch Menu</h3><p>Lighter daytime plates and midday favourites served from 11:30am.</p></div>
+            <a href="#visit" class="btn btn-line btn-sm">View Full Menu</a>
+          </article>
+          <article class="cat-card">
+            <div><h3>Cocktails &amp; Desserts</h3><p>Signature cocktails, mocktails and indulgent sweet finishes.</p></div>
+            <a href="#visit" class="btn btn-line btn-sm">View Full Menu</a>
+          </article>
+          <article class="cat-card">
+            <div><h3>Wine List</h3><p>Carefully selected reds, whites, rosés and sparkling pours.</p></div>
+            <a href="#visit" class="btn btn-line btn-sm">View Full Menu</a>
+          </article>
+          <article class="cat-card">
+            <div><h3>Takeaway</h3><p>Enjoy IBO'S Mediterranean dishes at home — call us to order.</p></div>
+            <a href="tel:01462654321" class="btn btn-amber btn-sm">Order by Phone</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="pad" style="padding-top:1rem;">
+      <div class="wrap visit-grid">
+        <div class="visit-box">
+          <div class="eyebrow">Find Us</div>
+          <h2>11a High Street, Hitchin</h2>
+          <div class="info-rows">
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span><strong>Address</strong>11a High Street, Hitchin, SG5 1BH</span></div>
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span><strong>Telephone</strong><a href="tel:01462654321">01462 654 321</a></span></div>
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span><strong>Opening Hours</strong>Sun–Thu: 11:30am – 11:00pm<br/>Fri–Sat: 11:30am – 12:30am</span></div>
+          </div>
+          <div class="socials" aria-label="Social media">
+            <a href="https://www.facebook.com/IBOS-Restaurant-101884198774928/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/></svg></a>
+            <a href="https://www.instagram.com/ibos.restaurant/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.22.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.05.41 2.22.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.22a3.7 3.7 0 0 1-.9 1.38 3.7 3.7 0 0 1-1.38.9c-.42.16-1.05.36-2.22.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.22-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.05-.41-2.22C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.22.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.05-.36 2.22-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.12 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.71 1.46 1.38 2.12a5.88 5.88 0 0 0 2.12 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.12-1.38 5.88 5.88 0 0 0 1.38-2.12c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.12A5.88 5.88 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
+          </div>
+        </div>
+        <div class="visit-box">
+          <div class="eyebrow">Table Reservations</div>
+          <h2>Book Your Evening</h2>
+          <p style="color:var(--muted); margin:0.65rem 0 1.25rem;">Booking a weekend table or cocktail booth? Call us directly or email our team and we'll confirm straight away.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a href="tel:01462654321" class="btn btn-amber">Call 01462 654 321</a>
+            <a href="mailto:info@ibosrestaurant.co.uk" class="btn btn-line">Email Reservations</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 IBO'S Bar &amp; Restaurant, Hitchin · Private design concept by Apex Agentics — not an official site.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.exp-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.exp-tab').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.exp-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('e-' + btn.dataset.e).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

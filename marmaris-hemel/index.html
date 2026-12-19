@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Marmaris Turkish Restaurant — Meze &amp; Charcoal Grill in Hemel Hempstead</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #132238;
+      --navy-soft: #1D3354;
+      --copper: #D96B27;
+      --copper-dark: #B5541A;
+      --aegean: #1F7A8C;
+      --sand: #FBF7F2;
+      --sand-deep: #F2E8DC;
+      --ink: #1B222C;
+      --muted: #5A6472;
+      --white: #FFFFFF;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+      font-family: 'DM Sans', -apple-system, sans-serif;
+      background: var(--sand);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 72px;
+    }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+    h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    .concept-bar {
+      background: #0B1524;
+      color: rgba(251, 247, 242, 0.85);
+      font-size: 12px;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    .concept-bar span { color: #F5A864; font-weight: 600; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(19, 34, 56, 0.96);
+      backdrop-filter: blur(10px);
+      color: var(--white);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .header-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .logo {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 26px;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      color: var(--white);
+    }
+    .logo small {
+      display: block;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #F5A864;
+      font-weight: 600;
+    }
+    nav { display: none; gap: 26px; font-size: 14px; color: rgba(255,255,255,0.85); }
+    nav a:hover { color: #F5A864; }
+    @media (min-width: 840px) { nav { display: flex; } }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .btn-copper { background: var(--copper); color: var(--white); }
+    .btn-copper:hover { background: var(--copper-dark); }
+    .btn-ghost { background: rgba(255,255,255,0.1); color: var(--white); border: 1px solid rgba(255,255,255,0.25); }
+    .btn-ghost:hover { background: rgba(255,255,255,0.18); }
+    .btn-navy { background: var(--navy); color: var(--white); }
+    .btn-navy:hover { background: var(--navy-soft); }
+
+    /* Full-bleed dark editorial hero */
+    .hero {
+      position: relative;
+      background: var(--navy);
+      color: var(--white);
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(95deg, rgba(19,34,56,0.92) 0%, rgba(19,34,56,0.72) 55%, rgba(19,34,56,0.45) 100%),
+        url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    .hero-inner {
+      position: relative;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 72px 20px 84px;
+    }
+    .hero-tag {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(217, 107, 39, 0.2);
+      border: 1px solid rgba(245, 168, 100, 0.4);
+      color: #F5A864;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(38px, 6.5vw, 64px);
+      line-height: 1.05;
+      max-width: 680px;
+      margin-bottom: 18px;
+    }
+    .hero p {
+      font-size: 16.5px;
+      color: rgba(251, 247, 242, 0.86);
+      max-width: 540px;
+      margin-bottom: 28px;
+    }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 16px;
+      max-width: 640px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.16);
+      font-size: 13px;
+      color: rgba(255,255,255,0.75);
+    }
+    .hero-stats strong { display: block; color: var(--white); font-size: 17px; }
+
+    /* Sections */
+    .section { max-width: 1140px; margin: 0 auto; padding: 64px 20px; }
+    .section-eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--aegean);
+      margin-bottom: 8px;
+    }
+    .section h2 { font-size: clamp(30px, 4.5vw, 44px); line-height: 1.1; margin-bottom: 12px; }
+
+    /* Dining Modes */
+    .modes {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      margin-top: -36px;
+      position: relative;
+      z-index: 5;
+      max-width: 1140px;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 0 20px;
+    }
+    @media (min-width: 760px) { .modes { grid-template-columns: repeat(3, 1fr); } }
+    .mode-card {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 12px 28px rgba(19, 34, 56, 0.08);
+      border-top: 3px solid var(--copper);
+    }
+    .mode-card h3 { font-size: 24px; margin-bottom: 6px; color: var(--navy); }
+    .mode-card p { font-size: 14px; color: var(--muted); }
+
+    /* Menu */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 24px;
+    }
+    @media (min-width: 720px) { .menu-grid { grid-template-columns: repeat(2, 1fr); } }
+    .meze-card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 18px 20px;
+      border: 1px solid rgba(19, 34, 56, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+    .meze-card h3 { font-size: 21px; color: var(--navy); }
+    .meze-card p { font-size: 13.5px; color: var(--muted); }
+    .price { font-weight: 700; color: var(--copper); font-size: 16px; white-space: nowrap; }
+
+    .cat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+    .cat-pill {
+      background: var(--sand-deep);
+      color: var(--navy);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    /* Story */
+    .split {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    @media (min-width: 820px) { .split { grid-template-columns: 1fr 1fr; gap: 48px; } }
+    .split img { border-radius: 16px; aspect-ratio: 4/3; object-fit: cover; width: 100%; }
+
+    /* Booking */
+    .booking-box {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 20px;
+      padding: 36px 24px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+    @media (min-width: 840px) { .booking-box { grid-template-columns: 1fr 1fr; padding: 48px; } }
+    .form-row { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 12px; }
+    @media (min-width: 520px) { .form-row-2 { grid-template-columns: 1fr 1fr; } }
+    .booking-box input, .booking-box select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.2);
+      background: rgba(255,255,255,0.08);
+      color: var(--white);
+      font: inherit;
+      font-size: 14px;
+    }
+    .booking-box option { color: var(--ink); }
+    .booking-box label { display: block; font-size: 12px; color: rgba(255,255,255,0.75); margin-bottom: 4px; }
+    .feedback { display: none; margin-top: 10px; font-size: 13px; color: #F5A864; }
+
+    footer {
+      background: #0B1524;
+      color: rgba(255,255,255,0.72);
+      padding: 36px 20px;
+      font-size: 13.5px;
+    }
+    .footer-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .mobile-bar {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      z-index: 50;
+      background: var(--navy);
+      padding: 10px 14px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      border-top: 1px solid rgba(255,255,255,0.12);
+    }
+    @media (min-width: 768px) { .mobile-bar { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">
+    <span>Private design concept by Apex Agentics</span> — not an official site. Built to give Marmaris Hemel Hempstead a real hospitality homepage.
+  </div>
+
+  <header>
+    <div class="header-inner">
+      <a href="#" class="logo">MARMARIS<small>Turkish Meze &amp; Grill · Hemel Hempstead</small></a>
+      <nav aria-label="Primary">
+        <a href="#meze">Meze &amp; Menu</a>
+        <a href="#about">Our Restaurant</a>
+        <a href="#book">Book a Table</a>
+      </nav>
+      <a href="#book" class="btn btn-copper">Book a Table</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-inner">
+      <div class="hero-tag">29 Marlowes · Hemel Hempstead</div>
+      <h1>Authentic Turkish Meze &amp; Charcoal Grill</h1>
+      <p>
+        From vibrant sharing platters to sizzling charcoal-grilled favourites, Marmaris brings warm Aegean hospitality to the heart of Hemel Hempstead — dine in with friends, collect in town, or order delivery to your door.
+      </p>
+      <div class="hero-ctas">
+        <a href="#book" class="btn btn-copper">Reserve a Table</a>
+        <a href="https://marmaristurkish.co.uk/" target="_blank" rel="noopener" class="btn btn-ghost">Order Delivery &amp; Pickup</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>4.3 ★ Local Rating</strong>171 Restaurantji reviews</div>
+        <div><strong>5 ★ on Just Eat</strong>1,716 delivery ratings</div>
+        <div><strong>29 Marlowes</strong>HP1 1LA · 01442 234050</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="modes">
+    <div class="mode-card">
+      <h3>Dine In</h3>
+      <p>Warm Turkish hospitality on The Marlowes — ideal for relaxed dinners, family celebrations and group meze feasts.</p>
+    </div>
+    <div class="mode-card">
+      <h3>Collection</h3>
+      <p>Order ahead and collect fresh from our charcoal grill on 29 Marlowes with no waiting around.</p>
+    </div>
+    <div class="mode-card">
+      <h3>Local Delivery</h3>
+      <p>Enjoy our full meze, grill and dessert menu delivered straight to your home across Hemel Hempstead.</p>
+    </div>
+  </div>
+
+  <section class="section" id="meze">
+    <div class="section-eyebrow">Verified Favourites</div>
+    <h2>Start With Our Signature Meze</h2>
+    <p style="color:var(--muted); max-width:600px;">Prepared fresh to share at the table or enjoy at home — with clear, properly presented menus across starters, charcoal grill, salads, desserts and wines.</p>
+
+    <div class="menu-grid">
+      <div class="meze-card">
+        <div><h3>Cold Mixed Meze</h3><p>A generous sharing selection of our classic cold Turkish starters.</p></div>
+        <div class="price">£17.50</div>
+      </div>
+      <div class="meze-card">
+        <div><h3>Hot Mixed Meze</h3><p>Warm sharing platter of our most-loved hot Turkish starters.</p></div>
+        <div class="price">£19.50</div>
+      </div>
+      <div class="meze-card">
+        <div><h3>Sigara Boregi (4pcs)</h3><p>Crisp rolled filo pastry parcels served hot.</p></div>
+        <div class="price">£6.95</div>
+      </div>
+      <div class="meze-card">
+        <div><h3>Sucuk &amp; Hellim (4pcs)</h3><p>Charcoal-grilled Turkish spicy sausage paired with halloumi.</p></div>
+        <div class="price">£6.95</div>
+      </div>
+      <div class="meze-card">
+        <div><h3>Falafel (5pcs)</h3><p>Crisp chickpea and herb fritters served warm.</p></div>
+        <div class="price">£8.95</div>
+      </div>
+      <div class="meze-card">
+        <div><h3>Mixed Olives</h3><p>Marinated Mediterranean olives — ideal to start the meal.</p></div>
+        <div class="price">£4.95</div>
+      </div>
+    </div>
+
+    <div class="cat-pills" aria-label="Full menu sections">
+      <span class="cat-pill">Cold &amp; Hot Meze</span>
+      <span class="cat-pill">Charcoal Grill</span>
+      <span class="cat-pill">Russian Salad &amp; Sides</span>
+      <span class="cat-pill">Desserts</span>
+      <span class="cat-pill">Red, White &amp; Rosé Wine</span>
+    </div>
+
+    <div style="margin-top:26px;">
+      <a href="https://marmaristurkish.co.uk/" target="_blank" rel="noopener" class="btn btn-navy">View Full Menu &amp; Order Online</a>
+    </div>
+  </section>
+
+  <section class="section" id="about" style="padding-top:16px;">
+    <div class="split">
+      <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=1200&q=80" alt="Turkish charcoal grill skewers">
+      <div>
+        <div class="section-eyebrow">Hospitality First</div>
+        <h2>More Than a Takeaway Page</h2>
+        <p style="color:var(--muted); margin-bottom:16px;">
+          Diners searching for Marmaris on The Marlowes deserve to feel the warmth of your restaurant before they even step inside — with a clear story, easy table booking, opening hours, and direct online ordering all under your own brand.
+        </p>
+        <p style="color:var(--muted); margin-bottom:22px;">
+          Call us on <a href="tel:01442234050" style="color:var(--copper); font-weight:700;">01442 234050</a> for table enquiries, dietary notes, or group bookings.
+        </p>
+        <a href="tel:01442234050" class="btn btn-copper">Call 01442 234050</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="book" style="padding-top:16px;">
+    <div class="booking-box">
+      <div>
+        <div class="section-eyebrow" style="color:#F5A864;">Table Reservations</div>
+        <h2 style="color:var(--white); margin-bottom:12px;">Reserve Your Table</h2>
+        <p style="color:rgba(255,255,255,0.8); font-size:15px; margin-bottom:22px;">
+          Book a table at 29 Marlowes, Hemel Hempstead, HP1 1LA. For immediate confirmation or parties of 6+, please call <a href="tel:01442234050" style="color:#F5A864; font-weight:600;">01442 234050</a>.
+        </p>
+        <p style="font-size:13.5px; color:rgba(255,255,255,0.7);">
+          <strong>Address:</strong> 29 Marlowes, Hemel Hempstead, Hertfordshire, HP1 1LA<br>
+          <strong>Phone:</strong> 01442 234050<br>
+          <strong>Hours:</strong> Call 01442 234050 to confirm today’s dining &amp; delivery hours
+        </p>
+      </div>
+      <form id="marmarisForm">
+        <div class="form-row form-row-2">
+          <div><label for="mName">Name</label><input id="mName" type="text" placeholder="Your name" required></div>
+          <div><label for="mPhone">Phone</label><input id="mPhone" type="tel" placeholder="07..." required></div>
+        </div>
+        <div class="form-row form-row-2">
+          <div><label for="mDate">Date</label><input id="mDate" type="date" required></div>
+          <div>
+            <label for="mGuests">Guests</label>
+            <select id="mGuests"><option>2 Guests</option><option>4 Guests</option><option>6 Guests</option><option>8+ Guests</option></select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-copper" style="width:100%;">Request Table</button>
+        <div class="feedback" id="mFeedback">Concept preview — on the live site this sends straight to your bookings desk.</div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div><strong style="color:#fff;">Marmaris Turkish Restaurant</strong> · 29 Marlowes, Hemel Hempstead, HP1 1LA</div>
+      <div>Private design concept by Apex Agentics · Privacy &amp; terms owned by Marmaris</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:01442234050" class="btn btn-ghost" style="padding:10px;">Call 01442 234050</a>
+    <a href="#book" class="btn btn-copper" style="padding:10px;">Book a Table</a>
+  </div>
+
+  <script>
+    document.getElementById('marmarisForm').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('mFeedback').style.display = 'block';
+    });
+  </script>
+</body>
+</html>

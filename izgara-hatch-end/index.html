@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Izgara Hatch End — contemporary Turkish dining and private hire on Uxbridge Road, Pinner. Open daily 12pm–11:30pm. Rated 4.6 stars.">
+  <title>Izgara Hatch End | Turkish Restaurant &amp; Private Hire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0c1015;
+      --panel: #141a22;
+      --copper: #cf7d4e;
+      --copper-soft: rgba(207, 125, 78, 0.14);
+      --ivory: #f3ede4;
+      --muted: #9aa5b4;
+      --line: rgba(255,255,255,0.1);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--ivory); line-height: 1.6; overflow-x: hidden;
+    }
+    .concept-bar {
+      background: #070a0d; color: #8c99aa; font-size: 12px; text-align: center; padding: 8px 16px;
+      border-bottom: 1px solid var(--line);
+    }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(12, 16, 21, 0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      max-width: 1140px; margin: 0 auto; padding: 15px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand {
+      font-family: 'Playfair Display', Georgia, serif; font-size: 1.6rem; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase; color: var(--ivory); text-decoration: none;
+    }
+    .brand span { color: var(--copper); }
+    .nav-links { display: none; gap: 28px; }
+    .nav-links a { color: #c7d0dc; text-decoration: none; font-size: 0.88rem; font-weight: 500; }
+    .nav-links a:hover { color: var(--copper); }
+    .reserve-btn {
+      background: var(--copper); color: #111; border: none; padding: 10px 18px;
+      border-radius: 6px; font-weight: 700; font-size: 0.86rem; cursor: pointer; text-decoration: none;
+    }
+    @media (min-width: 768px) { .nav-links { display: flex; } }
+
+    .hero {
+      max-width: 1140px; margin: 0 auto; padding: 48px 20px 68px;
+      display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center;
+    }
+    @media (min-width: 900px) { .hero { grid-template-columns: 1.05fr 0.95fr; padding: 72px 20px 88px; gap: 52px; } }
+    .eyebrow {
+      font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--copper); margin-bottom: 14px;
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2.4rem, 5.5vw, 4rem); line-height: 1.08; margin-bottom: 18px;
+    }
+    .hero p { color: var(--muted); font-size: 1.02rem; max-width: 520px; margin-bottom: 28px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .btn-copper {
+      background: var(--copper); color: #0e1013; text-decoration: none; font-weight: 700;
+      padding: 14px 26px; border-radius: 8px; font-size: 0.94rem;
+    }
+    .btn-ghost {
+      border: 1px solid rgba(255,255,255,0.22); color: var(--ivory); text-decoration: none;
+      padding: 14px 24px; border-radius: 8px; font-weight: 600; font-size: 0.94rem;
+    }
+    .meta-strip {
+      display: flex; flex-wrap: wrap; gap: 20px; font-size: 0.88rem; color: var(--muted);
+      padding-top: 20px; border-top: 1px solid var(--line);
+    }
+    .meta-strip strong { color: var(--ivory); }
+    .hero-photo {
+      width: 100%; height: 420px; object-fit: cover; border-radius: 16px;
+      border: 1px solid var(--line); display: block;
+    }
+    @media (min-width: 900px) { .hero-photo { height: 500px; } }
+
+    section { padding: 64px 20px; border-top: 1px solid var(--line); }
+    .wrap { max-width: 1140px; margin: 0 auto; }
+    h2 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(1.9rem, 4vw, 2.7rem); margin-bottom: 12px; }
+    .sub { color: var(--muted); max-width: 620px; margin-bottom: 30px; }
+
+    .menu-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+    .m-tab {
+      background: var(--panel); color: #c7d0dc; border: 1px solid var(--line);
+      padding: 10px 18px; border-radius: 8px; font-size: 0.88rem; font-weight: 600; cursor: pointer;
+    }
+    .m-tab.active { background: var(--copper); color: #0e1013; border-color: var(--copper); }
+    .m-panel {
+      display: none; background: var(--panel); border: 1px solid var(--line);
+      border-radius: 16px; padding: 28px;
+    }
+    .m-panel.active { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center; }
+    @media (min-width: 768px) { .m-panel.active { grid-template-columns: 1.2fr 0.8fr; } }
+    .m-panel h3 { font-family: 'Playfair Display', serif; font-size: 1.6rem; color: var(--copper); margin-bottom: 10px; }
+    .m-panel p { color: #c5ceda; margin-bottom: 14px; }
+    .m-panel img { width: 100%; height: 220px; object-fit: cover; border-radius: 12px; }
+
+    .two-col { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    @media (min-width: 820px) { .two-col { grid-template-columns: 1fr 1fr; } }
+    .box { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 28px; }
+    .res-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
+    .res-form input, .res-form select {
+      width: 100%; padding: 12px; border-radius: 8px; border: 1px solid var(--line);
+      background: #0c1015; color: var(--ivory); font-family: inherit;
+    }
+    .res-form .full { grid-column: 1 / -1; }
+
+    footer {
+      border-top: 1px solid var(--line); padding: 36px 20px; font-size: 0.86rem; color: var(--muted);
+    }
+    .foot { max-width: 1140px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+
+  <header>
+    <div class="nav">
+      <a class="brand" href="#top">IZGARA<span>.</span></a>
+      <nav class="nav-links">
+        <a href="#menus">Menus</a>
+        <a href="#private-hire">Private Hire</a>
+        <a href="#reserve">Reserve &amp; Contact</a>
+      </nav>
+      <a class="reserve-btn" href="#reserve">Book a Table</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="border-top:none;">
+      <div>
+        <div class="eyebrow">Hatch End, Pinner · 302 Uxbridge Road</div>
+        <h1>Refined Turkish dining — without the pop-ups in the way.</h1>
+        <p>Experience Izgara in Hatch End: flame-cooked Turkish dining, seasonal celebrations, and private hire seven days a week, presented on a fast mobile site that lets guests read menus and reserve effortlessly.</p>
+        <div class="cta-row">
+          <a class="btn-copper" href="#reserve">Reserve a Table</a>
+          <a class="btn-ghost" href="tel:02084211525">Call 020 8421 1525</a>
+        </div>
+        <div class="meta-strip">
+          <span><strong>4.6 ★</strong> (246 reviews)</span>
+          <span><strong>Mon – Sun</strong> 12:00pm – 11:30pm</span>
+          <span><strong>Private Hire</strong> available</span>
+        </div>
+      </div>
+      <img class="hero-photo" src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=1400&q=80" alt="Turkish charcoal grill dining at Izgara">
+    </section>
+
+    <section id="menus">
+      <div class="wrap">
+        <div class="eyebrow">Mobile-Ready Menus</div>
+        <h2>Browse every menu without downloading a PDF</h2>
+        <p class="sub">Switch cleanly between lunch, main dining, drinks, and seasonal menus directly on your phone — no pinching, zooming, or hunting for files.</p>
+        <div class="menu-tabs" role="tablist">
+          <button class="m-tab active" data-panel="main">Main Dining</button>
+          <button class="m-tab" data-panel="lunch">Lunch</button>
+          <button class="m-tab" data-panel="drinks">Drinks &amp; Wine</button>
+          <button class="m-tab" data-panel="festive">Christmas &amp; NYE 2026</button>
+        </div>
+
+        <div class="m-panel active" id="panel-main">
+          <div>
+            <h3>Main Dining Menu</h3>
+            <p>Your live cold &amp; hot meze, charcoal-grilled mains, seafood, and vegetarian dishes appear here in clean, searchable web text — replacing static PDF downloads.</p>
+            <p style="font-size:0.88rem;color:var(--muted);">Served Monday to Sunday, 12:00pm – 11:30pm.</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1530469912745-a215c6b256ea?auto=format&fit=crop&w=1400&q=80" alt="Meze and Turkish grilled dishes">
+        </div>
+        <div class="m-panel" id="panel-lunch">
+          <div>
+            <h3>Lunch Menu</h3>
+            <p>Midday Turkish dining in Hatch End from 12:00pm daily — ideal for business lunches, family catch-ups, and relaxed afternoons on Uxbridge Road.</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&w=1400&q=80" alt="Turkish lunch table">
+        </div>
+        <div class="m-panel" id="panel-drinks">
+          <div>
+            <h3>Drinks, Wines &amp; Cocktails</h3>
+            <p>Paired wines, Turkish classics, cocktails, and soft drinks presented clearly alongside your dining menus.</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1400&q=80" alt="Evening restaurant bar">
+        </div>
+        <div class="m-panel" id="panel-festive">
+          <div>
+            <h3>Christmas Day &amp; New Year's Eve 2026</h3>
+            <p>Celebrating the festive season at Izgara? Our Christmas Day 2026 and New Year's Eve 2026 menus are ready to browse on any screen, with direct enquiry for group bookings.</p>
+            <a class="btn-copper" href="#reserve" style="display:inline-block;padding:11px 18px;font-size:0.88rem;">Enquire for Festive Dates</a>
+          </div>
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80" alt="Festive evening table setting">
+        </div>
+      </div>
+    </section>
+
+    <section id="private-hire">
+      <div class="wrap two-col">
+        <div class="box">
+          <div class="eyebrow">Private Hire &amp; Events</div>
+          <h2 style="font-size:1.95rem;">Host your celebration at Izgara</h2>
+          <p style="color:var(--muted);margin-bottom:16px;">From milestone birthdays and family gatherings to corporate evenings in Hatch End, our team offers dedicated private hire with tailored Turkish feasting menus.</p>
+          <p style="margin-bottom:8px;"><strong>Address:</strong> 302 Uxbridge Road, Hatch End, Pinner, HA5 4HR</p>
+          <p style="margin-bottom:8px;"><strong>Hours:</strong> Monday – Sunday, 12:00pm – 11:30pm</p>
+          <p style="margin-bottom:8px;"><strong>Phone:</strong> <a href="tel:02084211525" style="color:var(--copper);text-decoration:none;font-weight:600;">020 8421 1525</a></p>
+          <p><strong>Email:</strong> <a href="mailto:info@izgara.co.uk" style="color:var(--ivory);">info@izgara.co.uk</a></p>
+        </div>
+
+        <div class="box" id="reserve">
+          <div class="eyebrow">Direct Reservations</div>
+          <h2 style="font-size:1.95rem;">Reserve a table</h2>
+          <p style="color:var(--muted);font-size:0.92rem;">Built right into the page — connects seamlessly with QRIN or direct booking without blocking your mobile homepage.</p>
+          <form class="res-form" id="iz-form">
+            <input type="text" placeholder="Your name" required>
+            <input type="tel" placeholder="Phone number" required>
+            <input type="date" required>
+            <select><option>2 Guests</option><option>4 Guests</option><option>6 Guests</option><option>Private Hire (12+)</option></select>
+            <button type="submit" class="reserve-btn full" style="padding:14px;">Request Reservation</button>
+            <div id="iz-msg" class="full" style="font-size:0.86rem;color:var(--copper);min-height:18px;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div><strong>Izgara Hatch End</strong> · 302 Uxbridge Road, Hatch End, Pinner, HA5 4HR</div>
+      <div>© 2026 Izgara · Concept preview by Apex Agentics</div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.m-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.m-tab').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.m-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('panel-' + btn.dataset.panel).classList.add('active');
+      });
+    });
+    document.getElementById('iz-form').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('iz-msg').textContent = 'Demo preview: in the live site this connects to your reservation widget or call 020 8421 1525.';
+    });
+  </script>
+</body>
+</html>

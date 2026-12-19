@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Raj Garden — Indian Restaurant &amp; Takeaway in Bushey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --plum: #2A1128;
+      --plum-mid: #431B3F;
+      --brass: #D4A853;
+      --brass-dark: #B08738;
+      --alabaster: #FCF9F4;
+      --alabaster-deep: #F3ECE0;
+      --ink: #241922;
+      --muted: #665863;
+      --white: #FFFFFF;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+      font-family: 'Manrope', -apple-system, sans-serif;
+      background: var(--alabaster);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 72px;
+    }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+    h1, h2, h3 { font-family: 'Lora', Georgia, serif; font-weight: 700; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    .concept-bar {
+      background: #1B0A19;
+      color: rgba(252, 249, 244, 0.85);
+      font-size: 12px;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    .concept-bar strong { color: var(--brass); }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(42, 17, 40, 0.96);
+      color: var(--white);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(212, 168, 83, 0.25);
+    }
+    .header-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .logo { font-family: 'Lora', serif; font-size: 23px; font-weight: 700; color: var(--white); }
+    .logo span { display: block; font-family: 'Manrope', sans-serif; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brass); }
+    nav { display: none; gap: 26px; font-size: 14px; color: rgba(255,255,255,0.85); }
+    nav a:hover { color: var(--brass); }
+    @media (min-width: 820px) { nav { display: flex; } }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 11px 20px; border-radius: 999px; font-size: 14px; font-weight: 700;
+      cursor: pointer; border: none; transition: all 0.15s ease;
+    }
+    .btn-brass { background: var(--brass); color: var(--plum); }
+    .btn-brass:hover { background: var(--brass-dark); color: var(--white); }
+    .btn-plum { background: var(--plum); color: var(--white); }
+    .btn-plum:hover { background: var(--plum-mid); }
+    .btn-outline-light { border: 1.5px solid rgba(255,255,255,0.4); color: var(--white); background: transparent; }
+
+    .hero {
+      background: linear-gradient(135deg, var(--plum) 0%, #3E183A 100%);
+      color: var(--white);
+      padding: 48px 20px 64px;
+    }
+    .hero-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+    @media (min-width: 880px) { .hero-inner { grid-template-columns: 1.05fr 0.95fr; padding: 20px 0; } }
+    .hero-tag {
+      display: inline-block;
+      color: var(--brass);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .hero h1 { font-size: clamp(34px, 5.5vw, 54px); line-height: 1.1; margin-bottom: 16px; }
+    .hero p { color: rgba(252,249,244,0.84); font-size: 16px; margin-bottom: 26px; max-width: 520px; }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .hero-img {
+      border-radius: 20px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      border: 1px solid rgba(212, 168, 83, 0.3);
+      box-shadow: 0 24px 48px rgba(0,0,0,0.3);
+    }
+    .hero-img img { width: 100%; height: 100%; object-fit: cover; }
+
+    .section { max-width: 1140px; margin: 0 auto; padding: 64px 20px; }
+    .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brass-dark); margin-bottom: 8px; }
+    .section h2 { font-size: clamp(28px, 4.5vw, 40px); color: var(--plum); margin-bottom: 12px; }
+
+    .cat-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      margin-top: 28px;
+    }
+    @media (min-width: 720px) { .cat-grid { grid-template-columns: repeat(3, 1fr); } }
+    .cat-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 24px;
+      border: 1px solid rgba(42, 17, 40, 0.08);
+    }
+    .cat-card h3 { font-size: 20px; color: var(--plum); margin-bottom: 8px; }
+    .cat-card p { font-size: 14px; color: var(--muted); }
+
+    .feature-split {
+      background: var(--alabaster-deep);
+      border-radius: 22px;
+      padding: 32px 24px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    @media (min-width: 820px) { .feature-split { grid-template-columns: 0.95fr 1.05fr; padding: 44px; } }
+    .feature-split img { border-radius: 16px; aspect-ratio: 4/3; object-fit: cover; width: 100%; }
+
+    .booking-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    @media (min-width: 820px) { .booking-grid { grid-template-columns: 1.1fr 0.9fr; } }
+    .card {
+      background: var(--white);
+      border-radius: 18px;
+      padding: 28px 24px;
+      border: 1px solid rgba(42,17,40,0.08);
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 16px; }
+    @media (min-width: 520px) { .form-grid-2 { grid-template-columns: 1fr 1fr; } }
+    label { display: block; font-size: 12.5px; font-weight: 600; margin-bottom: 4px; }
+    input, select {
+      width: 100%; padding: 11px 14px; border-radius: 10px;
+      border: 1px solid rgba(42,17,40,0.2); background: var(--alabaster); font: inherit; font-size: 14px;
+    }
+    .feedback { display: none; margin-top: 10px; font-size: 13px; color: var(--plum); font-weight: 600; }
+
+    footer {
+      background: #1B0A19;
+      color: rgba(252,249,244,0.75);
+      padding: 36px 20px;
+      font-size: 13.5px;
+    }
+    .footer-inner {
+      max-width: 1140px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px;
+    }
+
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--plum); padding: 10px 14px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+      border-top: 1px solid rgba(212,168,83,0.25);
+    }
+    @media (min-width: 768px) { .mobile-bar { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">
+    <strong>Private design concept by Apex Agentics</strong> — not an official site. Fast, search-friendly hospitality front page for Raj Garden, Bushey.
+  </div>
+
+  <header>
+    <div class="header-inner">
+      <a href="#" class="logo">Raj Garden<span>Bushey · Hertfordshire</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#cuisine">Our Menu</a>
+        <a href="#dining">The Dining Room</a>
+        <a href="#book">Book a Table</a>
+      </nav>
+      <a href="#book" class="btn btn-brass">Book a Table</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-tag">217–219 Park Avenue · Bushey · 4.6 ★ (164 Reviews)</div>
+        <h1>An Opulent Indian Dining Experience in Bushey</h1>
+        <p>
+          Welcome to Raj Garden — pairing fresh seasonal produce, exotic vegetables, and time-honoured Indian recipes for a memorable evening in our dining room or a freshly cooked takeaway at home.
+        </p>
+        <div class="hero-ctas">
+          <a href="#book" class="btn btn-brass">Reserve a Table</a>
+          <a href="https://rajgardenbushey.co.uk/" target="_blank" rel="noopener" class="btn btn-outline-light">Order Takeaway</a>
+        </div>
+        <div style="font-size:13.5px; color:rgba(252,249,244,0.78);">
+          <strong>Direct Line:</strong> <a href="tel:01923493939" style="color:var(--brass); font-weight:700;">01923 493939</a> &nbsp;·&nbsp; 217–219 Park Avenue, Bushey, WD23 2DQ
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80" alt="Warm evening dining room atmosphere at Raj Garden Bushey">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cuisine">
+    <div class="eyebrow">Crafted to Order</div>
+    <h2>Dine-In &amp; Takeaway Favourites</h2>
+    <p style="color:var(--muted); max-width:600px;">Built as clean, fast-loading web pages that Google can read effortlessly — so Bushey diners find your restaurant first, not a blank JavaScript screen.</p>
+
+    <div class="cat-grid">
+      <div class="cat-card">
+        <h3>Starters &amp; Tandoori</h3>
+        <p>Aromatic clay-oven specialities, crisp starters and vibrant sharing plates prepared fresh to order.</p>
+      </div>
+      <div class="cat-card">
+        <h3>Classic &amp; Signature Curries</h3>
+        <p>Rich, balanced curries cooked with whole roasted spices, tender meats, seafood and exotic vegetables.</p>
+      </div>
+      <div class="cat-card">
+        <h3>Biryani, Sides &amp; Breads</h3>
+        <p>Fragrant basmati rice dishes, vegetable sides and warm naan breads baked fresh for the table.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:24px;">
+      <a href="https://rajgardenbushey.co.uk/" target="_blank" rel="noopener" class="btn btn-plum">View Full Menu &amp; Current Offers</a>
+    </div>
+  </section>
+
+  <section class="section" id="dining" style="padding-top:8px;">
+    <div class="feature-split">
+      <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=1200&q=80" alt="Freshly prepared Indian dishes">
+      <div>
+        <div class="eyebrow">Dine With Us</div>
+        <h2>Your Restaurant First, Takeaway One Tap Away</h2>
+        <p style="color:var(--muted); margin-bottom:16px;">
+          On mobile, guests should immediately see the warmth of Raj Garden on Park Avenue — with clear table booking, direct phone access, and your takeaway menu neatly organised right beside it.
+        </p>
+        <a href="tel:01923493939" class="btn btn-plum">Call 01923 493939</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="book" style="padding-top:8px;">
+    <div class="booking-grid">
+      <div class="card">
+        <div class="eyebrow">Reservations</div>
+        <h2 style="font-size:28px; margin-bottom:8px;">Book a Table at Raj Garden</h2>
+        <p style="font-size:14px; color:var(--muted);">Reserve online or call <a href="tel:01923493939" style="color:var(--plum); font-weight:700;">01923 493939</a>.</p>
+        <form id="rajForm" class="form-grid">
+          <div class="form-grid form-grid-2">
+            <div><label for="rName">Name</label><input id="rName" type="text" placeholder="Your name" required></div>
+            <div><label for="rPhone">Phone</label><input id="rPhone" type="tel" placeholder="07..." required></div>
+          </div>
+          <div class="form-grid form-grid-2">
+            <div><label for="rDate">Date</label><input id="rDate" type="date" required></div>
+            <div><label for="rGuests">Party Size</label><select id="rGuests"><option>2 Guests</option><option>4 Guests</option><option>6 Guests</option><option>8+ Guests</option></select></div>
+          </div>
+          <button type="submit" class="btn btn-plum" style="width:100%;">Request Booking</button>
+          <div class="feedback" id="rajFeedback">Design concept only — connects directly to your live booking calendar.</div>
+        </form>
+      </div>
+      <div class="card">
+        <div class="eyebrow">Visit &amp; Hours</div>
+        <h2 style="font-size:28px; margin-bottom:14px;">Park Avenue, Bushey</h2>
+        <p style="margin-bottom:12px;"><strong>Address:</strong><br>217–219 Park Avenue, Bushey, Hertfordshire, WD23 2DQ</p>
+        <p style="margin-bottom:12px;"><strong>Opening Hours:</strong><br>
+          Mon–Wed: 5:00 PM – 11:00 PM<br>
+          Sunday: 5:00 PM – 10:00 PM<br>
+          <span style="font-size:13px; color:var(--muted);">Call 01923 493939 for Thu–Sat hours &amp; festive times</span>
+        </p>
+        <p><strong>Email:</strong> <a href="mailto:info@rajgardenbushey.co.uk" style="text-decoration:underline;">info@rajgardenbushey.co.uk</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div><strong style="color:#fff;">Raj Garden</strong> · 217–219 Park Avenue, Bushey, WD23 2DQ · 01923 493939</div>
+      <div>Private design concept by Apex Agentics</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:01923493939" class="btn btn-outline-light" style="padding:10px;">Call 01923 493939</a>
+    <a href="#book" class="btn btn-brass" style="padding:10px;">Book a Table</a>
+  </div>
+
+  <script>
+    document.getElementById('rajForm').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('rajFeedback').style.display = 'block';
+    });
+  </script>
+</body>
+</html>

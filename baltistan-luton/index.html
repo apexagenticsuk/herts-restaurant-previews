@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Baltistan Luton — established 1995, fully licensed Indian & Balti restaurant and takeaway on Hitchin Road, Luton. Rated 4.9 stars.">
+  <title>Baltistan | Indian &amp; Balti Restaurant in Luton — Est. 1995</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --claret: #4e1322;
+      --claret-deep: #340b16;
+      --gold: #c28e34;
+      --ivory: #fdf9f3;
+      --ink: #25171b;
+      --muted: #67555a;
+      --card: #ffffff;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Source Sans 3', -apple-system, sans-serif;
+      background: var(--ivory); color: var(--ink); line-height: 1.6; overflow-x: hidden;
+    }
+    .concept-bar {
+      background: #23070e; color: #dcc5cb; font-size: 12px; text-align: center; padding: 8px 16px;
+    }
+    header {
+      background: var(--claret); color: #fff; position: sticky; top: 0; z-index: 40;
+      box-shadow: 0 4px 20px rgba(52, 11, 22, 0.22);
+    }
+    .nav {
+      max-width: 1140px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .brand {
+      font-family: 'Libre Baskerville', Georgia, serif; font-size: 1.35rem; font-weight: 700;
+      color: #fff; text-decoration: none;
+    }
+    .brand small { display: block; font-family: 'Source Sans 3', sans-serif; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #f0cf8b; font-weight: 600; }
+    .nav-links { display: none; gap: 24px; }
+    .nav-links a { color: #f4e6ea; text-decoration: none; font-size: 0.92rem; font-weight: 600; }
+    .nav-links a:hover { color: #f0cf8b; }
+    .btn-gold {
+      background: var(--gold); color: #1b0d10; text-decoration: none; font-weight: 700;
+      padding: 10px 18px; border-radius: 8px; font-size: 0.88rem; white-space: nowrap;
+    }
+    @media (min-width: 768px) { .nav-links { display: flex; } }
+
+    .hero {
+      background: linear-gradient(135deg, var(--claret-deep), var(--claret));
+      color: #fff; padding: 52px 20px 68px;
+    }
+    .hero-grid {
+      max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center;
+    }
+    @media (min-width: 880px) { .hero-grid { grid-template-columns: 1.1fr 0.9fr; gap: 48px; } }
+    .crest {
+      display: inline-flex; align-items: center; gap: 8px;
+      border: 1px solid rgba(240, 207, 139, 0.45); color: #f0cf8b;
+      padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 700;
+      letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 18px;
+    }
+    h1 {
+      font-family: 'Libre Baskerville', Georgia, serif;
+      font-size: clamp(2.1rem, 5vw, 3.35rem); line-height: 1.16; margin-bottom: 18px;
+    }
+    .hero p { color: #ecdce0; font-size: 1.06rem; max-width: 530px; margin-bottom: 28px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+    .btn-light {
+      background: #fff; color: var(--claret-deep); text-decoration: none; font-weight: 700;
+      padding: 13px 24px; border-radius: 8px; font-size: 0.95rem;
+    }
+    .btn-outline-light {
+      border: 1.5px solid rgba(255,255,255,0.45); color: #fff; text-decoration: none; font-weight: 600;
+      padding: 13px 22px; border-radius: 8px; font-size: 0.95rem;
+    }
+    .hero-img {
+      width: 100%; height: 390px; object-fit: cover; border-radius: 16px;
+      border: 3px solid rgba(240, 207, 139, 0.3); display: block;
+    }
+
+    section { padding: 64px 20px; }
+    .wrap { max-width: 1140px; margin: 0 auto; }
+    .eyebrow { color: var(--claret); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 6px; }
+    h2 { font-family: 'Libre Baskerville', Georgia, serif; font-size: clamp(1.75rem, 4vw, 2.4rem); color: var(--claret-deep); margin-bottom: 12px; }
+
+    .filter-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 26px; }
+    .f-btn {
+      background: #fff; border: 1px solid rgba(78,19,34,0.2); color: var(--claret);
+      padding: 9px 16px; border-radius: 999px; font-weight: 600; font-size: 0.88rem; cursor: pointer;
+    }
+    .f-btn.active { background: var(--claret); color: #fff; border-color: var(--claret); }
+    .dish-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 700px) { .dish-grid { grid-template-columns: 1fr 1fr; } }
+    .dish {
+      background: var(--card); border: 1px solid rgba(78,19,34,0.1); border-radius: 14px;
+      padding: 20px 22px; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px;
+    }
+    .dish h3 { font-family: 'Libre Baskerville', serif; font-size: 1.08rem; color: var(--claret-deep); margin-bottom: 4px; }
+    .dish p { font-size: 0.9rem; color: var(--muted); }
+    .price { font-weight: 700; font-size: 1.1rem; color: var(--claret); white-space: nowrap; }
+
+    .info-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
+    @media (min-width: 768px) { .info-grid { grid-template-columns: repeat(3, 1fr); } }
+    .card {
+      background: #fff; border: 1px solid rgba(78,19,34,0.1); border-radius: 16px; padding: 26px;
+    }
+    .card h3 { font-family: 'Libre Baskerville', serif; font-size: 1.2rem; color: var(--claret-deep); margin-bottom: 12px; }
+    .hours { list-style: none; display: grid; gap: 8px; font-size: 0.94rem; }
+    .hours li { display: flex; justify-content: space-between; border-bottom: 1px solid #f1e8ea; padding-bottom: 8px; }
+    .hours li:last-child { border-bottom: none; padding-bottom: 0; }
+    .social-link {
+      display: inline-flex; align-items: center; gap: 8px; margin-top: 14px;
+      background: var(--claret); color: #fff; text-decoration: none;
+      padding: 9px 14px; border-radius: 8px; font-size: 0.86rem; font-weight: 600;
+    }
+
+    footer { background: var(--claret-deep); color: #d8c2c7; padding: 36px 20px; font-size: 0.88rem; }
+    .foot { max-width: 1140px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+
+  <header>
+    <div class="nav">
+      <a class="brand" href="#top">Baltistan<small>Est. 1995 · Luton</small></a>
+      <nav class="nav-links">
+        <a href="#menu">Menu Highlights</a>
+        <a href="#hours">Hours &amp; Delivery</a>
+        <a href="#book">Book a Table</a>
+      </nav>
+      <a class="btn-gold" href="tel:01582413025">01582 413025</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="crest">Established 1995 · Fully Licensed · 4.9 ★</div>
+          <h1>Three decades of authentic Balti &amp; Indian cooking in Luton.</h1>
+          <p>Serving Hitchin Road since 1995 with richly spiced Balti specialities, freshly baked breads, and warm table service — available for dine-in, collection, and local delivery.</p>
+          <div class="cta-row">
+            <a class="btn-light" href="#book">Book a Table</a>
+            <a class="btn-outline-light" href="#menu">Explore Menu Highlights</a>
+          </div>
+          <div style="font-size:0.9rem;color:#f0cf8b;">Rated <strong>4.9 ★</strong> across 185 reviews · 317 Hitchin Road, Luton, LU2 7SL</div>
+        </div>
+        <img class="hero-img" src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=1400&q=80" alt="Traditional Indian Balti and naan at Baltistan Luton">
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="wrap">
+        <div class="eyebrow">Signature Dishes</div>
+        <h2>Menu highlights — readable on every phone</h2>
+        <p style="color:var(--muted);max-width:640px;">Direct from Baltistan's menu, styled cleanly in web text instead of a hard-to-read PDF download.</p>
+
+        <div class="filter-row">
+          <button class="f-btn active" data-cat="all">All Highlights</button>
+          <button class="f-btn" data-cat="balti">Balti Dishes</button>
+          <button class="f-btn" data-cat="sides">Rice &amp; Breads</button>
+        </div>
+
+        <div class="dish-grid" id="dish-grid">
+          <article class="dish" data-cat="balti">
+            <div>
+              <h3>Chicken Tikka Balti</h3>
+              <p>House-prepared Balti cooked to order with aromatic spices and fresh coriander.</p>
+            </div>
+            <div class="price">£10.95</div>
+          </article>
+          <article class="dish" data-cat="balti">
+            <div>
+              <h3>King Prawn Balti</h3>
+              <p>Succulent king prawns simmered in our signature Baltistan Balti sauce.</p>
+            </div>
+            <div class="price">£16.95</div>
+          </article>
+          <article class="dish" data-cat="sides">
+            <div>
+              <h3>Kashmir Pilau with Lychees</h3>
+              <p>Fragrant basmati pilau rice delicately finished with sweet lychees.</p>
+            </div>
+            <div class="price">£5.95</div>
+          </article>
+          <article class="dish" data-cat="sides">
+            <div>
+              <h3>Peshwari Nan</h3>
+              <p>Freshly baked tandoori flatbread with a lightly sweet, rich filling.</p>
+            </div>
+            <div class="price">£3.95</div>
+          </article>
+        </div>
+        <p style="margin-top:20px;font-size:0.9rem;color:var(--muted);">Looking for the complete dine-in or takeaway selection? Call <strong>01582 413025</strong> or link your live online ordering straight here.</p>
+      </div>
+    </section>
+
+    <section id="hours" style="background:#f5ede3;">
+      <div class="wrap">
+        <div class="eyebrow">Dine In · Collection · Delivery</div>
+        <h2>Opening times &amp; contact details</h2>
+        <div class="info-grid" style="margin-top:24px;">
+          <div class="card">
+            <h3>Opening Hours</h3>
+            <ul class="hours">
+              <li><span>Monday</span><strong>Closed</strong></li>
+              <li><span>Tue – Thu</span><strong>5:00pm – 11:00pm</strong></li>
+              <li><span>Fri – Sat</span><strong>5:00pm – 12:00am</strong></li>
+              <li><span>Sunday</span><strong>12:00pm – 10:00pm</strong></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Collection &amp; Delivery</h3>
+            <p style="color:var(--muted);margin-bottom:12px;">Collection and delivery run throughout evening service (Tuesday to Sunday). Call direct to place an order or link your online ordering portal.</p>
+            <p><strong>Telephone:</strong> <a href="tel:01582413025" style="color:var(--claret);font-weight:700;text-decoration:none;">01582 413025</a></p>
+            <p style="margin-top:6px;"><strong>Email:</strong> <a href="mailto:contact@baltistanluton.co.uk" style="color:var(--ink);">contact@baltistanluton.co.uk</a></p>
+          </div>
+          <div class="card" id="book">
+            <h3>Visit Baltistan</h3>
+            <p style="color:var(--muted);margin-bottom:12px;"><strong>317 Hitchin Road</strong><br>Luton, LU2 7SL<br>Fully Licensed Restaurant &amp; Takeaway</p>
+            <a class="btn-gold" href="tel:01582413025" style="display:inline-block;">Book a Table by Phone</a>
+            <div>
+              <a class="social-link" href="https://www.facebook.com/Baltistanrestaurant" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V22h3.3z"/></svg> Follow on Facebook</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div><strong>Baltistan</strong> · 317 Hitchin Road, Luton, LU2 7SL · Established 1995</div>
+      <div>© 2026 Baltistan Luton. All rights reserved. · Concept preview by Apex Agentics</div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.f-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        document.querySelectorAll('#dish-grid .dish').forEach(card => {
+          card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>

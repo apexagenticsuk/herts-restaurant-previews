@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>El bar de tapas — Authentic Spanish Tapas Bar in Stevenage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF5EC;
+      --surface: #FFFFFF;
+      --rioja: #6B1D2A;
+      --rioja-dark: #4E131D;
+      --saffron: #E6A817;
+      --ink: #1F1916;
+      --muted: #5F524A;
+      --line: rgba(31, 25, 22, 0.12);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      margin: 0;
+      font-family: 'Work Sans', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: clip;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .concept-bar {
+      background: var(--rioja-dark);
+      color: #F6E6C8;
+      text-align: center;
+      font-size: 0.74rem;
+      padding: 0.45rem 1rem;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(250, 245, 236, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; min-height: 68px; gap: 1rem; }
+    .brand { font-family: 'Abril Fatface', Georgia, serif; font-size: 1.45rem; color: var(--rioja); letter-spacing: 0.02em; }
+    .nav-links { display: none; gap: 1.6rem; font-weight: 600; font-size: 0.92rem; color: var(--muted); }
+    .nav-links a:hover { color: var(--rioja); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem;
+      padding: 0.72rem 1.25rem; border-radius: 999px; font-weight: 700; font-size: 0.9rem;
+      border: 1px solid transparent; cursor: pointer;
+    }
+    .btn-saffron { background: var(--saffron); color: var(--ink); }
+    .btn-saffron:hover { background: #D3960D; }
+    .btn-rioja { background: var(--rioja); color: #FFF; }
+    .btn-rioja:hover { background: var(--rioja-dark); }
+    .btn-sm { padding: 0.52rem 0.95rem; font-size: 0.84rem; }
+
+    .hero {
+      background:
+        linear-gradient(120deg, rgba(78,19,29,0.92) 0%, rgba(31,25,22,0.72) 100%),
+        url('https://images.unsplash.com/photo-1515443961218-a51367888e4b?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      color: #FFF;
+      padding: 4rem 0 3.75rem;
+    }
+    .hero-inner { max-width: 650px; }
+    .rating-pill {
+      display: inline-flex; align-items: center; gap: 0.45rem;
+      background: rgba(230,168,23,0.2); border: 1px solid rgba(230,168,23,0.55);
+      color: #FFE08A; padding: 0.35rem 0.85rem; border-radius: 999px;
+      font-size: 0.82rem; font-weight: 600; margin-bottom: 1rem;
+    }
+    h1, h2 { font-family: 'Abril Fatface', Georgia, serif; margin: 0; line-height: 1.12; font-weight: 400; }
+    h3 { margin: 0; font-weight: 700; }
+    .hero h1 { font-size: clamp(2.4rem, 6vw, 3.85rem); margin-bottom: 1rem; }
+    .hero p { color: #F1E5D8; font-size: 1.06rem; margin: 0 0 1.65rem; }
+
+    /* Tasting Offer Banner */
+    .offer-strip {
+      background: var(--saffron);
+      color: var(--ink);
+      padding: 1.25rem 0;
+    }
+    .offer-flex {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;
+    }
+    .offer-flex strong { font-size: 1.15rem; }
+
+    section.pad { padding: 3.25rem 0; }
+    .eyebrow { color: var(--rioja); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.35rem; }
+    .section-head { margin-bottom: 1.65rem; }
+    .section-head h2 { font-size: clamp(1.9rem, 4.5vw, 2.65rem); margin-bottom: 0.45rem; }
+    .section-head p { color: var(--muted); margin: 0; }
+
+    .cat-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+    .cat-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 18px;
+      overflow: hidden; display: flex; flex-direction: column;
+    }
+    .cat-card img { width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+    .cat-body { padding: 1.25rem; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 0.85rem; }
+    .cat-body p { margin: 0.35rem 0 0; color: var(--muted); font-size: 0.92rem; }
+
+    .visit-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 1.65rem; }
+    .info { display: grid; gap: 0.85rem; margin-top: 1rem; color: var(--muted); }
+    .info div { display: flex; gap: 0.7rem; align-items: flex-start; }
+    .info strong { color: var(--ink); display: block; }
+    form.contact-form { display: grid; gap: 0.8rem; margin-top: 1rem; }
+    input, textarea {
+      width: 100%; padding: 0.72rem 0.9rem; border-radius: 12px;
+      border: 1px solid var(--line); background: var(--bg); font-family: inherit; font-size: 0.95rem;
+    }
+    .socials { display: flex; gap: 0.6rem; margin-top: 1.2rem; }
+    .socials a {
+      width: 40px; height: 40px; border-radius: 999px; background: var(--bg);
+      border: 1px solid var(--line); display: inline-flex; align-items: center; justify-content: center; color: var(--rioja);
+    }
+    .socials a:hover { background: var(--rioja); color: #FFF; }
+    footer { border-top: 1px solid var(--line); padding: 2rem 0 2.5rem; text-align: center; color: var(--muted); font-size: 0.86rem; }
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .cat-grid { grid-template-columns: repeat(3, 1fr); }
+      .visit-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="brand">El bar de tapas</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#menus">Tapas &amp; Menus</a>
+        <a href="#visit">Book a Table</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div style="display:flex;gap:0.55rem;">
+        <a href="tel:01438721010" class="btn btn-rioja btn-sm"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
+        <a href="#visit" class="btn btn-saffron btn-sm">Book</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-inner">
+          <div class="rating-pill">★ 4.8 · 580 Reviews · Family-Run in Stevenage</div>
+          <h1>Stevenage's First Authentic Spanish Tapas Bar</h1>
+          <p>Small plates built for sharing, Spanish wines, and warm family hospitality at 5a Middle Row in the heart of Stevenage.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a href="#visit" class="btn btn-saffron">Book a Table</a>
+            <a href="tel:01438721010" class="btn" style="border:1px solid rgba(255,255,255,0.45);color:#FFF;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01438 721010</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="offer-strip">
+      <div class="wrap offer-flex">
+        <div><strong>Lunch Tasting Menu: 3 Tapas for £13.95</strong> — Served Tuesday to Sunday from 12:00</div>
+        <a href="#visit" class="btn btn-rioja btn-sm">Reserve Lunch</a>
+      </div>
+    </div>
+
+    <section id="menus" class="pad">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Mobile-Friendly Menus</div>
+          <h2>Eat, Share &amp; Sip the Spanish Way</h2>
+          <p>Clear, easy-to-read menu sections designed for phones — no squinting at tiny menu images or PDF downloads.</p>
+        </div>
+        <div class="cat-grid">
+          <article class="cat-card">
+            <img src="https://images.unsplash.com/photo-1515443961218-a51367888e4b?auto=format&fit=crop&w=1400&q=80" alt="Spanish tapas plates for sharing" />
+            <div class="cat-body">
+              <div><h3>Lunch Tasting Menu</h3><p>Enjoy 3 tapas for £13.95 — a delicious midday tour of our Spanish kitchen.</p></div>
+              <a href="#visit" class="btn btn-saffron btn-sm">View Full Menu</a>
+            </div>
+          </article>
+          <article class="cat-card">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80" alt="Evening tapas and small plates" />
+            <div class="cat-body">
+              <div><h3>Main Tapas Menu</h3><p>Authentic hot and cold tapas, sharing boards and classic Spanish favourites cooked fresh.</p></div>
+              <a href="#visit" class="btn btn-rioja btn-sm">View Full Menu</a>
+            </div>
+          </article>
+          <article class="cat-card">
+            <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1200&q=80" alt="Spanish wine poured at the bar" />
+            <div class="cat-body">
+              <div><h3>Spanish Wines &amp; Drinks</h3><p>Rioja, Cava, Sangria and Spanish beers curated to pair with every plate.</p></div>
+              <a href="#visit" class="btn btn-rioja btn-sm">View Drinks List</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="pad" style="padding-top:1rem;">
+      <div class="wrap visit-grid">
+        <div class="card">
+          <div class="eyebrow">Find Us</div>
+          <h2>5a Middle Row, Stevenage</h2>
+          <div class="info">
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span><strong>Address</strong>5a Middle Row, Stevenage, SG1 3AN</span></div>
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span><strong>Telephone</strong><a href="tel:01438721010">01438 721010</a></span></div>
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span><strong>Opening Hours</strong>Tue–Sat: 12:00 – 23:00<br/>Sunday: 12:00 – 21:00<br/>Monday: Closed</span></div>
+          </div>
+          <div class="socials" aria-label="Social media">
+            <a href="https://www.facebook.com/Elbartapasstevenage" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/></svg></a>
+            <a href="https://www.instagram.com/elbardetapas/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.22.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.05.41 2.22.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.22a3.7 3.7 0 0 1-.9 1.38 3.7 3.7 0 0 1-1.38.9c-.42.16-1.05.36-2.22.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.22-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.05-.41-2.22C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.22.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.05-.36 2.22-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.12 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.71 1.46 1.38 2.12a5.88 5.88 0 0 0 2.12 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.12-1.38 5.88 5.88 0 0 0 1.38-2.12c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.12A5.88 5.88 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
+          </div>
+        </div>
+        <div class="card" id="contact">
+          <div class="eyebrow">Book or Say Hola</div>
+          <h2>Send Us a Message</h2>
+          <p style="color:var(--muted); margin:0.4rem 0 0;">Send us a message and we'll get back to you, or call 01438 721010 to book straight away.</p>
+          <form class="contact-form" onsubmit="event.preventDefault(); this.querySelector('small').textContent='Concept preview — connects directly to your booking inbox (hola@elbardetapas.com).';">
+            <input type="text" placeholder="Your name" required />
+            <input type="tel" placeholder="Phone number or email" required />
+            <textarea rows="3" placeholder="Preferred date, time, and number of guests"></textarea>
+            <button type="submit" class="btn btn-rioja">Request Table</button>
+            <small style="color:var(--muted);"></small>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 El bar de tapas, Stevenage · Private design concept by Apex Agentics — not an official site.</p>
+    </div>
+  </footer>
+</body>
+</html>

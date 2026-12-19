@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>The Arch Restaurant — Turkish Meze &amp; Mangal in Borehamwood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FBF9F6;
+      --surface: #FFFFFF;
+      --oak: #26201C;
+      --ember: #B84A27;
+      --ember-dark: #93381B;
+      --bronze: #A37B49;
+      --muted: #645B54;
+      --line: rgba(38, 32, 28, 0.11);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      margin: 0;
+      font-family: 'Outfit', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--oak);
+      line-height: 1.6;
+      overflow-x: clip;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .concept-bar {
+      background: var(--oak); color: #E8DCD0; text-align: center;
+      font-size: 0.74rem; padding: 0.45rem 1rem;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 0 1.25rem; }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(251, 249, 246, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; min-height: 68px; gap: 1rem; }
+    .brand { font-family: 'Libre Baskerville', Georgia, serif; font-size: 1.35rem; font-weight: 700; }
+    .brand span { color: var(--ember); }
+    .nav-links { display: none; gap: 1.6rem; font-size: 0.92rem; color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--ember); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem;
+      padding: 0.72rem 1.25rem; border-radius: 8px; font-weight: 600; font-size: 0.9rem;
+      border: 1px solid transparent; cursor: pointer;
+    }
+    .btn-ember { background: var(--ember); color: #FFF; }
+    .btn-ember:hover { background: var(--ember-dark); }
+    .btn-outline { border-color: var(--oak); color: var(--oak); background: transparent; }
+    .btn-outline:hover { background: var(--oak); color: #FFF; }
+    .btn-sm { padding: 0.52rem 0.95rem; font-size: 0.84rem; }
+
+    .hero { padding: 2.5rem 0 3.25rem; }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; }
+    .heritage {
+      display: inline-block; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--bronze); margin-bottom: 0.8rem;
+    }
+    h1, h2, h3 { font-family: 'Libre Baskerville', Georgia, serif; margin: 0; line-height: 1.2; }
+    .hero h1 { font-size: clamp(2.1rem, 5.5vw, 3.35rem); margin-bottom: 1rem; }
+    .hero p { color: var(--muted); font-size: 1.04rem; margin: 0 0 1.6rem; max-width: 52ch; }
+    .arch-frame {
+      border-radius: 180px 180px 18px 18px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      border: 1px solid var(--line);
+      box-shadow: 0 18px 38px rgba(38, 32, 28, 0.12);
+    }
+    .arch-frame img { width: 100%; height: 100%; object-fit: cover; }
+
+    section.pad { padding: 3.25rem 0; }
+    .eyebrow { color: var(--ember); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.35rem; }
+    .section-head { margin-bottom: 1.65rem; }
+    .section-head h2 { font-size: clamp(1.8rem, 4.5vw, 2.5rem); margin-bottom: 0.45rem; }
+    .section-head p { color: var(--muted); margin: 0; }
+
+    .tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+    .tab {
+      background: var(--surface); border: 1px solid var(--line); color: var(--muted);
+      padding: 0.58rem 1.05rem; border-radius: 8px; font-family: inherit; font-weight: 600; cursor: pointer;
+    }
+    .tab.active { background: var(--oak); color: #FFF; border-color: var(--oak); }
+    .grid-menu { display: none; grid-template-columns: 1fr; gap: 0.9rem; }
+    .grid-menu.active { display: grid; }
+    .row-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+      padding: 1.15rem 1.3rem; display: flex; justify-content: space-between; gap: 1rem;
+    }
+    .row-card h3 { font-size: 1.08rem; margin-bottom: 0.25rem; }
+    .row-card p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+    .row-card .price { font-weight: 700; color: var(--ember); white-space: nowrap; }
+
+    .trust-band { background: #F3ECE2; }
+    .trust-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+    .trust-stat {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1.35rem;
+    }
+    .trust-stat strong { font-family: 'Libre Baskerville', serif; font-size: 1.6rem; color: var(--ember); display: block; margin-bottom: 0.25rem; }
+
+    .visit-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 1.6rem; }
+    .meta { display: grid; gap: 0.85rem; margin-top: 1rem; color: var(--muted); }
+    .meta div { display: flex; gap: 0.7rem; align-items: flex-start; }
+    .meta strong { color: var(--oak); display: block; }
+    .book-form { display: grid; gap: 0.8rem; margin-top: 1rem; }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+    input, select {
+      width: 100%; padding: 0.7rem 0.9rem; border-radius: 10px;
+      border: 1px solid var(--line); background: var(--bg); font-family: inherit; font-size: 0.94rem;
+    }
+    footer { border-top: 1px solid var(--line); padding: 2rem 0 2.5rem; text-align: center; color: var(--muted); font-size: 0.85rem; }
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 2.75rem; }
+      .grid-menu { grid-template-columns: 1fr 1fr; }
+      .trust-grid { grid-template-columns: repeat(3, 1fr); }
+      .visit-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="brand">The Arch<span>.</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#heritage">Heritage</a>
+        <a href="#visit">Book a Table</a>
+      </nav>
+      <div style="display:flex;gap:0.55rem;">
+        <a href="tel:02082075080" class="btn btn-outline btn-sm"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
+        <a href="#visit" class="btn btn-ember btn-sm">Reserve</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="heritage">Over Four Decades of Turkish Hospitality</div>
+          <h1>Authentic Turkish Meze &amp; Charcoal Mangal on Shenley Road</h1>
+          <p>Freshly whipped cold starters, sizzling charcoal skewers, and generous sharing platters served with rice and salad in Borehamwood.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a href="#visit" class="btn btn-ember">Book a Table</a>
+            <a href="tel:02082075080" class="btn btn-outline"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 020 8207 5080</a>
+          </div>
+        </div>
+        <div class="arch-frame">
+          <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1400&q=80" alt="Charcoal grilled Turkish mangal feast" />
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="pad">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">A La Carte &amp; Sharing</div>
+          <h2>Browse Our Menu Online</h2>
+          <p>All main course grills are served with rice and mixed salad — easy to read on any phone without downloading PDFs.</p>
+        </div>
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-k="starters">Cold Starters</button>
+          <button class="tab" data-k="grills">Charcoal Grills</button>
+          <button class="tab" data-k="platters">Sharing Platters &amp; Desserts</button>
+        </div>
+
+        <div class="grid-menu active" id="k-starters">
+          <div class="row-card"><div><h3>Humus (V)(N)</h3><p>Crushed chickpeas with tahini, olive oil, garlic and lemon juice.</p></div><div class="price">£6.90</div></div>
+          <div class="row-card"><div><h3>Tarama Salad</h3><p>Whipped cod roe prepared with olive oil and fresh lemon juice.</p></div><div class="price">£6.90</div></div>
+          <div class="row-card"><div><h3>Tabule (V)</h3><p>Parsley salad with fine bulgur, tomato, peppers and herbs.</p></div><div class="price">£6.90</div></div>
+          <div class="row-card"><div><h3>Cacik (V)</h3><p>Yoghurt, cucumber, fresh dill, garlic and olive oil.</p></div><div class="price">£6.90</div></div>
+          <div class="row-card"><div><h3>Kisir (V)</h3><p>Crushed wheat salad tossed with herbs, tomatoes and spring onions.</p></div><div class="price">£6.90</div></div>
+        </div>
+
+        <div class="grid-menu" id="k-grills">
+          <div class="row-card"><div><h3>Lamb Doner</h3><p>House special 100% lamb doner kebab served with rice and salad.</p></div><div class="price">£15.90</div></div>
+          <div class="row-card"><div><h3>Chicken Doner</h3><p>Seasoned chicken doner carved fresh, served with rice and salad.</p></div><div class="price">£15.90</div></div>
+          <div class="row-card"><div><h3>Mix Doner</h3><p>Lamb and chicken doner served with rice and mixed salad.</p></div><div class="price">£15.90</div></div>
+          <div class="row-card"><div><h3>Lamb Shish</h3><p>Marinated cubes of lamb grilled over charcoal on skewers.</p></div><div class="price">£18.40</div></div>
+          <div class="row-card"><div><h3>Cop Shish</h3><p>Tender small cubes of marinated lamb grilled over charcoal.</p></div><div class="price">£18.40</div></div>
+        </div>
+
+        <div class="grid-menu" id="k-platters">
+          <div class="row-card"><div><h3>The Arch Special (2–3 People)</h3><p>Cop Shish, Chicken Shish, Adana Kofte, Lamb Chops, Lamb Ribs, Chicken Wings, Lamb &amp; Chicken Doner with rice and salad.</p></div><div class="price">£56.90</div></div>
+          <div class="row-card"><div><h3>The Arch Platter (4–6 People)</h3><p>Cold &amp; Hot Mix Meze Platter plus Cop Shish, Chicken Shish, Chicken Beyti, Adana Kofte, Lamb Chops, Lamb Ribs &amp; Chicken Wings.</p></div><div class="price">£85.90</div></div>
+          <div class="row-card"><div><h3>Baklava</h3><p>Traditional Turkish layered pastry dessert sweetened with syrup.</p></div><div class="price">£5.20</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="heritage" class="pad trust-band">
+      <div class="wrap">
+        <div class="trust-grid">
+          <div class="trust-stat"><strong>40+ Years</strong><span>A Borehamwood Turkish dining heritage built on generous portions and welcoming service.</span></div>
+          <div class="trust-stat"><strong>4.5 ★ Rating</strong><span>Trusted by 146 diners for fresh charcoal mangal, mezes, and family celebrations.</span></div>
+          <div class="trust-stat"><strong>195 Shenley Rd</strong><span>Conveniently located in the heart of Borehamwood, WD6 1AW.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="pad">
+      <div class="wrap visit-grid">
+        <div class="card">
+          <div class="eyebrow">Visit The Arch</div>
+          <h2>Find Us in Borehamwood</h2>
+          <div class="meta">
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span><strong>Address</strong>195 Shenley Road, Borehamwood, WD6 1AW</span></div>
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span><strong>Telephone</strong><a href="tel:02082075080">020 8207 5080</a></span></div>
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span><strong>Hours &amp; Takeaway</strong>Call 020 8207 5080 for today's service times and collection orders.</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="eyebrow">Simple Reservations</div>
+          <h2>Book Without Hassle</h2>
+          <form class="book-form" onsubmit="event.preventDefault(); this.querySelector('small').textContent='Concept preview — simple, captcha-free booking form connects straight to your team.';">
+            <div class="two">
+              <input type="date" required />
+              <select><option>2 Guests</option><option>4 Guests</option><option>6 Guests</option><option>8+ Group</option></select>
+            </div>
+            <div class="two">
+              <input type="text" placeholder="Your name" required />
+              <input type="tel" placeholder="Phone number" required />
+            </div>
+            <button type="submit" class="btn btn-ember">Request Reservation</button>
+            <small style="color:var(--muted);">Or call us directly on <a href="tel:02082075080" style="text-decoration:underline;">020 8207 5080</a>.</small>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 The Arch Restaurant, Borehamwood · Private design concept by Apex Agentics — not an official site.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.grid-menu').forEach(g => g.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('k-' + btn.dataset.k).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

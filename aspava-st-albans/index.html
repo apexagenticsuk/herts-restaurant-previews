@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Aspava Restaurant — Traditional Turkish Kitchen in St Albans</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FBF7F0;
+      --surface: #FFFFFF;
+      --sand: #F2E8D8;
+      --ink: #231A14;
+      --muted: #66584D;
+      --gold: #C58B2A;
+      --gold-dark: #A5711D;
+      --terracotta: #9E3B24;
+      --line: rgba(35, 26, 20, 0.11);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: clip;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .concept-bar {
+      background: var(--ink);
+      color: #EADBC4;
+      text-align: center;
+      font-size: 0.75rem;
+      letter-spacing: 0.03em;
+      padding: 0.5rem 1rem;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(251, 247, 240, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 68px;
+    }
+    .brand {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+    }
+    .brand span { color: var(--gold); }
+    nav.desktop-nav { display: none; gap: 1.75rem; font-size: 0.92rem; font-weight: 500; color: var(--muted); }
+    nav.desktop-nav a:hover { color: var(--terracotta); }
+    .nav-actions { display: flex; align-items: center; gap: 0.6rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.72rem 1.25rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--gold); color: #FFFFFF; }
+    .btn-primary:hover { background: var(--gold-dark); }
+    .btn-outline { background: transparent; border-color: var(--ink); color: var(--ink); }
+    .btn-outline:hover { background: var(--ink); color: #FFF; }
+    .btn-sm { padding: 0.55rem 0.95rem; font-size: 0.84rem; }
+
+    /* Hero */
+    .hero { padding: 2.5rem 0 3.25rem; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: var(--sand);
+      color: var(--terracotta);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      line-height: 1.12;
+      margin: 0;
+    }
+    .hero h1 { font-size: clamp(2.5rem, 6vw, 4rem); font-weight: 600; margin-bottom: 1rem; }
+    .hero h1 em { color: var(--terracotta); font-style: italic; }
+    .hero p.lead { color: var(--muted); font-size: 1.05rem; margin: 0 0 1.65rem; max-width: 52ch; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.5rem; }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem 1.5rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+    }
+    .hero-meta span { display: inline-flex; align-items: center; gap: 0.4rem; }
+    .hero-photo-frame {
+      position: relative;
+      border-radius: 28px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      box-shadow: 0 22px 44px rgba(35, 26, 20, 0.14);
+    }
+    .hero-photo-frame img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-badge {
+      position: absolute;
+      bottom: 1rem;
+      left: 1rem;
+      background: rgba(251, 247, 240, 0.95);
+      padding: 0.65rem 1rem;
+      border-radius: 14px;
+      font-size: 0.85rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    }
+    .hero-badge strong { color: var(--terracotta); display: block; font-size: 0.95rem; }
+
+    /* Menu Section */
+    section { padding: 3.25rem 0; }
+    .section-head { margin-bottom: 1.75rem; }
+    .eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 0.4rem;
+    }
+    .section-head h2 { font-size: clamp(2rem, 4.5vw, 2.85rem); margin-bottom: 0.5rem; }
+    .section-head p { color: var(--muted); margin: 0; max-width: 58ch; }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.75rem;
+    }
+    .tab-btn {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      color: var(--muted);
+      padding: 0.6rem 1.15rem;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab-btn.active { background: var(--terracotta); color: #FFF; border-color: var(--terracotta); }
+    .menu-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    .menu-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 1.2rem 1.35rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+    .menu-card h3 { font-size: 1.3rem; font-weight: 600; margin-bottom: 0.25rem; }
+    .menu-card p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+    .price {
+      font-weight: 700;
+      color: var(--terracotta);
+      font-size: 1.05rem;
+      white-space: nowrap;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      background: var(--sand);
+      padding: 0.12rem 0.45rem;
+      border-radius: 6px;
+      margin-left: 0.35rem;
+      vertical-align: middle;
+    }
+    .panel { display: none; }
+    .panel.active { display: grid; }
+
+    /* Story & Gallery */
+    .story-band { background: var(--sand); }
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      align-items: center;
+    }
+    .triptych {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+    }
+    .triptych img {
+      border-radius: 16px;
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+    }
+    .triptych img.wide { grid-column: 1 / -1; aspect-ratio: 16/9; }
+
+    /* Booking / Contact Card */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 1.65rem;
+    }
+    .info-list { list-style: none; padding: 0; margin: 1.1rem 0 0; display: grid; gap: 0.85rem; }
+    .info-list li { display: flex; gap: 0.7rem; align-items: flex-start; color: var(--muted); font-size: 0.95rem; }
+    .info-list strong { color: var(--ink); display: block; }
+    .booking-form { display: grid; gap: 0.85rem; margin-top: 1rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+    label { display: block; font-size: 0.82rem; font-weight: 600; margin-bottom: 0.3rem; color: var(--muted); }
+    input, select {
+      width: 100%;
+      padding: 0.72rem 0.9rem;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+    .form-note { font-size: 0.82rem; color: var(--muted); margin: 0.25rem 0 0; }
+    .socials { display: flex; gap: 0.6rem; margin-top: 1.25rem; }
+    .social-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      background: var(--sand);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .social-btn:hover { background: var(--gold); color: #FFF; }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 2rem 0 2.5rem;
+      font-size: 0.86rem;
+      color: var(--muted);
+      text-align: center;
+    }
+    @media (min-width: 768px) {
+      nav.desktop-nav { display: flex; }
+      .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 3rem; }
+      .menu-grid { grid-template-columns: 1fr 1fr; }
+      .story-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
+      .visit-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+  <header>
+    <div class="wrap nav-row">
+      <a href="#" class="brand">ASPAVA<span>.</span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#menu">Menus</a>
+        <a href="#story">Our Kitchen</a>
+        <a href="#visit">Find Us</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="tel:01727810384" class="btn btn-outline btn-sm"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
+        <a href="#visit" class="btn btn-primary btn-sm">Book a Table</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="pill">St Albans · Traditional Turkish Family Cooking</div>
+          <h1>Warm Anatolian hospitality in the <em>heart of St Albans</em></h1>
+          <p class="lead">Freshly prepared cold and hot mezes, charcoal-grilled dishes, and welcoming family service right beside The Alban Arena — built to comfort everyone around the table.</p>
+          <div class="cta-row">
+            <a href="#visit" class="btn btn-primary">Reserve a Table</a>
+            <a href="tel:01727810384" class="btn btn-outline"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01727 810384</a>
+          </div>
+          <div class="hero-meta">
+            <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> The Alban Arena, Civic Close, St Albans AL1 3LD</span>
+            <span>★ 4.3 · 189 guest reviews</span>
+          </div>
+        </div>
+        <div class="hero-photo-frame">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=80" alt="Turkish meze and charcoal grill table spread" />
+          <div class="hero-badge">
+            <strong>Pre-theatre &amp; Family Dining</strong>
+            Steps from The Alban Arena
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Fresh From The Kitchen</div>
+          <h2>Explore Our Menus</h2>
+          <p>Read dishes straight on your phone — no broken PDF links or pinching to zoom.</p>
+        </div>
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-tab="cold" role="tab" aria-selected="true">Cold Mezes</button>
+          <button class="tab-btn" data-tab="hot" role="tab" aria-selected="false">Hot Mezes</button>
+          <button class="tab-btn" data-tab="more" role="tab" aria-selected="false">Lunch, Drinks &amp; Takeaway</button>
+        </div>
+
+        <div class="menu-grid panel active" id="tab-cold">
+          <article class="menu-card">
+            <div><h3>Hummus <span class="tag">V</span></h3><p>Rich chickpea puree flavoured with garlic, tahini and olive oil.</p></div>
+            <div class="price">£4.95</div>
+          </article>
+          <article class="menu-card">
+            <div><h3>Baba Gaboush <span class="tag">V</span></h3><p>Smoked aubergine puree mixed with yoghurt, garlic, olive oil and herbs.</p></div>
+            <div class="price">£4.95</div>
+          </article>
+          <article class="menu-card">
+            <div><h3>Cacık <span class="tag">V</span></h3><p>Finely chopped cucumber with strained yoghurt, crushed garlic and herbs.</p></div>
+            <div class="price">£4.95</div>
+          </article>
+          <article class="menu-card">
+            <div><h3>Dolma <span class="tag">V</span> <span class="tag">N</span></h3><p>Vine leaves stuffed with seasoned rice, herbs and traditional spices.</p></div>
+            <div class="price">£4.95</div>
+          </article>
+          <article class="menu-card">
+            <div><h3>Tarama Salad <span class="tag">G</span></h3><p>Classic whipped cod roe dip prepared with olive oil and lemon.</p></div>
+            <div class="price">£5.50</div>
+          </article>
+        </div>
+
+        <div class="menu-grid panel" id="tab-hot">
+          <article class="menu-card">
+            <div><h3>Aspava-Style Falafel <span class="tag">V</span> <span class="tag">G</span></h3><p>Crisp chickpea and herb patties served warm with house dip.</p></div>
+            <div class="price">£5.90</div>
+          </article>
+          <article class="menu-card">
+            <div><h3>Hummus with Grilled Sujuk</h3><p>Warm creamy hummus topped with roasted grilled Turkish spicy sausage.</p></div>
+            <div class="price">£6.50</div>
+          </article>
+          <article class="menu-card">
+            <div><h3>Grilled Halloumi</h3><p>Golden chargrilled Cyprus halloumi cheese served hot.</p></div>
+            <div class="price">£6.50</div>
+          </article>
+          <article class="menu-card">
+            <div><h3>Calamari <span class="tag">G</span></h3><p>Lightly fried tender squid rings served with tartare sauce and lemon.</p></div>
+            <div class="price">£7.95</div>
+          </article>
+          <article class="menu-card">
+            <div><h3>King Prawns</h3><p>Succulent king prawns cooked to order with garlic and Mediterranean seasoning.</p></div>
+            <div class="price">£7.95</div>
+          </article>
+        </div>
+
+        <div class="menu-grid panel" id="tab-more">
+          <article class="menu-card">
+            <div><h3>Main &amp; Lunch Menus</h3><p>Charcoal grills, family platters, vegetarian mains and weekday lunch favourites.</p></div>
+            <a href="tel:01727810384" class="btn btn-outline btn-sm">Ask Kitchen</a>
+          </article>
+          <article class="menu-card">
+            <div><h3>Wine, Cocktails &amp; Desserts</h3><p>Turkish wines, house cocktails and traditional sweet finishes.</p></div>
+            <a href="#visit" class="btn btn-outline btn-sm">Book Table</a>
+          </article>
+          <article class="menu-card">
+            <div><h3>Takeaway Orders</h3><p>Call us directly to place your collection order from our fresh kitchen.</p></div>
+            <a href="tel:01727810384" class="btn btn-primary btn-sm">Call to Order</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="story-band">
+      <div class="wrap story-grid">
+        <div>
+          <div class="eyebrow">Our Story</div>
+          <h2>Family Recipes, Generous Tables</h2>
+          <p style="color:var(--muted); margin: 1rem 0 1.25rem;">At Aspava, every meal starts with fresh mezes meant for sharing. Whether you are joining us before a show at The Alban Arena, celebrating with family, or stopping in for cocktails and warm bread, our kitchen focuses on genuine Turkish flavour and relaxed hospitality.</p>
+          <a href="#visit" class="btn btn-primary">Plan Your Visit</a>
+        </div>
+        <div class="triptych">
+          <img class="wide" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1400&q=80" alt="Sharing plates and grilled dishes" />
+          <img src="https://images.unsplash.com/photo-1577906096429-f73c2c312435?auto=format&fit=crop&w=1000&q=80" alt="Freshly made hummus meze" />
+          <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=1000&q=80" alt="Evening cocktail service" />
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="wrap visit-grid">
+        <div class="card">
+          <div class="eyebrow">Visit Aspava</div>
+          <h2>Find Us in St Albans</h2>
+          <ul class="info-list">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <div><strong>Address</strong>The Alban Arena, Civic Close, St Albans, AL1 3LD</div></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <div><strong>Telephone</strong><a href="tel:01727810384">01727 810384</a></div></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <div><strong>Opening Hours</strong>Please call 01727 810384 to confirm today's lunch and dinner sittings.</div></li>
+          </ul>
+          <div class="socials" aria-label="Social media">
+            <a class="social-btn" href="https://www.facebook.com/aspavastalbans/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/></svg></a>
+            <a class="social-btn" href="https://www.instagram.com/aspavastalbans/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.22.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.05.41 2.22.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.22a3.7 3.7 0 0 1-.9 1.38 3.7 3.7 0 0 1-1.38.9c-.42.16-1.05.36-2.22.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.22-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.05-.41-2.22C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.22.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.05-.36 2.22-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.12 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.71 1.46 1.38 2.12a5.88 5.88 0 0 0 2.12 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.12-1.38 5.88 5.88 0 0 0 1.38-2.12c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.12A5.88 5.88 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
+            <a class="social-btn" href="https://twitter.com/Aspavastalbans" target="_blank" rel="noopener" aria-label="X"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="eyebrow">Reservations</div>
+          <h2>Request a Table</h2>
+          <form class="booking-form" onsubmit="event.preventDefault(); this.querySelector('.form-note').textContent='Concept preview — live bookings connect straight to your reservation system or phone.';">
+            <div class="form-row">
+              <div><label for="a-date">Date</label><input id="a-date" type="date" required /></div>
+              <div><label for="a-guests">Guests</label><select id="a-guests"><option>2 Guests</option><option>4 Guests</option><option>6 Guests</option><option>8+ Group</option></select></div>
+            </div>
+            <div class="form-row">
+              <div><label for="a-name">Your Name</label><input id="a-name" type="text" placeholder="Full name" required /></div>
+              <div><label for="a-phone">Phone</label><input id="a-phone" type="tel" placeholder="07..." required /></div>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Booking Request</button>
+            <p class="form-note">Or call us directly on <a href="tel:01727810384" style="text-decoration:underline;">01727 810384</a> for same-day tables.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 Aspava Restaurant, St Albans · Private design concept by Apex Agentics — not an official site.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+        document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected','true');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

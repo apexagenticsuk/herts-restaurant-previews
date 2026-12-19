@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Tarla Restaurant — Turkish Meze &amp; Grill in Stevenage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --sand: #F6F2EB;
+      --teal: #0E7C7B;
+      --teal-dark: #094D4C;
+      --ink: #1C2424;
+      --muted: #566363;
+      --line: rgba(28, 36, 36, 0.11);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      margin: 0;
+      font-family: 'Nunito Sans', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: clip;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .concept-bar {
+      background: var(--teal-dark); color: #D7F0EE; text-align: center;
+      font-size: 0.74rem; padding: 0.45rem 1rem;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 0 1.25rem; }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; min-height: 68px; gap: 1rem; }
+    .brand { font-family: 'Marcellus', Georgia, serif; font-size: 1.55rem; letter-spacing: 0.08em; color: var(--teal-dark); }
+    .nav-links { display: none; gap: 1.6rem; font-weight: 600; font-size: 0.94rem; color: var(--muted); }
+    .nav-links a:hover { color: var(--teal); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem;
+      padding: 0.72rem 1.25rem; border-radius: 10px; font-weight: 700; font-size: 0.9rem;
+      border: 1px solid transparent; cursor: pointer;
+    }
+    .btn-teal { background: var(--teal); color: #FFF; }
+    .btn-teal:hover { background: var(--teal-dark); }
+    .btn-sand { background: var(--sand); color: var(--teal-dark); border-color: rgba(14,124,123,0.22); }
+    .btn-sm { padding: 0.52rem 0.95rem; font-size: 0.84rem; }
+
+    .hero {
+      background: linear-gradient(135deg, #094D4C 0%, #0E7C7B 100%);
+      color: #FFF;
+      padding: 3rem 0 3.5rem;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; }
+    .pill {
+      display: inline-block; background: rgba(255,255,255,0.16); color: #E8FAF8;
+      font-size: 0.8rem; font-weight: 700; padding: 0.35rem 0.85rem; border-radius: 999px; margin-bottom: 0.9rem;
+    }
+    h1, h2, h3 { font-family: 'Marcellus', Georgia, serif; margin: 0; line-height: 1.16; font-weight: 400; }
+    .hero h1 { font-size: clamp(2.25rem, 6vw, 3.65rem); margin-bottom: 0.95rem; }
+    .hero p { color: #DDF2F0; font-size: 1.05rem; margin: 0 0 1.6rem; max-width: 50ch; }
+    .hero-img { border-radius: 18px; overflow: hidden; aspect-ratio: 4/3; box-shadow: 0 20px 40px rgba(0,0,0,0.22); }
+    .hero-img img { width: 100%; height: 100%; object-fit: cover; }
+
+    section.pad { padding: 3.25rem 0; }
+    .eyebrow { color: var(--teal); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.35rem; }
+    .section-head { margin-bottom: 1.65rem; }
+    .section-head h2 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); margin-bottom: 0.45rem; }
+    .section-head p { color: var(--muted); margin: 0; }
+
+    .tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+    .tab {
+      background: var(--sand); border: 1px solid var(--line); color: var(--muted);
+      padding: 0.58rem 1.1rem; border-radius: 999px; font-family: inherit; font-weight: 700; cursor: pointer;
+    }
+    .tab.active { background: var(--teal); color: #FFF; border-color: var(--teal); }
+    .dishes { display: none; grid-template-columns: 1fr; gap: 0.95rem; }
+    .dishes.active { display: grid; }
+    .dish-card {
+      background: var(--bg); border: 1px solid var(--line); border-radius: 14px;
+      padding: 1.2rem 1.3rem; display: flex; justify-content: space-between; gap: 1rem;
+    }
+    .dish-card h3 { font-size: 1.2rem; margin-bottom: 0.2rem; }
+    .dish-card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+    .dish-card .price { font-weight: 700; color: var(--teal-dark); white-space: nowrap; font-size: 1.05rem; }
+
+    .family-band { background: var(--sand); }
+    .family-grid { display: grid; grid-template-columns: 1fr; gap: 1.75rem; align-items: center; }
+    .family-grid img { border-radius: 16px; width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+
+    .visit-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+    .box { background: var(--sand); border-radius: 18px; padding: 1.65rem; border: 1px solid var(--line); }
+    .info { display: grid; gap: 0.85rem; margin-top: 1rem; color: var(--muted); }
+    .info div { display: flex; gap: 0.7rem; align-items: flex-start; }
+    .info strong { color: var(--ink); display: block; }
+    .socials { display: flex; gap: 0.6rem; margin-top: 1.2rem; }
+    .socials a {
+      width: 40px; height: 40px; border-radius: 10px; background: #FFF; border: 1px solid var(--line);
+      display: inline-flex; align-items: center; justify-content: center; color: var(--teal-dark);
+    }
+    .socials a:hover { background: var(--teal); color: #FFF; }
+    footer { border-top: 1px solid var(--line); padding: 2rem 0 2.5rem; text-align: center; color: var(--muted); font-size: 0.86rem; }
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 2.75rem; }
+      .dishes { grid-template-columns: 1fr 1fr; }
+      .family-grid { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+      .visit-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="brand">TARLA</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#story">Family Kitchen</a>
+        <a href="#visit">Book &amp; Hours</a>
+      </nav>
+      <div style="display:flex;gap:0.5rem;">
+        <a href="tel:01438350404" class="btn btn-sand btn-sm"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
+        <a href="#visit" class="btn btn-teal btn-sm">Book Online</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="pill">★ 4.8 · 210 Reviews · Middle Row, Stevenage</div>
+          <h1>Traditional Family-Run Turkish Meze &amp; Grill</h1>
+          <p>Charcoal-grilled lamb and mixed shish, fresh sea bass, and generous meze platters cooked over live flame in the heart of Stevenage.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a href="#visit" class="btn" style="background:#FFF;color:var(--teal-dark);">Book a Table Online</a>
+            <a href="tel:01438350404" class="btn" style="border:1px solid rgba(255,255,255,0.45);color:#FFF;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01438 350 404</a>
+          </div>
+        </div>
+        <div class="hero-img">
+          <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=1200&q=80" alt="Mediterranean grilled sea bass and Turkish grill dishes" />
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="pad">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Read Right On Your Phone</div>
+          <h2>Signature Dishes</h2>
+          <p>No PDF downloads needed — browse real favourites from our Turkish meze and charcoal grill menu.</p>
+        </div>
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-tr="grill">Charcoal Grill</button>
+          <button class="tab" data-tr="specials">House Specials &amp; Fish</button>
+          <button class="tab" data-tr="meze">Sharing Meze</button>
+        </div>
+
+        <div class="dishes active" id="tr-grill">
+          <div class="dish-card"><div><h3>Lamb Shish</h3><p>Tender marinated lamb cubes grilled over charcoal.</p></div><div class="price">£29.50</div></div>
+          <div class="dish-card"><div><h3>Mix Shish</h3><p>Chargrilled combination of marinated lamb and chicken skewers.</p></div><div class="price">£29.50</div></div>
+          <div class="dish-card"><div><h3>Lamb Beyti</h3><p>Spiced minced lamb chargrilled with garlic and herbs.</p></div><div class="price">£22.50</div></div>
+        </div>
+
+        <div class="dishes" id="tr-specials">
+          <div class="dish-card"><div><h3>Sea Bass</h3><p>Whole chargrilled sea bass finished with Mediterranean herbs and lemon.</p></div><div class="price">£23.90</div></div>
+          <div class="dish-card"><div><h3>Lamb Moussaka</h3><p>Slow-cooked layered aubergine, minced lamb and rich tomato sauce.</p></div><div class="price">£19.90</div></div>
+        </div>
+
+        <div class="dishes" id="tr-meze">
+          <div class="dish-card"><div><h3>Mix Cold Starter</h3><p>Generous sharing selection of traditional homemade Turkish cold mezes.</p></div><div class="price">£28.90</div></div>
+          <div class="dish-card"><div><h3>Full Restaurant &amp; Drinks Menu</h3><p>Ask our team for vegetarian platters, kids' dishes and Turkish wines.</p></div><a href="#visit" class="btn btn-sand btn-sm">Book Table</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="pad family-band">
+      <div class="wrap family-grid">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1400&q=80" alt="Turkish sharing dishes and charcoal grill" />
+        <div>
+          <div class="eyebrow">Family Hospitality</div>
+          <h2 style="font-size:clamp(1.85rem,4.5vw,2.5rem); margin-bottom:0.75rem;">Open Every Day Until Late</h2>
+          <p style="color:var(--muted); margin:0 0 1.25rem;">Tarla brings together traditional Turkish recipes, lively weekend dining until midnight on Fridays and Saturdays, and attentive family service at 23-25 Middle Row.</p>
+          <a href="#visit" class="btn btn-teal">Reserve Your Table</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="pad">
+      <div class="wrap visit-grid">
+        <div class="box">
+          <div class="eyebrow">Find Tarla</div>
+          <h2>23-25 Middle Row, Stevenage</h2>
+          <div class="info">
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span><strong>Address</strong>23-25 Middle Row, Stevenage, SG1 3AW</span></div>
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span><strong>Telephone</strong><a href="tel:01438350404">01438 350 404</a></span></div>
+            <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> <span><strong>Opening Hours</strong>Mon–Thu &amp; Sun: 12:00pm – 11:00pm<br/>Fri–Sat: 12:00pm – 12:00am</span></div>
+          </div>
+          <div class="socials" aria-label="Social media">
+            <a href="https://www.facebook.com/tarlarestaurant/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/></svg></a>
+            <a href="https://www.instagram.com/tarlarestaurant/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.22.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.05.41 2.22.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.22a3.7 3.7 0 0 1-.9 1.38 3.7 3.7 0 0 1-1.38.9c-.42.16-1.05.36-2.22.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.22-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.05-.41-2.22C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.22.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.05-.36 2.22-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.12 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.71 1.46 1.38 2.12a5.88 5.88 0 0 0 2.12 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.12-1.38 5.88 5.88 0 0 0 1.38-2.12c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.12A5.88 5.88 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="eyebrow">Online Reservations</div>
+          <h2>Book Your Table</h2>
+          <p style="color:var(--muted); margin:0.65rem 0 1.25rem;">Reserve online or call us directly on 01438 350 404 for same-day tables and group celebrations.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a href="tel:01438350404" class="btn btn-teal"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call 01438 350 404</a>
+            <a href="mailto:tarlarestaurant@hotmail.com" class="btn btn-sand">Send Enquiry</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 Tarla Restaurant, Stevenage · Private design concept by Apex Agentics — not an official site.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.dishes').forEach(d => d.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tr-' + btn.dataset.tr).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

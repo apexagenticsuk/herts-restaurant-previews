@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Sfizio — Family-Run Italian Restaurant in Ware, Hertfordshire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --espresso: #1E1C1A;
+      --olive: #3D5A3E;
+      --olive-dark: #2C432D;
+      --tomato: #B83B2A;
+      --cream: #F8F4EC;
+      --cream-alt: #EFE8DB;
+      --ink: #221F1C;
+      --muted: #635B53;
+      --white: #FFFFFF;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+      font-family: 'Outfit', -apple-system, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 72px;
+    }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+    h1, h2, h3 { font-family: 'Libre Baskerville', Georgia, serif; font-weight: 700; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    .concept-bar {
+      background: var(--espresso);
+      color: rgba(248, 244, 236, 0.85);
+      font-size: 12px;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    .concept-bar strong { color: #E2B86B; }
+
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(248, 244, 236, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(30, 28, 26, 0.1);
+    }
+    .header-inner {
+      max-width: 1140px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand { font-family: 'Libre Baskerville', serif; font-size: 24px; color: var(--espresso); letter-spacing: 0.06em; }
+    .brand small { display: block; font-family: 'Outfit', sans-serif; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--olive); font-weight: 600; }
+    nav { display: none; gap: 26px; font-size: 14px; font-weight: 500; }
+    nav a:hover { color: var(--tomato); }
+    @media (min-width: 820px) { nav { display: flex; } }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 11px 20px; border-radius: 10px; font-size: 14px; font-weight: 600;
+      cursor: pointer; border: none; transition: all 0.15s ease;
+    }
+    .btn-olive { background: var(--olive); color: var(--white); }
+    .btn-olive:hover { background: var(--olive-dark); }
+    .btn-tomato { background: var(--tomato); color: var(--white); }
+    .btn-outline { border: 1.5px solid var(--espresso); color: var(--espresso); background: transparent; }
+
+    .hero {
+      max-width: 1140px; margin: 0 auto; padding: 36px 20px 60px;
+      display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center;
+    }
+    @media (min-width: 880px) { .hero { grid-template-columns: 1.05fr 0.95fr; padding: 52px 20px 72px; } }
+    .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--tomato); margin-bottom: 12px; }
+    .hero h1 { font-size: clamp(32px, 5vw, 50px); line-height: 1.15; margin-bottom: 18px; color: var(--espresso); }
+    .hero p { font-size: 16px; color: var(--muted); max-width: 500px; margin-bottom: 24px; }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+    .hero-photo { border-radius: 20px; overflow: hidden; aspect-ratio: 4/3; box-shadow: 0 22px 44px rgba(30,28,26,0.14); }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+
+    .set-menu-banner {
+      background: var(--espresso);
+      color: var(--cream);
+      border-radius: 20px;
+      padding: 28px 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .set-menu-banner h2 { font-size: clamp(22px, 3.5vw, 30px); color: #fff; margin-bottom: 6px; }
+    .price-pill {
+      background: var(--tomato);
+      color: #fff;
+      font-weight: 700;
+      font-size: 20px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .section { max-width: 1140px; margin: 0 auto; padding: 60px 20px; }
+    .section h2 { font-size: clamp(26px, 4vw, 38px); margin-bottom: 12px; color: var(--espresso); }
+
+    .menu-cards { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 26px; }
+    @media (min-width: 720px) { .menu-cards { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1000px) { .menu-cards { grid-template-columns: repeat(4, 1fr); } }
+    .m-card {
+      background: var(--white); border-radius: 16px; padding: 24px 20px;
+      border: 1px solid rgba(30,28,26,0.08);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+    }
+    .m-card h3 { font-size: 19px; color: var(--espresso); margin-bottom: 6px; }
+    .m-card p { font-size: 13.5px; color: var(--muted); }
+    .m-link { font-size: 13.5px; font-weight: 700; color: var(--olive); }
+
+    .events-split {
+      background: var(--cream-alt); border-radius: 22px; padding: 32px 24px;
+      display: grid; grid-template-columns: 1fr; gap: 28px; align-items: center;
+    }
+    @media (min-width: 820px) { .events-split { grid-template-columns: 1fr 1fr; padding: 44px; } }
+    .events-split img { border-radius: 16px; aspect-ratio: 4/3; object-fit: cover; width: 100%; }
+
+    .booking-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    @media (min-width: 820px) { .booking-grid { grid-template-columns: 1.1fr 0.9fr; } }
+    .card { background: var(--white); border-radius: 18px; padding: 28px 24px; border: 1px solid rgba(30,28,26,0.08); }
+    .form-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 16px; }
+    @media (min-width: 520px) { .form-grid-2 { grid-template-columns: 1fr 1fr; } }
+    label { display: block; font-size: 12.5px; font-weight: 600; margin-bottom: 4px; }
+    input, select { width: 100%; padding: 11px 14px; border-radius: 10px; border: 1px solid rgba(30,28,26,0.2); background: var(--cream); font: inherit; font-size: 14px; }
+    .feedback { display: none; margin-top: 10px; font-size: 13px; color: var(--olive); font-weight: 600; }
+
+    .hours-table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 14px; }
+    .hours-table td { padding: 7px 0; border-bottom: 1px solid rgba(30,28,26,0.08); }
+    .hours-table td:last-child { text-align: right; font-weight: 600; }
+
+    footer { background: var(--espresso); color: rgba(248,244,236,0.78); padding: 36px 20px; font-size: 13.5px; }
+    .footer-inner { max-width: 1140px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+    .social-icon {
+      width: 38px; height: 38px; border-radius: 50%; background: rgba(255,255,255,0.1);
+      display: inline-flex; align-items: center; justify-content: center; color: var(--cream);
+    }
+    .social-icon:hover { background: var(--olive); }
+
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--white); border-top: 1px solid rgba(30,28,26,0.12);
+      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    @media (min-width: 768px) { .mobile-bar { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">
+    <strong>Private design concept by Apex Agentics</strong> — not an official site. Modern, booking-ready front page for Sfizio, Ware.
+  </div>
+
+  <header>
+    <div class="header-inner">
+      <a href="#" class="brand">SFIZIO<small>Family-Run Italian · Ware</small></a>
+      <nav aria-label="Primary">
+        <a href="#menus">Menus</a>
+        <a href="#evenings">Themed Evenings</a>
+        <a href="#book">Book a Table</a>
+      </nav>
+      <a href="#book" class="btn btn-olive">Book a Table</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">46–47 Church Street · Ware · 4.4 ★ (70 Reviews)</div>
+        <h1>A Family-Run Italian Restaurant in the Heart of Ware</h1>
+        <p>
+          Welcome to Sfizio — warm Italian cooking, seasonal specials, and lively themed evenings and tribute nights on Church Street. Dine in with us, pre-book our midweek set menu, or order takeaway during opening hours.
+        </p>
+        <div class="hero-ctas">
+          <a href="#book" class="btn btn-olive">Book a Table Online</a>
+          <a href="tel:01920463933" class="btn btn-outline">Call 01920 463933</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=80" alt="Warm Italian dining table at Sfizio Ware">
+      </div>
+    </section>
+
+    <div style="padding: 0 20px;">
+      <div class="set-menu-banner">
+        <div>
+          <div style="font-size:12px; text-transform:uppercase; letter-spacing:0.14em; color:#E2B86B; font-weight:700; margin-bottom:4px;">Tuesday to Thursday · Pre-Booked</div>
+          <h2>Two-Course Midweek Set Menu</h2>
+          <p style="color:rgba(248,244,236,0.82); font-size:14.5px;">Enjoy a starter and main course — available Tuesday to Thursday when pre-booked.</p>
+        </div>
+        <div class="price-pill">£19.95 pp</div>
+      </div>
+    </div>
+
+    <section class="section" id="menus">
+      <div class="eyebrow">Menus</div>
+      <h2>Explore Our Kitchen</h2>
+      <p style="color:var(--muted); max-width:600px;">Use the buttons below to view our current menus — cleanly organised for mobile and desktop diners, with takeaway available during normal opening hours.</p>
+
+      <div class="menu-cards">
+        <div class="m-card">
+          <div>
+            <h3>Main Menu</h3>
+            <p>Classic Italian antipasti, handmade pasta, meat, fish and traditional desserts.</p>
+          </div>
+          <a class="m-link" href="https://sfizio-restaurant.com/menus/" target="_blank" rel="noopener">View Main Menu →</a>
+        </div>
+        <div class="m-card">
+          <div>
+            <h3>Specials Board</h3>
+            <p>Seasonal dishes and chef’s fresh market favourites updated regularly.</p>
+          </div>
+          <a class="m-link" href="https://sfizio-restaurant.com/menus/" target="_blank" rel="noopener">View Specials →</a>
+        </div>
+        <div class="m-card">
+          <div>
+            <h3>Tue–Thu Set Menu</h3>
+            <p>Starter &amp; main course for £19.95 per person (pre-booked tables only).</p>
+          </div>
+          <a class="m-link" href="https://sfizio-restaurant.com/menus/" target="_blank" rel="noopener">View Set Menu →</a>
+        </div>
+        <div class="m-card">
+          <div>
+            <h3>Wine &amp; Drinks</h3>
+            <p>Carefully selected Italian wines, aperitifs, spirits and coffees.</p>
+          </div>
+          <a class="m-link" href="https://sfizio-restaurant.com/menus/" target="_blank" rel="noopener">View Drinks →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="evenings" style="padding-top:12px;">
+      <div class="events-split">
+        <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1200&q=80" alt="Freshly prepared Italian pasta dish">
+        <div>
+          <div class="eyebrow">Entertainment &amp; Celebrations</div>
+          <h2>Themed Evenings, Tribute Acts &amp; Festive Dining</h2>
+          <p style="color:var(--muted); margin-bottom:16px;">
+            Sfizio is famous in Ware for lively themed evenings, tribute nights, and festive celebrations — great food paired with an unforgettable atmosphere.
+          </p>
+          <a href="#book" class="btn btn-tomato">Enquire or Book a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="book" style="padding-top:12px;">
+      <div class="booking-grid">
+        <div class="card">
+          <div class="eyebrow">Online Table Request</div>
+          <h2 style="font-size:26px; margin-bottom:8px;">Book a Table at Sfizio</h2>
+          <p style="font-size:14px; color:var(--muted);">Request a table online 24/7 or call us directly on <a href="tel:01920463933" style="color:var(--olive); font-weight:700;">01920 463933</a>.</p>
+          <form id="sfizioForm" class="form-grid">
+            <div class="form-grid form-grid-2">
+              <div><label for="sName">Your Name</label><input id="sName" type="text" placeholder="Full name" required></div>
+              <div><label for="sPhone">Phone</label><input id="sPhone" type="tel" placeholder="07..." required></div>
+            </div>
+            <div class="form-grid form-grid-2">
+              <div><label for="sDate">Date</label><input id="sDate" type="date" required></div>
+              <div><label for="sGuests">Guests</label><select id="sGuests"><option>2 Guests</option><option>4 Guests</option><option>6 Guests</option><option>Group / Tribute Night</option></select></div>
+            </div>
+            <button type="submit" class="btn btn-olive" style="width:100%;">Request Reservation</button>
+            <div class="feedback" id="sfizioFeedback">Concept preview — on the live site this sends straight to enquiries@sfizio-restaurant.com or your booking diary.</div>
+          </form>
+        </div>
+
+        <div class="card">
+          <div class="eyebrow">Opening Hours &amp; Location</div>
+          <h2 style="font-size:26px; margin-bottom:8px;">46–47 Church Street, Ware</h2>
+          <p style="font-size:14px; color:var(--muted);">Hertfordshire, SG12 9EW · <a href="mailto:enquiries@sfizio-restaurant.com" style="text-decoration:underline;">enquiries@sfizio-restaurant.com</a></p>
+          <table class="hours-table" aria-label="Opening hours">
+            <tr><td>Monday</td><td>Closed</td></tr>
+            <tr><td>Tuesday</td><td>17:00 – 22:30</td></tr>
+            <tr><td>Wednesday – Thursday</td><td>12:00 – 15:00 &amp; 17:00 – 22:30</td></tr>
+            <tr><td>Friday – Sunday</td><td>12:00 – 23:00</td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div><strong style="color:#fff;">Sfizio Italian Restaurant</strong> · 46–47 Church Street, Ware, SG12 9EW · 01920 463933</div>
+      <a class="social-icon" href="https://www.facebook.com/sfizio.ware.1" target="_blank" rel="noopener" aria-label="Sfizio on Facebook">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V22h3.3z"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:01920463933" class="btn btn-outline" style="padding:10px;">Call 01920 463933</a>
+    <a href="#book" class="btn btn-olive" style="padding:10px;">Book a Table</a>
+  </div>
+
+  <script>
+    document.getElementById('sfizioForm').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('sfizioFeedback').style.display = 'block';
+    });
+  </script>
+</body>
+</html>

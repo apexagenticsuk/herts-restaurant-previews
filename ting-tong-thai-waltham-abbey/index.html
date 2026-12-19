@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Ting Tong Thai Cafe in Waltham Abbey — freshly cooked Thai food by our Thai chef on Darby Drive, EN9 1EQ. Rated 4.9 stars.">
+  <title>Ting Tong Thai Cafe | Fresh Thai Kitchen in Waltham Abbey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f6f2e8;
+      --olive: #273c2c;
+      --chili: #c9562f;
+      --ink: #29221d;
+      --muted: #655a51;
+      --card: #fffdf9;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Nunito Sans', -apple-system, sans-serif;
+      background: var(--paper); color: var(--ink); line-height: 1.6; overflow-x: hidden;
+    }
+    .concept-bar {
+      background: #1b2a1f; color: #c8d8cb; font-size: 12px; text-align: center; padding: 8px 16px;
+    }
+    header {
+      background: rgba(246, 242, 232, 0.95); backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(39, 60, 44, 0.12); position: sticky; top: 0; z-index: 40;
+    }
+    .nav {
+      max-width: 1120px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .brand {
+      font-family: 'Lora', Georgia, serif; font-size: 1.38rem; font-weight: 700;
+      color: var(--olive); text-decoration: none;
+    }
+    .brand span { color: var(--chili); }
+    .nav-links { display: none; gap: 24px; }
+    .nav-links a { color: var(--ink); text-decoration: none; font-size: 0.92rem; font-weight: 600; }
+    .call-pill {
+      background: var(--chili); color: #fff; text-decoration: none;
+      padding: 9px 16px; border-radius: 999px; font-size: 0.86rem; font-weight: 700; white-space: nowrap;
+    }
+    @media (min-width: 768px) { .nav-links { display: flex; } }
+
+    .hero {
+      max-width: 1120px; margin: 0 auto; padding: 44px 20px 64px;
+      display: grid; grid-template-columns: 1fr; gap: 32px; align-items: center;
+    }
+    @media (min-width: 880px) { .hero { grid-template-columns: 1.05fr 0.95fr; padding: 64px 20px 80px; gap: 48px; } }
+    .tag {
+      display: inline-block; background: #e5ecdf; color: var(--olive);
+      font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 6px 14px; border-radius: 999px; margin-bottom: 16px;
+    }
+    h1 {
+      font-family: 'Lora', Georgia, serif; font-size: clamp(2.2rem, 5vw, 3.5rem);
+      line-height: 1.12; color: var(--olive); margin-bottom: 16px;
+    }
+    .hero p { color: var(--muted); font-size: 1.04rem; max-width: 520px; margin-bottom: 26px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .btn-olive {
+      background: var(--olive); color: #fff; text-decoration: none; font-weight: 700;
+      padding: 13px 24px; border-radius: 10px; font-size: 0.94rem; border: none; cursor: pointer;
+    }
+    .btn-chili {
+      background: var(--chili); color: #fff; text-decoration: none; font-weight: 700;
+      padding: 13px 24px; border-radius: 10px; font-size: 0.94rem;
+    }
+    .hero-img {
+      width: 100%; height: 400px; object-fit: cover; border-radius: 22px;
+      box-shadow: 0 20px 48px rgba(39, 60, 44, 0.14); display: block;
+    }
+
+    section { padding: 60px 20px; }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .eyebrow { color: var(--chili); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 6px; }
+    h2 { font-family: 'Lora', Georgia, serif; font-size: clamp(1.8rem, 4vw, 2.5rem); color: var(--olive); margin-bottom: 10px; }
+
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 24px; }
+    .pill-btn {
+      background: var(--card); border: 1px solid rgba(39,60,44,0.2); color: var(--olive);
+      padding: 8px 16px; border-radius: 999px; font-weight: 700; font-size: 0.86rem; cursor: pointer;
+    }
+    .pill-btn.active { background: var(--olive); color: #fff; border-color: var(--olive); }
+    .menu-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 700px) { .menu-grid { grid-template-columns: 1fr 1fr; } }
+    .item {
+      background: var(--card); border: 1px solid rgba(39,60,44,0.1); border-radius: 14px;
+      padding: 18px 20px; display: flex; justify-content: space-between; align-items: flex-start; gap: 14px;
+    }
+    .item h3 { font-family: 'Lora', serif; font-size: 1.1rem; color: var(--olive); margin-bottom: 4px; }
+    .item p { font-size: 0.9rem; color: var(--muted); }
+    .item .price { font-weight: 700; color: var(--chili); font-size: 1.08rem; white-space: nowrap; }
+
+    .split { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    @media (min-width: 820px) { .split { grid-template-columns: 1fr 1fr; } }
+    .box { background: var(--card); border: 1px solid rgba(39,60,44,0.1); border-radius: 18px; padding: 28px; }
+    .hours-list { list-style: none; display: grid; gap: 9px; margin: 14px 0; font-size: 0.94rem; }
+    .hours-list li { display: flex; justify-content: space-between; border-bottom: 1px solid #ece6d9; padding-bottom: 8px; }
+    .hours-list li:last-child { border-bottom: none; }
+    .form { display: grid; gap: 12px; margin-top: 14px; }
+    .form input, .form select {
+      width: 100%; padding: 12px 14px; border-radius: 10px;
+      border: 1px solid rgba(39,60,44,0.2); background: #fff; font-family: inherit;
+    }
+
+    footer { background: var(--olive); color: #cbd9ce; padding: 36px 20px; font-size: 0.86rem; }
+    .foot { max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+
+  <header>
+    <div class="nav">
+      <a class="brand" href="#top">Ting Tong <span>Thai Cafe</span></a>
+      <nav class="nav-links">
+        <a href="#menu">Sit-Down Menu</a>
+        <a href="#visit">Hours &amp; Location</a>
+        <a href="#book">Reserve</a>
+      </nav>
+      <a class="call-pill" href="tel:01992711700">01992 711 700</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div>
+        <div class="tag">Waltham Abbey · 4.9 ★ (103 Reviews)</div>
+        <h1>Fresh Thai cooking made to order by our Thai chef.</h1>
+        <p>All of our food is freshly made by our Thai chef right here on Darby Drive in Waltham Abbey — vibrant soups, aromatic curries, and crisp starters for relaxed café dining or takeaway.</p>
+        <div class="btn-row">
+          <a class="btn-chili" href="#book">Reserve a Table</a>
+          <a class="btn-olive" href="tel:01992711700">Call 01992 711 700</a>
+        </div>
+        <div style="font-size:0.9rem;color:var(--muted);">1 Darby Drive, Waltham Abbey, EN9 1EQ</div>
+      </div>
+      <img class="hero-img" src="https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=1400&q=80" alt="Freshly prepared Thai dishes at Ting Tong Thai Cafe">
+    </section>
+
+    <section id="menu" style="background:#efe9dc;">
+      <div class="wrap">
+        <div class="eyebrow">Live Mobile Menu</div>
+        <h2>Menu favourites — no 2024 PDF required</h2>
+        <p style="color:var(--muted);max-width:620px;">Browse our sit-down highlights effortlessly on any phone. Filter by course below.</p>
+        <div class="pills">
+          <button class="pill-btn active" data-course="all">All Favourites</button>
+          <button class="pill-btn" data-course="starter">Starters &amp; Salads</button>
+          <button class="pill-btn" data-course="soup">Thai Soups</button>
+          <button class="pill-btn" data-course="curry">Curries</button>
+        </div>
+
+        <div class="menu-grid" id="tt-menu">
+          <article class="item" data-course="starter">
+            <div><h3>Satay Gai</h3><p>Marinated grilled chicken skewers served with classic peanut satay sauce.</p></div>
+            <div class="price">£9.75</div>
+          </article>
+          <article class="item" data-course="starter">
+            <div><h3>Som Tam</h3><p>Crisp, zesty Thai papaya salad tossed with lime, chilli, and herbs.</p></div>
+            <div class="price">£12.25</div>
+          </article>
+          <article class="item" data-course="soup">
+            <div><h3>Tom Yum (Chicken)</h3><p>Fragrant hot and sour Thai soup infused with lemongrass and galangal.</p></div>
+            <div class="price">£10.25</div>
+          </article>
+          <article class="item" data-course="soup">
+            <div><h3>Thom Kha (Chicken)</h3><p>Silky coconut soup gently spiced with galangal, kaffir lime, and fresh herbs.</p></div>
+            <div class="price">£10.25</div>
+          </article>
+          <article class="item" data-course="curry">
+            <div><h3>Green Curry (Chicken)</h3><p>Authentic Thai green curry simmered with coconut milk and aromatic basil.</p></div>
+            <div class="price">£12.75</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="wrap split">
+        <div class="box">
+          <div class="eyebrow">Opening Times</div>
+          <h2 style="font-size:1.75rem;">Visit us in Waltham Abbey</h2>
+          <ul class="hours-list">
+            <li><span>Mon – Thu</span><strong>17:00 – 22:30</strong></li>
+            <li><span>Fri – Sat</span><strong>12:00 – 22:30</strong></li>
+            <li><span>Sunday</span><strong>13:00 – 21:00</strong></li>
+          </ul>
+          <p style="font-size:0.84rem;color:var(--muted);margin-bottom:14px;">Tip: Call 01992 711 700 to confirm Monday/Tuesday opening or bank holiday hours.</p>
+          <p><strong>Address:</strong> 1 Darby Drive, Waltham Abbey, EN9 1EQ</p>
+          <p style="margin-top:6px;"><strong>Telephone:</strong> <a href="tel:01992711700" style="color:var(--chili);font-weight:700;text-decoration:none;">01992 711 700</a></p>
+        </div>
+
+        <div class="box" id="book">
+          <div class="eyebrow">Online Table Request</div>
+          <h2 style="font-size:1.75rem;">Reserve your table</h2>
+          <p style="color:var(--muted);font-size:0.92rem;">Prefer to book online instead of calling? Send a quick request or call us directly on 01992 711 700.</p>
+          <form class="form" id="tt-form">
+            <input type="text" placeholder="Your name" required>
+            <input type="tel" placeholder="Phone number" required>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+              <input type="date" required>
+              <select><option>2 Guests</option><option>4 Guests</option><option>6 Guests</option></select>
+            </div>
+            <button type="submit" class="btn-olive">Request Table</button>
+            <div id="tt-msg" style="font-size:0.86rem;color:var(--olive);font-weight:700;min-height:18px;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div><strong>Ting Tong Thai Cafe</strong> · 1 Darby Drive, Waltham Abbey, EN9 1EQ</div>
+      <div>© 2026 Ting Tong Thai Cafe · Concept preview by Apex Agentics</div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.pill-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.pill-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const c = btn.dataset.course;
+        document.querySelectorAll('#tt-menu .item').forEach(el => {
+          el.style.display = (c === 'all' || el.dataset.course === c) ? 'flex' : 'none';
+        });
+      });
+    });
+    document.getElementById('tt-form').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('tt-msg').textContent = 'Demo preview: in the live site this sends your request straight to Ting Tong Thai Cafe (or call 01992 711 700).';
+    });
+  </script>
+</body>
+</html>
