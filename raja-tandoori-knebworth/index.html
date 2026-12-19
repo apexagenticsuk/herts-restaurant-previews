@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Raja Tandoori Cuisine — Indian Restaurant &amp; Takeaway in Knebworth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --linen: #F9F6F0;
+      --white: #FFFFFF;
+      --plum: #3B1728;
+      --plum-deep: #260E1A;
+      --saffron: #C87A28;
+      --ink: #1E1A1C;
+      --muted: #5C5458;
+      --line: #E5DDD2;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Nunito Sans', system-ui, sans-serif;
+      background: var(--linen);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 74px;
+    }
+    img { max-width: 100%; display: block; }
+    .concept-bar {
+      background: var(--plum-deep);
+      color: #E5D7DE;
+      text-align: center;
+      font-size: 0.78rem;
+      padding: 8px 16px;
+    }
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(59, 23, 40, 0.97);
+      color: #fff;
+      border-bottom: 1px solid rgba(200, 122, 40, 0.35);
+    }
+    .nav-wrap {
+      max-width: 1100px; margin: 0 auto; padding: 14px 20px;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .brand {
+      font-family: 'Merriweather', Georgia, serif;
+      font-size: 1.2rem; font-weight: 700;
+      color: #F7DEC0; text-decoration: none;
+    }
+    .nav-links { display: none; gap: 22px; align-items: center; font-size: 0.92rem; font-weight: 600; }
+    .nav-links a { color: #EADCE3; text-decoration: none; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 8px;
+      font-weight: 700; font-size: 0.92rem;
+      text-decoration: none; border: 1.5px solid transparent; cursor: pointer;
+    }
+    .btn-saffron { background: var(--saffron); color: #fff; }
+    .btn-saffron:hover { background: #A8641E; }
+    .btn-plum { background: var(--plum); color: #fff; }
+    .btn-ghost { border-color: rgba(247, 222, 192, 0.6); color: #F7DEC0; background: transparent; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    .hero {
+      background: var(--plum);
+      color: #fff;
+      padding: 44px 0 60px;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 30px; align-items: center; }
+    .eyebrow {
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: #F1BE82; margin-bottom: 10px;
+    }
+    h1, h2, h3 { font-family: 'Merriweather', Georgia, serif; line-height: 1.2; margin: 0; }
+    .hero h1 { font-size: clamp(2rem, 6vw, 3.1rem); margin-bottom: 14px; }
+    .hero p { color: #E4D6DD; font-size: 1.03rem; margin: 0 0 24px; max-width: 52ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+    .hero-img { border-radius: 16px; overflow: hidden; aspect-ratio: 4/3; border: 1px solid rgba(255,255,255,0.14); }
+    .hero-img img { width: 100%; height: 100%; object-fit: cover; }
+    .notice-strip {
+      background: #FFF6EB;
+      border-bottom: 1px solid #EDD8BE;
+      padding: 14px 0;
+      font-size: 0.92rem;
+      color: #6B3F12;
+      text-align: center;
+    }
+    section.pad { padding: 56px 0; }
+    .filter-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 24px; }
+    .f-btn {
+      padding: 8px 16px; border-radius: 999px;
+      border: 1px solid var(--line); background: #fff;
+      color: var(--muted); font-family: inherit; font-weight: 700; cursor: pointer;
+    }
+    .f-btn.active { background: var(--plum); color: #fff; border-color: var(--plum); }
+    .menu-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .dish {
+      background: #fff; border: 1px solid var(--line); border-radius: 12px;
+      padding: 20px; display: flex; justify-content: space-between; align-items: flex-start; gap: 14px;
+    }
+    .dish h3 { font-size: 1.08rem; color: var(--plum); margin-bottom: 4px; }
+    .dish p { margin: 0; font-size: 0.88rem; color: var(--muted); }
+    .price { font-weight: 700; color: var(--saffron); font-size: 1.05rem; white-space: nowrap; }
+    .photo-duo { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 28px; }
+    .photo-duo img { border-radius: 14px; aspect-ratio: 16/10; width: 100%; object-fit: cover; }
+    .visit-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 26px; }
+    .hours-row { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 0.94rem; }
+    .hours-row:last-child { border-bottom: none; }
+    footer { background: var(--plum); color: #DECED6; padding: 32px 0; font-size: 0.86rem; }
+    .mobile-bar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      background: var(--plum); border-top: 1px solid rgba(200, 122, 40, 0.4);
+      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    .mobile-bar .btn { width: 100%; padding: 11px; font-size: 0.86rem; }
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+      .nav-links { display: flex; }
+      .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 44px; }
+      .menu-grid { grid-template-columns: repeat(2, 1fr); }
+      .photo-duo { grid-template-columns: 1fr 1fr; }
+      .visit-grid { grid-template-columns: 1fr 1fr; }
+      .mobile-bar { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">Raja Tandoori Cuisine</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#visit">Hours &amp; Location</a>
+        <a class="btn btn-saffron" href="tel:01438813321"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01438 813321</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Knebworth · Established Tandoori House</div>
+          <h1>Classic Indian Tandoori Dining &amp; Collection in Knebworth.</h1>
+          <p>Traditional clay-oven grills, spiced seafood and aromatic Indian classics on London Road — with a clear, phone-friendly menu you can read without zooming.</p>
+          <div class="hero-actions">
+            <a class="btn btn-saffron" href="tel:01438813321"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call to Book a Table</a>
+            <a class="btn btn-ghost" href="#menu">Browse Menu</a>
+          </div>
+          <p style="font-size: 0.9rem; margin: 0;"><strong>4.7 ★</strong> (89 reviews) · 129 London Road, Knebworth SG3 6EX</p>
+        </div>
+        <div class="hero-img">
+          <img src="https://images.unsplash.com/photo-1505253758473-96b7015fcd40?auto=format&fit=crop&w=1600&q=80" alt="Traditional Indian tandoori dishes">
+        </div>
+      </div>
+    </section>
+
+    <div class="notice-strip">
+      <div class="container"><strong>Dine In &amp; Takeaway:</strong> Eat in with us on London Road or call <a href="tel:01438813321" style="color: var(--plum); font-weight: 700;">01438 813321</a> for collection takeaway (collection only).</div>
+    </div>
+
+    <section id="menu" class="pad">
+      <div class="container">
+        <div class="eyebrow" style="color: var(--saffron);">Easy-To-Read Menu</div>
+        <h2 style="font-size: clamp(1.75rem, 4.5vw, 2.4rem); color: var(--plum);">Tandoori &amp; House Highlights</h2>
+        <p style="color: var(--muted); max-width: 58ch; margin: 8px 0 0;">Read our signature dishes directly on your phone — no scanned flipbook required.</p>
+
+        <div class="filter-row" role="tablist">
+          <button class="f-btn active" data-c="all" role="tab" aria-selected="true">All Highlights</button>
+          <button class="f-btn" data-c="grill" role="tab" aria-selected="false">Tandoori Grills</button>
+          <button class="f-btn" data-c="seafood" role="tab" aria-selected="false">Seafood Specials</button>
+          <button class="f-btn" data-c="starter" role="tab" aria-selected="false">Starters</button>
+        </div>
+
+        <div class="menu-grid" id="rajaGrid">
+          <div class="dish" data-c="grill">
+            <div><h3>Tandoori Mixed Grill</h3><p>Clay-oven selection of tandoori favourites</p></div>
+            <span class="price">£17.95</span>
+          </div>
+          <div class="dish" data-c="grill">
+            <div><h3>Jumbo Mixed Grill</h3><p>Generous mixed tandoori platter</p></div>
+            <span class="price">£19.95</span>
+          </div>
+          <div class="dish" data-c="seafood">
+            <div><h3>Raja Salmon</h3><p>House-spiced tandoori salmon speciality</p></div>
+            <span class="price">£20.95</span>
+          </div>
+          <div class="dish" data-c="seafood">
+            <div><h3>Raja Tilapia</h3><p>House-spiced tilapia cooked to order</p></div>
+            <span class="price">£18.95</span>
+          </div>
+          <div class="dish" data-c="starter">
+            <div><h3>Onion Bhajee</h3><p>Crisp spiced onion starter</p></div>
+            <span class="price">£4.50</span>
+          </div>
+        </div>
+
+        <div class="photo-duo">
+          <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=1000&q=80" alt="Charcoal-cooked tandoori chicken">
+          <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=1000&q=80" alt="Rich Indian curry served with naan">
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="pad" style="padding-top: 0;">
+      <div class="container visit-grid">
+        <div class="card">
+          <div class="eyebrow" style="color: var(--saffron);">Opening Hours</div>
+          <h2 style="font-size: 1.65rem; color: var(--plum); margin-bottom: 12px;">Single Clear Schedule</h2>
+          <div class="hours-row"><span>Sunday – Wednesday</span><strong>17:30 – 22:30</strong></div>
+          <div class="hours-row"><span>Thursday</span><strong>12:00–14:00 &amp; 17:30–22:30</strong></div>
+          <div class="hours-row"><span>Friday – Saturday</span><strong>12:00–14:00 &amp; 17:30–23:00</strong></div>
+          <p style="font-size: 0.85rem; color: var(--muted); margin: 12px 0 0;">Hours shown in one consistent place — please call <a href="tel:01438813321" style="color: var(--plum); font-weight: 700;">01438 813321</a> to confirm bank holiday or late-evening times.</p>
+        </div>
+        <div class="card">
+          <div class="eyebrow" style="color: var(--saffron);">Bookings &amp; Collection</div>
+          <h2 style="font-size: 1.65rem; color: var(--plum); margin-bottom: 12px;">Visit Raja Tandoori</h2>
+          <p style="color: var(--muted); margin: 0 0 12px;">129 London Road, Knebworth SG3 6EX</p>
+          <p style="margin: 0 0 20px;"><strong>Telephone:</strong> <a href="tel:01438813321" style="color: var(--plum); font-weight: 700; text-decoration: none; font-size: 1.1rem;">01438 813321</a></p>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+            <a class="btn btn-plum" href="tel:01438813321"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call to Book or Collect</a>
+            <a class="btn" style="border-color: var(--plum); color: var(--plum);" href="https://maps.google.com/?q=129+London+Road,+Knebworth+SG3+6EX" target="_blank" rel="noopener">Directions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;">
+      <div>© 2026 Raja Tandoori Cuisine · 129 London Road, Knebworth SG3 6EX</div>
+      <div>Private concept preview</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" role="region" aria-label="Quick actions">
+    <a class="btn btn-saffron" href="tel:01438813321"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call to Book</a>
+    <a class="btn btn-ghost" href="#menu">View Menu</a>
+  </div>
+
+  <script>
+    const fBtns = document.querySelectorAll('.f-btn');
+    const rCards = document.querySelectorAll('#rajaGrid .dish');
+    fBtns.forEach(b => b.addEventListener('click', () => {
+      fBtns.forEach(x => { x.classList.remove('active'); x.setAttribute('aria-selected', 'false'); });
+      b.classList.add('active');
+      b.setAttribute('aria-selected', 'true');
+      const c = b.dataset.c;
+      rCards.forEach(d => { d.style.display = (c === 'all' || d.dataset.c === c) ? 'flex' : 'none'; });
+    }));
+  </script>
+</body>
+</html>

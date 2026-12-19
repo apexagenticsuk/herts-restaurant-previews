@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Remos Village, traditional Italian restaurant at 267 Field End Road, Eastcote, serving Italian and continental food for over 45 years.">
+<title>Remos Village — Traditional Italian Restaurant, Eastcote</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14213A;--navy2:#1C2C4A;--terra:#B5502F;--terra-d:#8E3C21;--cream:#F8F3EA;--stone:#EDE4D4;--ink:#1B1B1B;--muted:#6A6258;--gold:#C8A96A}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Josefin Sans',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;overflow-x:hidden;padding-bottom:74px;font-weight:400}
+@media(min-width:900px){body{padding-bottom:0}}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.1}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.concept{background:#0B1426;color:#e8dfcf;font-size:12px;text-align:center;padding:7px 14px}
+header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;border-bottom:1px solid rgba(200,169,106,.4)}
+.hd{max-width:1140px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{line-height:1}
+.brand b{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:28px}
+.brand small{display:block;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:3px}
+nav{display:none;gap:26px;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;font-weight:600;font-size:14px;letter-spacing:.12em;text-transform:uppercase;border:1px solid transparent;transition:.15s;cursor:pointer;text-align:center}
+.btn-terra{background:var(--terra);color:#fff}
+.btn-terra:hover{background:var(--terra-d)}
+.btn-gold{border-color:var(--gold);color:var(--gold)}
+.btn-gold:hover{background:rgba(200,169,106,.12)}
+.btn-navy{border-color:var(--navy);color:var(--navy)}
+.hd .btn{padding:9px 14px;font-size:12px}
+.hd .call{display:none}
+@media(min-width:900px){nav{display:flex}.hd .call{display:inline-flex}}
+.hero{background:var(--navy);color:#fff}
+.hero-grid{display:grid}
+.hero-copy{padding:46px 20px 40px;text-align:center}
+.est{display:inline-block;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);color:var(--gold);letter-spacing:.34em;text-transform:uppercase;font-size:12px;padding:6px 4px}
+.hero h1{font-size:clamp(54px,14vw,104px);font-style:italic;font-weight:500;margin:18px 0 6px}
+.hero .tag{font-family:'Cormorant Garamond',serif;font-size:clamp(20px,4.5vw,28px);letter-spacing:.08em}
+.hero .addr{color:#c9c2b4;margin-top:10px;letter-spacing:.06em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px}
+.hero-img img{width:100%;height:280px;object-fit:cover}
+@media(min-width:900px){
+ .hero-grid{grid-template-columns:1fr 1fr;min-height:600px}
+ .hero-copy{display:flex;flex-direction:column;justify-content:center;padding:60px 50px}
+ .hero-img img{height:100%}
+}
+section{padding:64px 0}
+.kicker{color:var(--terra);letter-spacing:.3em;text-transform:uppercase;font-size:12px;font-weight:600}
+h2.sec{font-size:clamp(34px,7vw,54px);margin:6px 0 16px}
+.intro-grid{display:grid;gap:30px;align-items:center}
+.intro p+p{margin-top:12px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.fact{background:var(--stone);padding:14px;text-align:center}
+.fact b{display:block;font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--navy)}
+.fact span{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+@media(min-width:900px){.intro-grid{grid-template-columns:1.1fr .9fr}.intro-grid img{height:440px;object-fit:cover;width:100%}}
+.intro-grid img{width:100%;height:280px;object-fit:cover}
+.menus{background:var(--navy);color:#f3ecdf}
+.menus .kicker{color:var(--gold)}
+.mtabs{display:flex;gap:0;flex-wrap:wrap;border-bottom:1px solid rgba(200,169,106,.35);margin:18px 0 26px}
+.mtab{background:none;border:none;color:#bfb7a8;font:600 13px 'Josefin Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:12px 16px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.mtab[aria-selected="true"]{color:var(--gold);border-color:var(--gold)}
+.mpanel{display:none}
+.mpanel.active{display:grid;gap:0 48px}
+@media(min-width:800px){.mpanel.active{grid-template-columns:1fr 1fr}}
+.mi{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.mi h3{font-size:21px;font-weight:500}
+.mi .pr{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--gold)}
+.mi p{grid-column:1/-1;color:#bfb7a8;font-size:14.5px}
+.mnote{font-size:13px;color:#a9a193;margin-top:18px}
+.festive{display:grid;gap:14px}
+.fcard{border:1px solid rgba(200,169,106,.5);padding:24px;text-align:center}
+.fcard b{display:block;font-family:'Cormorant Garamond',serif;font-size:44px;color:var(--gold);font-weight:500}
+.fcard span{letter-spacing:.2em;text-transform:uppercase;font-size:13px}
+.flist{columns:1;list-style:none;margin-top:10px}
+.flist li{padding:4px 0;color:#d8d0c2}
+@media(min-width:700px){.festive{grid-template-columns:1fr 1fr}.flist{columns:2}}
+.visit-grid{display:grid;gap:18px}
+.vc{background:#fff;padding:24px;border-top:3px solid var(--terra);box-shadow:0 8px 24px rgba(20,33,58,.06)}
+.vc h3{font-size:26px;color:var(--navy);margin-bottom:10px}
+.hl{list-style:none}
+.hl li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dashed #dccfb9;font-size:15px}
+.sub-h{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);font-weight:600;margin:14px 0 4px}
+@media(min-width:900px){.visit-grid{grid-template-columns:1.3fr 1fr 1fr}}
+footer{background:#0B1426;color:#cfc6b6;padding:36px 0;text-align:center}
+footer .brand b{color:#fff;font-size:34px}
+.socials{display:flex;justify-content:center;gap:10px;margin:14px 0}
+.socials a{width:42px;height:42px;border-radius:50%;border:1px solid #6d665a;display:grid;place-items:center}
+.socials a:hover{background:var(--terra);border-color:var(--terra);color:#fff}
+footer small{font-size:12px;color:#8f877a}
+.mobar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1.2fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--cream);border-top:1px solid #dccfb9}
+@media(min-width:900px){.mobar{display:none}}
+</style>
+</head>
+<body>
+<div class="concept">Private design concept by Apex Agentics — not an official site</div>
+<header>
+  <div class="hd">
+    <a href="#top" class="brand"><b>Remos Village</b><small>Italian · Eastcote</small></a>
+    <nav aria-label="Main"><a href="#about">About</a><a href="#menus">Menus</a><a href="#visit">Visit</a></nav>
+    <div style="display:flex;gap:8px">
+      <a class="btn btn-gold call" href="tel:02088667288">0208 866 7288</a>
+      <a class="btn btn-terra" href="tel:02088667288">Reserve</a>
+    </div>
+  </div>
+</header>
+<main id="top">
+  <section class="hero" style="padding:0">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div><span class="est">Est. over 45 years</span></div>
+        <h1>Remos Village</h1>
+        <div class="tag">Traditional Italian Restaurant</div>
+        <p class="addr">267 Field End Road, Eastcote, Middlesex HA4 9NJ</p>
+        <div class="hero-actions">
+          <a class="btn btn-terra" href="tel:02088667288">Call to reserve</a>
+          <a class="btn btn-gold" href="#menus">Check our menu</a>
+        </div>
+      </div>
+      <div class="hero-img"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=75" alt="An elegantly set restaurant table" width="1200" height="800" fetchpriority="high"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap intro-grid">
+      <div>
+        <div class="kicker">A brief introduction</div>
+        <h2 class="sec">A slice of Italy in Eastcote</h2>
+        <p>Remos Village has continued the tradition of exceptional quality Italian and continental food at affordable prices. Located in Eastcote, Remos Village has been catering for customers for over 45 years.</p>
+        <p>We have recently refurbished to capture a slice of Italy. With traditional surroundings and an extensive menu we only cook with fresh ingredients. We are fully licensed with an extensive bar menu.</p>
+        <div class="facts">
+          <div class="fact"><b>45+</b><span>years</span></div>
+          <div class="fact"><b>Fresh</b><span>ingredients only</span></div>
+          <div class="fact"><b>Groups</b><span>&amp; private functions</span></div>
+          <div class="fact"><b>Licensed</b><span>extensive bar</span></div>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1000&q=75" alt="A bowl of pasta" width="1000" height="800" loading="lazy">
+    </div>
+  </section>
+
+  <section class="menus" id="menus">
+    <div class="wrap">
+      <div class="kicker">Everything freshly prepared</div>
+      <h2 class="sec">Our menus</h2>
+      <div class="mtabs" role="tablist">
+        <button class="mtab" role="tab" aria-selected="true" data-t="st">Antipasti</button>
+        <button class="mtab" role="tab" aria-selected="false" data-t="pa">Pasta &amp; risotti</button>
+        <button class="mtab" role="tab" aria-selected="false" data-t="pz">Pizza</button>
+        <button class="mtab" role="tab" aria-selected="false" data-t="fe">Festive set menu</button>
+      </div>
+      <div class="mpanel active" id="m-st" role="tabpanel">
+        <div class="mi"><h3>Duetto Nordico</h3><span class="pr">£12.90</span><p>Smoked salmon &amp; north Atlantic prawns with calypso sauce</p></div>
+        <div class="mi"><h3>Melanzane Parmigiana</h3><span class="pr">£11.90</span><p>Baked aubergines with tomato, basil &amp; mozzarella</p></div>
+        <div class="mi"><h3>Gamberoni Diavola</h3><span class="pr">£15.90</span><p>Pan fried tiger prawns with tomato, garlic, chilli, parsley</p></div>
+        <div class="mi"><h3>Formaggio Fritto</h3><span class="pr">£10.90</span><p>Fried Brie served with cranberry sauce</p></div>
+        <div class="mi"><h3>Prosciutto e Melone</h3><span class="pr">£12.90</span><p>Parma ham &amp; melon</p></div>
+        <div class="mi"><h3>Bruschetta</h3><span class="pr">£6.90</span><p>Garlic bread with fresh tomato, olive oil &amp; basil</p></div>
+      </div>
+      <div class="mpanel" id="m-pa" role="tabpanel">
+        <div class="mi"><h3>Spaghetti Carbonara</h3><span class="pr">£13.90</span><p>Smoked bacon, egg yolk, parmesan cheese &amp; cream</p></div>
+        <div class="mi"><h3>Ravioli Marco Polo</h3><span class="pr">£18.90</span><p>Crab &amp; lobster ravioli with tomato, basil &amp; olive oil</p></div>
+        <div class="mi"><h3>Tagliatelle al Salmone</h3><span class="pr">£18.90</span><p>Smoked salmon, tomato, cream &amp; touch of vodka</p></div>
+        <div class="mi"><h3>Lasagne</h3><span class="pr">£13.90</span><p>Traditional oven baked meat in a cheese sauce</p></div>
+        <div class="mi"><h3>Risotto Mare e Monti</h3><span class="pr">£18.90</span><p>Arborio rice with tiger prawns &amp; asparagus</p></div>
+        <div class="mi"><h3>Spaghetti Nettuno</h3><span class="pr">£19.90</span><p>Garlic, clams, mussels, mixed seafood, tomato &amp; chilli</p></div>
+      </div>
+      <div class="mpanel" id="m-pz" role="tabpanel">
+        <div class="mi"><h3>Margherita</h3><span class="pr">£11.90</span><p>Tomato, mozzarella</p></div>
+        <div class="mi"><h3>Diavola</h3><span class="pr">£13.90</span><p>Tomato, mozzarella, pepperoni, hot chilli</p></div>
+        <div class="mi"><h3>Quattro Formaggi</h3><span class="pr">£14.90</span><p>Tomato, mozzarella, three different cheeses</p></div>
+        <div class="mi"><h3>Speciale</h3><span class="pr">£18.90</span><p>Tomato, mozzarella, Parma ham, rocket salad</p></div>
+        <div class="mi"><h3>Calzone al Forno</h3><span class="pr">£15.90</span><p>Folded pizza filled with tomato, mozzarella, ham, mushroom</p></div>
+        <div class="mi"><h3>Pescatora</h3><span class="pr">£15.90</span><p>Tomato, prawns, black olive, tuna (no cheese)</p></div>
+      </div>
+      <div class="mpanel" id="m-fe" role="tabpanel" style="grid-template-columns:1fr">
+        <div class="festive">
+          <div class="fcard"><span>Two courses</span><b>£31.95</b></div>
+          <div class="fcard"><span>Three courses</span><b>£36.95</b></div>
+        </div>
+        <ul class="flist">
+          <li>Bruschetta</li><li>Fried Brie</li><li>Turkey with Christmas trimmings</li><li>Balsamic glazed Seabass</li><li>Minted braised lamb</li><li>Homemade Tiramisu</li><li>Traditional Christmas pudding</li><li>Panna cotta</li>
+        </ul>
+        <p class="mnote">Festive set menu 2026. 10% service charge will be added.</p>
+      </div>
+      <p class="mnote">A selection from our à la carte menu. All prices include VAT. A discretionary service will be added to your bill. Please speak to a team member about allergens.</p>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="kicker">Plan your visit</div>
+      <h2 class="sec">Opening hours &amp; contact</h2>
+      <div class="visit-grid">
+        <div class="vc">
+          <h3>Opening hours</h3>
+          <ul class="hl"><li><span>Monday – Saturday</span><span>17:00 – 22:00</span></li><li><span>Sunday</span><span>16:00 – 21:30</span></li></ul>
+          <div class="sub-h">Festive hours</div>
+          <ul class="hl">
+            <li><span>Mon 22 – 23 Dec</span><span>17:00 – 22:00</span></li>
+            <li><span>Wed, Christmas Eve</span><span>17:00 – 22:00</span></li>
+            <li><span>Thu, Christmas Day</span><span>12:00 – 18:00</span></li>
+            <li><span>Fri, Boxing Day</span><span>15:00 – 21:30</span></li>
+            <li><span>Sat 27 Dec</span><span>17:00 – 22:30</span></li>
+            <li><span>Sun 28 Dec</span><span>16:00 – 21:30</span></li>
+            <li><span>New Year's Eve</span><span>17:00 till late</span></li>
+            <li><span>New Year's Day</span><span>Closed</span></li>
+          </ul>
+        </div>
+        <div class="vc">
+          <h3>Find us</h3>
+          <p>267 Field End Road,<br>Eastcote, Middlesex,<br>HA4 9NJ</p>
+          <p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&query=Remos+Village+267+Field+End+Road+Eastcote+HA4+9NJ" target="_blank" rel="noopener" style="text-decoration:underline;color:var(--terra)">Get directions</a></p>
+        </div>
+        <div class="vc">
+          <h3>Reservations</h3>
+          <p>Please call us to reserve a table.</p>
+          <p style="margin-top:6px"><a href="tel:02088667288" style="font-size:20px;text-decoration:underline">0208 866 7288</a></p>
+          <p><a href="mailto:remosvillagerestaurant@gmail.com" style="text-decoration:underline;overflow-wrap:anywhere">remosvillagerestaurant@gmail.com</a></p>
+          <p style="margin-top:14px"><a class="btn btn-terra" href="tel:02088667288">Call to reserve</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="brand"><b>Remos Village</b><small>Traditional Italian Restaurant · Eastcote</small></div>
+    <div class="socials">
+      <a href="https://www.instagram.com/remos_village/" target="_blank" rel="noopener" aria-label="Remos Village on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.tripadvisor.co.uk/Restaurant_Review-g1869831-d3308262-Reviews-Remos_Village-Ruislip_Greater_London_England.html" target="_blank" rel="noopener" aria-label="Remos Village on Tripadvisor"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 4c3 0 5.6 1 7.5 2.6h3L21 8.3A6 6 0 0 1 12 19a6 6 0 0 1-9-10.7L1.5 6.6h3A11 11 0 0 1 12 4z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6.5" cy="13" r="3"/><circle cx="17.5" cy="13" r="3"/><circle cx="6.5" cy="13" r="1.2" fill="#0B1426"/><circle cx="17.5" cy="13" r="1.2" fill="#0B1426"/></svg></a>
+    </div>
+    <small>© 2026 Remos Village Ltd · Private design concept by Apex Agentics — not an official site</small>
+  </div>
+</footer>
+<div class="mobar">
+  <a class="btn btn-navy" href="#menus">Menu</a>
+  <a class="btn btn-terra" href="tel:02088667288">Call to reserve</a>
+</div>
+<script>
+document.querySelectorAll('.mtab').forEach(function(b){b.addEventListener('click',function(){
+ document.querySelectorAll('.mtab').forEach(function(t){t.setAttribute('aria-selected','false')});
+ document.querySelectorAll('.mpanel').forEach(function(p){p.classList.remove('active')});
+ b.setAttribute('aria-selected','true');document.getElementById('m-'+b.dataset.t).classList.add('active');
+});});
+</script>
+</body>
+</html>

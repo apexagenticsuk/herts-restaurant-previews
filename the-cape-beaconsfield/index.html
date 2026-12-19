@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="The Cape, a South African-influenced café and restaurant at 6a Burkes Parade, Beaconsfield, serving breakfasts, lunches and homebaked treats.">
+<title>The Cape — Café &amp; Restaurant, Beaconsfield</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#1E6F6A;--teal-d:#155450;--ochre:#D99A2B;--ochre-l:#F2C56B;--sand:#F7EEDD;--cream:#FFFBF3;--ink:#2B2620;--muted:#75695B;--brick:#B5532F}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito Sans',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;overflow-x:hidden;padding-bottom:74px}
+@media(min-width:900px){body{padding-bottom:0}}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.08}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.concept{background:var(--ink);color:#f3ead9;font-size:12px;text-align:center;padding:7px 14px}
+.hoursbar{background:var(--teal);color:#fff;font-size:13px;text-align:center;padding:6px 14px;font-weight:700;letter-spacing:.04em}
+header{position:sticky;top:0;z-index:50;background:rgba(255,251,243,.95);backdrop-filter:blur(8px);border-bottom:1px solid #eadfc9}
+.hd{max-width:1140px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-family:'DM Serif Display',serif;font-size:30px;color:var(--teal);line-height:1}
+.brand span{font-style:italic;color:var(--ochre)}
+nav{display:none;gap:24px;font-weight:700;font-size:15px}
+nav a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:800;font-size:15px;border:2px solid transparent;transition:.15s;cursor:pointer;text-align:center}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-teal:hover{background:var(--teal-d)}
+.btn-ochre{background:var(--ochre);color:#2B2620}
+.btn-line{border-color:var(--teal);color:var(--teal);background:transparent}
+.hd .btn{padding:9px 14px;font-size:14px}
+.hd .call{display:none}
+@media(min-width:900px){nav{display:flex}.hd .call{display:inline-flex}}
+.hero{padding:36px 0 30px;background:linear-gradient(180deg,var(--sand),var(--cream))}
+.hero-grid{display:grid;gap:28px;align-items:center}
+.pill{display:inline-block;background:#fff;border:2px solid var(--ochre);color:var(--brick);font-weight:800;border-radius:999px;padding:5px 14px;font-size:13px}
+.hero h1{font-size:clamp(46px,12vw,92px);margin:16px 0 14px;color:var(--teal)}
+.hero h1 em{font-style:italic;color:var(--ochre)}
+.hero p{font-size:18px;max-width:520px;color:#4b423a}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.collage{display:grid;grid-template-columns:1.2fr .8fr;grid-template-rows:150px 150px;gap:10px}
+.collage img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.collage img:first-child{grid-row:1/3}
+@media(min-width:900px){.hero{padding:64px 0 56px}.hero-grid{grid-template-columns:1fr 1fr}.collage{grid-template-rows:190px 190px}}
+section{padding:58px 0}
+.kicker{color:var(--brick);font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:12px}
+h2.sec{font-size:clamp(32px,7vw,50px);color:var(--teal);margin:6px 0 12px}
+.about{background:var(--teal);color:#fff}
+.about-grid{display:grid;gap:26px;align-items:center}
+.about h2{font-size:clamp(32px,7vw,50px);color:var(--ochre-l)}
+.about p+p{margin-top:12px}
+.about img{width:100%;height:280px;object-fit:cover;border-radius:18px;border:4px solid rgba(255,255,255,.25)}
+@media(min-width:900px){.about-grid{grid-template-columns:1.1fr .9fr}.about img{height:380px}}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 24px}
+.chip{border:2px solid #e6d8be;background:#fff;border-radius:999px;padding:8px 16px;font:800 14px 'Nunito Sans',sans-serif;cursor:pointer;color:var(--muted)}
+.chip[aria-selected="true"]{background:var(--ochre);border-color:var(--ochre);color:#2B2620}
+.mp{display:none;gap:14px}
+.mp.active{display:grid}
+@media(min-width:700px){.mp.active{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.mp.active{grid-template-columns:1fr 1fr 1fr}}
+.mc{background:#fff;border:1px solid #ecdfc8;border-radius:16px;padding:18px;box-shadow:0 6px 16px rgba(43,38,32,.04)}
+.mc h3{font-size:22px;color:var(--ink);margin-bottom:4px}
+.mc p{color:var(--muted);font-size:15px}
+.mnote{font-size:13px;color:var(--muted);margin-top:16px}
+.favs{background:var(--sand)}
+.fav-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.fav{background:var(--cream);border-radius:14px;padding:16px;font-family:'DM Serif Display',serif;font-size:20px;color:var(--teal);text-align:center}
+@media(min-width:900px){.fav-grid{grid-template-columns:repeat(3,1fr)}}
+.visit-grid{display:grid;gap:16px}
+.vc{background:#fff;border-radius:18px;padding:22px;border:1px solid #ecdfc8}
+.vc h3{font-size:26px;color:var(--teal);margin-bottom:10px}
+.hl{list-style:none}
+.hl li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed #e6d8be}
+@media(min-width:900px){.visit-grid{grid-template-columns:1fr 1fr 1fr}}
+footer{background:var(--ink);color:#e6dccb;padding:34px 0;text-align:center}
+footer .brand{color:var(--ochre-l)}
+.socials{display:flex;justify-content:center;gap:10px;margin:14px 0}
+.socials a{width:42px;height:42px;border-radius:50%;border:1px solid #8a7d6c;display:grid;place-items:center}
+.socials a:hover{background:var(--teal);border-color:var(--teal)}
+footer small{font-size:12px;color:#a3968a}
+.mobar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1.3fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--cream);border-top:1px solid #eadfc9}
+@media(min-width:900px){.mobar{display:none}}
+</style>
+</head>
+<body>
+<div class="concept">Private design concept by Apex Agentics — not an official site</div>
+<div class="hoursbar">Open for dine in · Mon – Sat 8am – 4pm · Sun 9.30am – 3pm</div>
+<header>
+  <div class="hd">
+    <a href="#top" class="brand">The <span>Cape</span></a>
+    <nav aria-label="Main"><a href="#about">About</a><a href="#menu">Menu</a><a href="#visit">Visit</a></nav>
+    <div style="display:flex;gap:8px">
+      <a class="btn btn-line call" href="tel:01494681137">01494 681137</a>
+      <a class="btn btn-teal" href="https://book.mysimpleerb.com/1019/the-cape-restaurant/" target="_blank" rel="noopener">Book a table</a>
+    </div>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill">Beaconsfield New Town · over 19 years</span>
+        <h1>For the love of <em>food</em>, wine &amp; coffee</h1>
+        <p>Your “local” that welcomes you through the door, offering a respite from day to day, serving breakfasts, lunches and homebaked treats.</p>
+        <div class="hero-actions">
+          <a class="btn btn-teal" href="https://book.mysimpleerb.com/1019/the-cape-restaurant/" target="_blank" rel="noopener">Book a table</a>
+          <a class="btn btn-ochre" href="#menu">See the menu</a>
+          <a class="btn btn-line" href="https://www.thecapeonline.com/_files/ugd/2d81bc_16b14d29cc2d4e4e8ccc4f104f38c590.pdf" target="_blank" rel="noopener">Takeaway</a>
+        </div>
+      </div>
+      <div class="collage">
+        <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=900&q=75" alt="A breakfast plate with a fried egg" width="900" height="1100" fetchpriority="high">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=75" alt="Two cups of coffee" width="600" height="450" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=75" alt="Freshly baked bread" width="600" height="450" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <h2>Your local in Beaconsfield</h2>
+        <p>The Cape restaurant has been in the heart of Beaconsfield New Town for over 19 years.</p>
+        <p>We cook to order: fresh, comforting and honest fare with a South African twist in honour of our roots.</p>
+        <p>On Friday and Saturday night The Cape puts on her little black dress and serves up some gin cocktails and a delicious seasonal dinner menu.</p>
+        <p>Walk-ins are welcome too.</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=900&q=75" alt="French toast with berries" width="900" height="700" loading="lazy">
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="kicker">All day, every day we're open</div>
+      <h2 class="sec">From the Cape kitchen</h2>
+      <p style="color:var(--muted)">A taste of our menu. Tap a section to switch.</p>
+      <div class="chips" role="tablist">
+        <button class="chip" role="tab" aria-selected="true" data-t="br">Breakfast</button>
+        <button class="chip" role="tab" aria-selected="false" data-t="lu">Lunch &amp; chargrill</button>
+        <button class="chip" role="tab" aria-selected="false" data-t="sa">Salads &amp; sandwiches</button>
+        <button class="chip" role="tab" aria-selected="false" data-t="dr">Coffee &amp; drinks</button>
+      </div>
+      <div class="mp active" id="c-br" role="tabpanel">
+        <div class="mc"><h3>Big 5</h3><p>Scrambled or fried eggs, tomatoes, mushroom, Cumberland sausage, bacon and toast.</p></div>
+        <div class="mc"><h3>Farmers breakfast</h3><p>Boerewors, bacon, mushroom, tomato, fried banana, 2 eggs of your choice and toast.</p></div>
+        <div class="mc"><h3>Roosterbrood</h3><p>South African fire cooked roll. Cumberland sausage, caramelised red onion chutney, cheese, wholegrain mustard and mayo.</p></div>
+        <div class="mc"><h3>Cape kitchen granola</h3><p>With yoghurt, berry compote and drizzled with honey.</p></div>
+        <div class="mc"><h3>Elgin</h3><p>Potato rosti, sliced avocado, rocket, smoked salmon and poached eggs.</p></div>
+        <div class="mc"><h3>French toast</h3><p>With a homemade berry compote, Greek yoghurt and honey.</p></div>
+      </div>
+      <div class="mp" id="c-lu" role="tabpanel">
+        <div class="mc"><h3>Beef burger</h3><p>Homemade 8oz Aberdeen Angus beef burger served in a seeded bun, mayo, tomato, red onion, gherkin and chips.</p></div>
+        <div class="mc"><h3>Boerewors burger</h3><p>Boerewors served in a seeded bun with homemade chakalaka, mayonnaise and chips.</p></div>
+        <div class="mc"><h3>Steak roosterbrood</h3><p>With mayo, red onion chutney, rocket, tomato and chips.</p></div>
+        <div class="mc"><h3>Cape classic triple decker club</h3><p>Chicken, tomato, bacon, egg, mayo and mixed leaves.</p></div>
+      </div>
+      <div class="mp" id="c-sa" role="tabpanel">
+        <div class="mc"><h3>House salad</h3><p>Mixed leaves, avocado, feta, red onion, chargrilled veg, olives, toasted pumpkin seeds and our house dressing.</p></div>
+        <div class="mc"><h3>Malay</h3><p>Tempura king prawns, avocado, spring onions, mixed leaves, mango and corn salsa with coriander and a mild chilli dressing.</p></div>
+        <div class="mc"><h3>South Easter</h3><p>Warm teriyaki chicken breast with noodles, mixed leaves, shredded carrot, ginger, coriander and toasted sesame seeds.</p></div>
+        <div class="mc"><h3>Cape Malay chicken</h3><p>Closed sandwich with banana chutney.</p></div>
+        <div class="mc"><h3>Reuben</h3><p>Salt beef, cheese, pickled cabbage and mayo.</p></div>
+      </div>
+      <div class="mp" id="c-dr" role="tabpanel">
+        <div class="mc"><h3>Loose leaf teas</h3><p>Breakfast, Earl Grey, Moroccan Mint, Lemon and Ginger, Green, Berry Punch, Rooibos.</p></div>
+        <div class="mc"><h3>Coffee</h3><p>Americano, cappuccino and more from the bar.</p></div>
+        <div class="mc"><h3>Shakes</h3><p>Vanilla, strawberry, chocolate, peanut butter or banoffee, all served with cream and toppings.</p></div>
+        <div class="mc"><h3>Cakes &amp; sweet treats</h3><p>Cakes, scones, pastries and sweet treats, all available from our bar.</p></div>
+      </div>
+      <p class="mnote">Breakfast is served until 12pm Monday to Friday, and all day Saturday and Sunday. Please advise our team of any allergies.</p>
+      <p style="margin-top:14px"><a class="btn btn-line" href="https://www.thecapeonline.com/_files/ugd/2d81bc_9712ff9430d74a6ea6c81df995cf5a6d.pdf" target="_blank" rel="noopener">Full menu (PDF)</a></p>
+    </div>
+  </section>
+
+  <section class="favs">
+    <div class="wrap">
+      <div class="kicker">Cape favourites</div>
+      <h2 class="sec">Loved by our regulars</h2>
+      <div class="fav-grid">
+        <div class="fav">Koeksisters, the real thing!</div>
+        <div class="fav">Famous carrot cake</div>
+        <div class="fav">Seriously delicious burger</div>
+        <div class="fav">Decadent dessert board</div>
+        <div class="fav">Breaking bread</div>
+        <div class="fav">Gluten free sweetness</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="kicker">Come and see us</div>
+      <h2 class="sec">Visit The Cape</h2>
+      <div class="visit-grid">
+        <div class="vc">
+          <h3>Opening times</h3>
+          <ul class="hl"><li><span>Monday – Saturday</span><span>8am – 4pm</span></li><li><span>Sunday</span><span>9.30am – 3pm</span></li></ul>
+          <p style="font-size:14px;color:var(--muted);margin-top:10px">For groups over 8, events and private hire, please get in touch.</p>
+        </div>
+        <div class="vc">
+          <h3>Find us</h3>
+          <p>6a Burkes Parade,<br>Beaconsfield,<br>HP9 1NN</p>
+          <p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&query=The+Cape+6a+Burkes+Parade+Beaconsfield+HP9+1NN" target="_blank" rel="noopener" style="text-decoration:underline;color:var(--teal)">View map</a></p>
+        </div>
+        <div class="vc">
+          <h3>Book a table</h3>
+          <p>Book online, or call <a href="tel:01494681137" style="text-decoration:underline">01494 681137</a>.</p>
+          <p><a href="mailto:info@thecapeonline.com" style="text-decoration:underline">info@thecapeonline.com</a></p>
+          <p style="margin-top:14px"><a class="btn btn-teal" href="https://book.mysimpleerb.com/1019/the-cape-restaurant/" target="_blank" rel="noopener">Book a table</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="brand">The <span>Cape</span></div>
+    <p>6a Burkes Parade, Beaconsfield HP9 1NN · 01494 681137</p>
+    <div class="socials">
+      <a href="https://www.facebook.com/Thecapebeaconsfield/" target="_blank" rel="noopener" aria-label="The Cape on Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V22h3.3z"/></svg></a>
+      <a href="https://www.instagram.com/thecapebeaconsfield/" target="_blank" rel="noopener" aria-label="The Cape on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+    </div>
+    <small>© 2026 The Cape Etc. Limited · Private design concept by Apex Agentics — not an official site</small>
+  </div>
+</footer>
+<div class="mobar">
+  <a class="btn btn-line" href="tel:01494681137">Call</a>
+  <a class="btn btn-teal" href="https://book.mysimpleerb.com/1019/the-cape-restaurant/" target="_blank" rel="noopener">Book a table</a>
+</div>
+<script>
+document.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){
+ document.querySelectorAll('.chip').forEach(function(t){t.setAttribute('aria-selected','false')});
+ document.querySelectorAll('.mp').forEach(function(p){p.classList.remove('active')});
+ b.setAttribute('aria-selected','true');document.getElementById('c-'+b.dataset.t).classList.add('active');
+});});
+</script>
+</body>
+</html>

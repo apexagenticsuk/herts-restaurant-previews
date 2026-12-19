@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Buono Italian — Restaurant &amp; Delicatessen in Bushey Heath</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #FAF6F0;
+      --paper: #F2EBE0;
+      --olive: #274430;
+      --olive-dark: #1C3222;
+      --tomato: #B63A2B;
+      --ink: #1F1915;
+      --muted: #5F564D;
+      --line: #E2D8C9;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 72px;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    .concept-bar {
+      background: var(--olive-dark);
+      color: #E8E2D7;
+      text-align: center;
+      font-size: 0.78rem;
+      letter-spacing: 0.03em;
+      padding: 8px 16px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 246, 240, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--olive);
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .brand span {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--tomato);
+    }
+    .nav-links {
+      display: none;
+      gap: 24px;
+      align-items: center;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .nav-links a { text-decoration: none; color: var(--muted); }
+    .nav-links a:hover { color: var(--olive); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      transition: transform 0.15s ease, background 0.15s ease;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+    }
+    .btn-primary { background: var(--olive); color: #fff; }
+    .btn-primary:hover { background: var(--olive-dark); }
+    .btn-outline { border-color: var(--olive); color: var(--olive); background: transparent; }
+    .btn-outline:hover { background: var(--olive); color: #fff; }
+    .btn-tomato { background: var(--tomato); color: #fff; }
+    .btn-tomato:hover { background: #962E22; }
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    /* Hero */
+    .hero {
+      padding: 36px 0 56px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--tomato);
+      margin-bottom: 12px;
+    }
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      line-height: 1.1;
+      margin: 0;
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 7vw, 4rem);
+      color: var(--ink);
+      margin-bottom: 16px;
+    }
+    .hero p.lead {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-width: 52ch;
+      margin: 0 0 24px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+    }
+    .trust-row strong { color: var(--ink); }
+    .hero-visual {
+      position: relative;
+    }
+    .hero-arch {
+      border-radius: 180px 180px 24px 24px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      box-shadow: 0 24px 50px rgba(31, 25, 21, 0.12);
+    }
+    .hero-arch img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    /* Strip */
+    .strip {
+      background: var(--paper);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      padding: 28px 0;
+    }
+    .strip-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    .strip-item h3 {
+      font-size: 1.35rem;
+      color: var(--olive);
+      margin-bottom: 4px;
+    }
+    .strip-item p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    /* Menu */
+    section.pad { padding: 64px 0; }
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .section-head h2 {
+      font-size: clamp(2rem, 5vw, 2.9rem);
+      color: var(--ink);
+    }
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 56ch;
+    }
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .filter-btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: var(--olive);
+      border-color: var(--olive);
+      color: #fff;
+    }
+    .menu-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .menu-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .menu-card h3 {
+      font-size: 1.35rem;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .menu-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .price {
+      font-weight: 700;
+      color: var(--olive);
+      font-size: 1.05rem;
+      white-space: nowrap;
+    }
+    /* Deli Feature */
+    .deli-band {
+      background: var(--olive);
+      color: #F6F1E9;
+      padding: 60px 0;
+    }
+    .deli-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .deli-photos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .deli-photos img {
+      border-radius: 14px;
+      aspect-ratio: 4/3;
+      width: 100%;
+      object-fit: cover;
+    }
+    .deli-band h2 {
+      font-size: clamp(2rem, 5vw, 2.8rem);
+      margin-bottom: 14px;
+      color: #fff;
+    }
+    .deli-band p {
+      color: #DFD9CE;
+      margin: 0 0 20px;
+    }
+    /* Visit / Hours */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 26px;
+    }
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 14px;
+      font-size: 0.94rem;
+    }
+    .hours-table tr { border-bottom: 1px solid var(--line); }
+    .hours-table tr:last-child { border-bottom: none; }
+    .hours-table td { padding: 10px 0; }
+    .hours-table td:last-child { text-align: right; font-weight: 600; color: var(--olive); }
+    .hours-note {
+      margin-top: 14px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 36px 0 48px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .mobile-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 60;
+      background: #fff;
+      border-top: 1px solid var(--line);
+      padding: 10px 14px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.06);
+    }
+    .mobile-bar .btn { width: 100%; padding: 11px 12px; font-size: 0.88rem; }
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+      .nav-links { display: flex; }
+      .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 48px; }
+      .strip-grid { grid-template-columns: repeat(3, 1fr); }
+      .menu-grid { grid-template-columns: repeat(2, 1fr); }
+      .deli-grid { grid-template-columns: 1fr 1fr; gap: 44px; }
+      .visit-grid { grid-template-columns: 1fr 1fr; }
+      .footer-inner { flex-direction: row; justify-content: space-between; align-items: center; }
+      .mobile-bar { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">Buono Italian <span>Bushey Heath</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#deli">Delicatessen</a>
+        <a href="#hours">Hours &amp; Visit</a>
+        <a class="btn btn-primary" href="tel:02089508339"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 020 8950 8339</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Italian Restaurant &amp; Delicatessen</div>
+          <h1>Neighbourhood Italian cooking &amp; artisan deli in Bushey Heath.</h1>
+          <p class="lead">Freshly prepared pasta, stone-baked pizza, classic Italian starters and our own deli counter of house sauces and Italian pantry goods on High Road.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:02089508339"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call to Enquire or Book</a>
+            <a class="btn btn-outline" href="#menu">View Menu Highlights</a>
+          </div>
+          <div class="trust-row">
+            <span><strong>4.4 ★</strong> (56 reviews)</span>
+            <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> 73 High Road, Bushey Heath, WD23 1EL</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-arch">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1600&q=80" alt="Warm Italian neighbourhood restaurant dining room">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="strip">
+      <div class="container strip-grid">
+        <div class="strip-item">
+          <h3>Lunch &amp; Dinner</h3>
+          <p>Open Tuesday to Sunday for midday lunch (11:00–15:00) and evening dining (17:00–21:00).</p>
+        </div>
+        <div class="strip-item">
+          <h3>In-House Delicatessen</h3>
+          <p>Take Buono home with our own sauces and hand-picked Italian deli produce.</p>
+        </div>
+        <div class="strip-item">
+          <h3>Dine In or Delivery</h3>
+          <p>Join us on High Road or order delivery direct and through our delivery partners.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="pad">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">From the Kitchen</div>
+          <h2>Menu Highlights</h2>
+          <p>A selection of favourites from our restaurant menu. Call us on <a href="tel:02089508339">0208 9508339</a> for today's full menu and dietary guidance.</p>
+        </div>
+
+        <div class="filter-row" role="tablist" aria-label="Filter menu highlights">
+          <button class="filter-btn active" data-cat="all" role="tab" aria-selected="true">All Dishes</button>
+          <button class="filter-btn" data-cat="pasta" role="tab" aria-selected="false">Pasta &amp; Risotto</button>
+          <button class="filter-btn" data-cat="pizza" role="tab" aria-selected="false">Pizza &amp; Antipasti</button>
+          <button class="filter-btn" data-cat="dessert" role="tab" aria-selected="false">Dolci</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-card" data-cat="pasta">
+            <div>
+              <h3>Veal Tagliatelle</h3>
+              <p>Main portion</p>
+            </div>
+            <span class="price">£14.00</span>
+          </article>
+          <article class="menu-card" data-cat="pasta">
+            <div>
+              <h3>Carbonara</h3>
+              <p>Main portion</p>
+            </div>
+            <span class="price">£13.50</span>
+          </article>
+          <article class="menu-card" data-cat="pasta">
+            <div>
+              <h3>Risotto ai Funghi</h3>
+              <p>Starter portion</p>
+            </div>
+            <span class="price">£12.50</span>
+          </article>
+          <article class="menu-card" data-cat="pizza">
+            <div>
+              <h3>Margherita Pizza</h3>
+              <p>Classic Italian pizza</p>
+            </div>
+            <span class="price">£12.00</span>
+          </article>
+          <article class="menu-card" data-cat="pizza">
+            <div>
+              <h3>Parma Ham and Melon</h3>
+              <p>To share or as a main</p>
+            </div>
+            <span class="price">£15.00</span>
+          </article>
+          <article class="menu-card" data-cat="dessert">
+            <div>
+              <h3>Tiramisu</h3>
+              <p>Traditional Italian dessert</p>
+            </div>
+            <span class="price">£7.00</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="deli" class="deli-band">
+      <div class="container deli-grid">
+        <div class="deli-photos">
+          <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=1000&q=80" alt="Freshly prepared Italian pasta">
+          <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1000&q=80" alt="Classic Margherita pizza">
+          <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=1000&q=80" alt="Italian Tiramisu dessert" style="grid-column: span 2; aspect-ratio: 16/7;">
+        </div>
+        <div>
+          <div class="eyebrow" style="color: #F4C4A8;">The Buono Deli Counter</div>
+          <h2>Bring our kitchen home.</h2>
+          <p>Alongside our restaurant dining room, our delicatessen stocks Buono's own house-made sauces and carefully chosen Italian products so you can recreate a taste of Bushey Heath's favourite Italian at your own table.</p>
+          <a class="btn btn-tomato" href="tel:02089508339"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Ask About Deli Stock &amp; Tables</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="hours" class="pad">
+      <div class="container visit-grid">
+        <div class="card">
+          <div class="eyebrow">Trading Days</div>
+          <h2 style="font-size: 2rem;">Opening Hours</h2>
+          <table class="hours-table">
+            <tr><td>Monday</td><td style="color: var(--tomato);">Closed</td></tr>
+            <tr><td>Tuesday – Sunday (Lunch)</td><td>11:00 – 15:00</td></tr>
+            <tr><td>Tuesday – Sunday (Dinner)</td><td>17:00 – 21:00</td></tr>
+          </table>
+          <p class="hours-note">Please note we close daily between lunch and dinner from 15:00 to 17:00.</p>
+        </div>
+
+        <div class="card">
+          <div class="eyebrow">Visit &amp; Enquiries</div>
+          <h2 style="font-size: 2rem; margin-bottom: 12px;">Find Buono Italian</h2>
+          <p style="margin: 0 0 14px; color: var(--muted);">
+            <strong>Address:</strong><br>
+            73 High Road, Bushey Heath, Bushey WD23 1EL
+          </p>
+          <p style="margin: 0 0 22px; color: var(--muted);">
+            <strong>Telephone:</strong><br>
+            <a href="tel:02089508339" style="font-weight: 700; color: var(--olive); text-decoration: none; font-size: 1.1rem;">0208 9508339</a>
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+            <a class="btn btn-primary" href="tel:02089508339"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call Now</a>
+            <a class="btn btn-outline" href="https://maps.google.com/?q=73+High+Road,+Bushey+Heath,+Bushey+WD23+1EL" target="_blank" rel="noopener">Directions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>Buono Italian</strong> · 73 High Road, Bushey Heath, Bushey WD23 1EL · <a href="tel:02089508339">0208 9508339</a></div>
+      <div>Buono Italian Limited · Private concept preview</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" role="region" aria-label="Quick actions">
+    <a class="btn btn-primary" href="tel:02089508339"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call Us</a>
+    <a class="btn btn-outline" href="#menu">Menu &amp; Hours</a>
+  </div>
+
+  <script>
+    const btns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#menuGrid .menu-card');
+    btns.forEach(b => b.addEventListener('click', () => {
+      btns.forEach(x => { x.classList.remove('active'); x.setAttribute('aria-selected', 'false'); });
+      b.classList.add('active');
+      b.setAttribute('aria-selected', 'true');
+      const cat = b.dataset.cat;
+      cards.forEach(c => {
+        c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'flex' : 'none';
+      });
+    }));
+  </script>
+</body>
+</html>

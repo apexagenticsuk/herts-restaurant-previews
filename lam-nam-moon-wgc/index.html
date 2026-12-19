@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Lam Nam Moon | Authentic Thai Restaurant, Welwyn Garden City</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Prata&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --emerald: #102820;
+      --emerald-mid: #1A3C31;
+      --brass: #C59B48;
+      --lotus: #F8F4EC;
+      --white: #FFFFFF;
+      --ink: #16231E;
+      --muted: #52635B;
+      --line: #E0D9CA;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--lotus);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 72px;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .concept-bar {
+      background: #0A1B15;
+      color: #E3C98F;
+      text-align: center;
+      font-size: 12px;
+      padding: 7px 14px;
+    }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(16, 40, 32, 0.96);
+      backdrop-filter: blur(10px);
+      color: #fff;
+      border-bottom: 1px solid rgba(197, 155, 72, 0.3);
+    }
+    .nav-wrap {
+      max-width: 1160px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .brand {
+      font-family: 'Prata', Georgia, serif;
+      font-size: 1.35rem; color: #F8F4EC; letter-spacing: 0.02em;
+    }
+    .brand span { color: var(--brass); }
+    .nav-links { display: none; gap: 26px; font-size: 0.9rem; color: #D4DFDA; }
+    .nav-links a:hover { color: var(--brass); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 999px; font-weight: 600; font-size: 0.9rem;
+      border: 1.5px solid transparent; cursor: pointer;
+    }
+    .btn-brass { background: var(--brass); color: var(--emerald); }
+    .btn-brass:hover { background: #D4AC5D; }
+    .btn-emerald { background: var(--emerald); color: #fff; }
+    .btn-outline-light { border-color: rgba(255,255,255,0.45); color: #fff; }
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+
+    /* Mobile-first Hero (fixing shrunk desktop view) */
+    .hero {
+      background: var(--emerald);
+      color: #F8F4EC;
+      padding: 42px 0 60px;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 30px; align-items: center; }
+    .kicker {
+      color: var(--brass); font-size: 0.78rem; font-weight: 700;
+      letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 12px; display: block;
+    }
+    h1, h2, h3 { font-family: 'Prata', Georgia, serif; margin: 0; line-height: 1.15; font-weight: 400; }
+    .hero h1 { font-size: clamp(2.15rem, 6vw, 3.5rem); margin-bottom: 16px; }
+    .hero p { color: #CFDCD6; font-size: 1.03rem; margin: 0 0 26px; max-width: 48ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
+    .hero-photo {
+      border-radius: 22px; overflow: hidden; aspect-ratio: 4 / 3;
+      border: 1px solid rgba(197, 155, 72, 0.35);
+    }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+
+    section { padding: 56px 0; }
+    .section-head { margin-bottom: 26px; max-width: 600px; }
+    .section-head h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); color: var(--emerald); margin-bottom: 8px; }
+    .section-head p { margin: 0; color: var(--muted); }
+
+    .tasting-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .tasting-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px 22px;
+      display: flex; flex-direction: column; gap: 4px;
+    }
+    .tasting-card h3 { font-size: 1.25rem; color: var(--emerald); }
+    .tasting-card p { margin: 0; font-size: 0.88rem; color: var(--muted); }
+
+    /* Gift Vouchers */
+    .voucher-box {
+      background: var(--emerald-mid);
+      color: #F8F4EC;
+      border-radius: 22px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+    .voucher-copy { padding: 34px 26px; }
+    .voucher-copy h2 { font-size: clamp(1.7rem, 4vw, 2.3rem); margin-bottom: 12px; color: #fff; }
+    .voucher-copy p { color: #D4E1DB; margin: 0 0 22px; max-width: 48ch; }
+    .voucher-box img { width: 100%; height: 240px; object-fit: cover; }
+
+    /* Hours & Booking */
+    .two-col { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    .panel { background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 26px; }
+    .hours-table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 0.92rem; }
+    .hours-table tr { border-bottom: 1px solid var(--line); }
+    .hours-table td { padding: 11px 0; vertical-align: top; }
+    .hours-table td:last-child { text-align: right; color: var(--muted); }
+    .book-form { display: grid; gap: 13px; margin-top: 16px; }
+    .form-row { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    label { display: block; font-size: 0.84rem; font-weight: 600; margin-bottom: 5px; }
+    input, select {
+      width: 100%; padding: 11px 14px; border-radius: 10px;
+      border: 1.5px solid var(--line); background: var(--lotus); font-family: inherit; font-size: 0.94rem;
+    }
+    .form-ok { display: none; padding: 12px; border-radius: 10px; background: #E6F0EB; color: var(--emerald); font-weight: 600; font-size: 0.9rem; }
+
+    footer { background: var(--emerald); color: #C5D5CE; padding: 36px 0 44px; font-size: 0.86rem; }
+    .footer-inner { display: flex; flex-direction: column; gap: 14px; justify-content: space-between; }
+
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--emerald); border-top: 1px solid rgba(197,155,72,0.3);
+      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    .mobile-bar .btn { padding: 11px 10px; font-size: 0.86rem; }
+
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+      .mobile-bar { display: none; }
+      .nav-links { display: flex; }
+      .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 46px; }
+      .tasting-grid { grid-template-columns: repeat(3, 1fr); }
+      .voucher-box { grid-template-columns: 1.1fr 0.9fr; }
+      .voucher-box img { height: 100%; min-height: 300px; }
+      .two-col { grid-template-columns: 1fr 1.05fr; }
+      .form-row { grid-template-columns: 1fr 1fr; }
+      .footer-inner { flex-direction: row; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#top" class="brand">Lam Nam <span>Moon</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#dishes">Menu Highlights</a>
+        <a href="#vouchers">Gift Vouchers</a>
+        <a href="#hours">Opening Hours</a>
+      </nav>
+      <a href="#book" class="btn btn-brass">Book a Table</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="kicker">Wigmores North · Welwyn Garden City</span>
+          <h1>Authentic Thai dining in the heart of Welwyn Garden City.</h1>
+          <p>Freshly prepared Thai dishes served for lunch and dinner at 49 Wigmores North — now crafted for effortless phone reading and instant table booking.</p>
+          <div class="hero-actions">
+            <a href="#book" class="btn btn-brass"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book a Table</a>
+            <a href="tel:01707419170" class="btn btn-outline-light"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01707 419 170</a>
+          </div>
+          <div style="font-size:0.88rem;color:#E3C98F;">4.7 / 5 from 111 reviews · 49 Wigmores North, AL8 6PG</div>
+        </div>
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=1600&q=80" alt="Authentic Thai cuisine" />
+        </div>
+      </div>
+    </section>
+
+    <section id="dishes">
+      <div class="container">
+        <div class="section-head">
+          <h2>Popular Dishes from Our Kitchen</h2>
+          <p>A selection of guest favourites from our main menu — full seasonal pricing shown clearly on launch.</p>
+        </div>
+        <div class="tasting-grid">
+          <article class="tasting-card"><h3>Corn Cakes</h3><p>Traditional Thai starter</p></article>
+          <article class="tasting-card"><h3>Vegetable Tempura</h3><p>Lightly battered seasonal vegetables</p></article>
+          <article class="tasting-card"><h3>Shrimp Gyoza</h3><p>Delicate shrimp dumplings</p></article>
+          <article class="tasting-card"><h3>Prawn Tempura</h3><p>Crisp golden prawns</p></article>
+          <article class="tasting-card"><h3>Chicken Satay</h3><p>Grilled marinated chicken skewers</p></article>
+          <article class="tasting-card" style="border-color:var(--brass);"><h3>Aromatic Duck (for 2 people)</h3><p>Signature sharing dish</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="vouchers" style="padding-top:10px;">
+      <div class="container">
+        <div class="voucher-box">
+          <div class="voucher-copy">
+            <span class="kicker">Share a Thai Evening</span>
+            <h2>Lam Nam Moon Gift Vouchers</h2>
+            <p>Treat friends, family or colleagues to authentic Thai dining in Welwyn Garden City. Email or call our team to arrange a gift voucher.</p>
+            <a href="mailto:hello@lamnammoon.com" class="btn btn-brass">Enquire About Vouchers</a>
+          </div>
+          <img src="https://images.unsplash.com/photo-1562565652-a0d8f0c59eb4?auto=format&fit=crop&w=1000&q=80" alt="Thai dishes served fresh" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section id="hours">
+      <div class="container two-col">
+        <div class="panel">
+          <h2 style="font-size:1.85rem;color:var(--emerald);">Opening Hours &amp; Location</h2>
+          <table class="hours-table">
+            <tr><td><strong>Monday</strong></td><td>Closed</td></tr>
+            <tr><td><strong>Tuesday – Thursday</strong></td><td>12:00 – 15:00 &amp; 17:30 – 22:00</td></tr>
+            <tr><td><strong>Friday – Saturday</strong></td><td>12:00 – 15:00 &amp; 17:30 – 22:30</td></tr>
+            <tr><td><strong>Sunday</strong></td><td>12:00 – 15:00 &amp; 17:00 – 20:00</td></tr>
+          </table>
+          <p style="margin:18px 0 6px;font-size:0.92rem;"><strong>Address:</strong> 49 Wigmores North, Welwyn Garden City AL8 6PG</p>
+          <p style="margin:0 0 6px;font-size:0.92rem;"><strong>Phone:</strong> <a href="tel:01707419170">01707 419 170</a></p>
+          <p style="margin:0;font-size:0.92rem;"><strong>Email:</strong> <a href="mailto:hello@lamnammoon.com">hello@lamnammoon.com</a></p>
+        </div>
+
+        <div class="panel" id="book">
+          <h2 style="font-size:1.85rem;color:var(--emerald);">Book a Table</h2>
+          <p style="margin:6px 0 0;color:var(--muted);font-size:0.92rem;">Direct table requests right on the homepage — no more searching for how to book.</p>
+          <form class="book-form" id="lnm-form">
+            <div class="form-row">
+              <div><label for="lnm-date">Date</label><input id="lnm-date" type="date" required /></div>
+              <div>
+                <label for="lnm-time">Service</label>
+                <select id="lnm-time">
+                  <option>12:30 (Lunch)</option><option>13:30 (Lunch)</option>
+                  <option selected>19:00 (Dinner)</option><option>20:00 (Dinner)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="lnm-guests">Guests</label>
+                <select id="lnm-guests"><option>2 guests</option><option>4 guests</option><option>6 guests</option></select>
+              </div>
+              <div><label for="lnm-phone">Phone</label><input id="lnm-phone" type="tel" required placeholder="07..." /></div>
+            </div>
+            <button type="submit" class="btn btn-emerald">Request Table</button>
+            <div class="form-ok" id="lnm-ok">Concept preview — connects straight to Lam Nam Moon's inbox or booking desk when live.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong style="color:#fff;">Lam Nam Moon · Welwyn Garden City</strong></div>
+      <div>&copy; 2026 Lam Nam Moon. Mobile-first concept by Apex Agentics Web.</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:01707419170" class="btn btn-outline-light"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
+    <a href="#book" class="btn btn-brass"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book Table</a>
+  </div>
+
+  <script>
+    document.getElementById('lnm-form').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('lnm-ok').style.display = 'block';
+    });
+  </script>
+</body>
+</html>

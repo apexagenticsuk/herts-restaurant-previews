@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Methi Indian Cuisine — Brookmans Park, Hatfield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --alabaster: #FCF9F4;
+      --surface: #FFFFFF;
+      --clove: #6B1D2A;
+      --clove-dark: #4E131D;
+      --turmeric: #C58B2B;
+      --ink: #231F20;
+      --muted: #5F5856;
+      --line: #E8DFD5;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Work Sans', system-ui, sans-serif;
+      background: var(--alabaster);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 74px;
+    }
+    img { max-width: 100%; display: block; }
+    .concept-bar {
+      background: var(--clove-dark);
+      color: #F2E6E8;
+      text-align: center;
+      font-size: 0.78rem;
+      padding: 8px 16px;
+    }
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(252, 249, 244, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-wrap {
+      max-width: 1120px; margin: 0 auto; padding: 14px 20px;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .brand {
+      font-family: 'Libre Baskerville', Georgia, serif;
+      font-size: 1.25rem; font-weight: 700;
+      color: var(--clove); text-decoration: none;
+    }
+    .nav-links { display: none; gap: 22px; align-items: center; font-size: 0.92rem; font-weight: 500; }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 8px;
+      font-weight: 600; font-size: 0.9rem;
+      text-decoration: none; border: 1.5px solid transparent; cursor: pointer;
+    }
+    .btn-clove { background: var(--clove); color: #fff; }
+    .btn-clove:hover { background: var(--clove-dark); }
+    .btn-outline { border-color: var(--clove); color: var(--clove); background: transparent; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    .hero { padding: 40px 0 60px; }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: center; }
+    .eyebrow {
+      font-size: 0.76rem; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--turmeric); margin-bottom: 10px;
+    }
+    h1, h2, h3 { font-family: 'Libre Baskerville', Georgia, serif; line-height: 1.2; margin: 0; }
+    .hero h1 { font-size: clamp(2rem, 6vw, 3.2rem); color: var(--clove); margin-bottom: 16px; }
+    .hero p { color: var(--muted); font-size: 1.03rem; margin: 0 0 24px; max-width: 52ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+    .hero-photo { border-radius: 16px; overflow: hidden; aspect-ratio: 4/3; box-shadow: 0 18px 40px rgba(107, 29, 42, 0.12); }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+    section.pad { padding: 56px 0; }
+    .menu-grid { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 24px; }
+    .dish {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+      padding: 20px; display: flex; justify-content: space-between; align-items: flex-start; gap: 14px;
+    }
+    .dish h3 { font-size: 1.08rem; margin-bottom: 4px; }
+    .dish p { margin: 0; font-size: 0.88rem; color: var(--muted); }
+    .price { font-weight: 700; color: var(--clove); white-space: nowrap; }
+    .allergy-box {
+      background: #FFF9F0; border: 1px solid #EBD6B4; border-left: 4px solid var(--turmeric);
+      border-radius: 12px; padding: 20px 22px; margin-top: 28px;
+      font-size: 0.92rem; color: var(--muted);
+    }
+    .photo-duo { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 28px; }
+    .photo-duo img { border-radius: 14px; aspect-ratio: 16/10; width: 100%; object-fit: cover; }
+    .visit-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 26px; }
+    .socials { display: flex; gap: 12px; margin-top: 16px; }
+    .social-link {
+      width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line);
+      display: inline-flex; align-items: center; justify-content: center;
+      color: var(--clove); text-decoration: none;
+    }
+    .social-link:hover { background: var(--clove); color: #fff; }
+    footer { border-top: 1px solid var(--line); padding: 32px 0 40px; font-size: 0.86rem; color: var(--muted); }
+    .mobile-bar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      background: #fff; border-top: 1px solid var(--line);
+      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    .mobile-bar .btn { width: 100%; padding: 11px; font-size: 0.86rem; }
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+      .nav-links { display: flex; }
+      .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 48px; }
+      .menu-grid { grid-template-columns: repeat(2, 1fr); }
+      .photo-duo { grid-template-columns: 1fr 1fr; }
+      .visit-grid { grid-template-columns: 1fr 1fr; }
+      .mobile-bar { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">Methi Indian Cuisine</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#menu">Menu Highlights</a>
+        <a href="#visit">Location &amp; Contact</a>
+        <a class="btn btn-clove" href="https://www.methibrookmanspark.com/reservation" target="_blank" rel="noopener">Book a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Brookmans Park · Family Indian Restaurant</div>
+          <h1>Authentic Indian dining &amp; takeaway on Bradmore Green.</h1>
+          <p>A welcoming family restaurant in Brookmans Park serving freshly cooked curries, aromatic biryanis, charcoal tandoori dishes and classic baltis — for relaxed evening dining or takeaway collection.</p>
+          <div class="hero-actions">
+            <a class="btn btn-clove" href="https://www.methibrookmanspark.com/reservation" target="_blank" rel="noopener">Book a Table</a>
+            <a class="btn btn-outline" href="https://www.methibrookmanspark.com/" target="_blank" rel="noopener">Order Takeaway Online</a>
+          </div>
+          <p style="font-size: 0.9rem; color: var(--muted); margin: 0;"><strong>4.7 ★</strong> (78 reviews) · 81–82 Bradmore Green, Brookmans Park, Hatfield AL9 7QT</p>
+        </div>
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1517244683847-7456b63c5969?auto=format&fit=crop&w=1600&q=80" alt="Authentic Indian curries and tandoori dishes">
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="pad" style="background: #F4ECE2; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
+      <div class="container">
+        <div class="eyebrow">From the Tandoor &amp; Kitchen</div>
+        <h2 style="font-size: clamp(1.7rem, 4.5vw, 2.4rem); color: var(--clove);">Popular Starters &amp; Grill Highlights</h2>
+        <p style="color: var(--muted); max-width: 58ch; margin: 10px 0 0;">A taste of our menu alongside our full range of curries, biryanis, tandoori specials and baltis.</p>
+
+        <div class="menu-grid">
+          <div class="dish">
+            <div><h3>Tandoori Chop</h3><p>Charcoal-grilled spiced chop</p></div>
+            <span class="price">£6.95</span>
+          </div>
+          <div class="dish">
+            <div><h3>Fish Tikka</h3><p>Marinated fish cooked in the tandoor</p></div>
+            <span class="price">£5.95</span>
+          </div>
+          <div class="dish">
+            <div><h3>Tandoori King Prawns</h3><p>Spiced king prawns from the clay oven</p></div>
+            <span class="price">£7.95</span>
+          </div>
+          <div class="dish">
+            <div><h3>Methi Sizzlers</h3><p>House signature sizzling platter</p></div>
+            <span class="price">£7.50</span>
+          </div>
+          <div class="dish">
+            <div><h3>Chicken Tikka (Starter)</h3><p>Classic marinated chicken tikka</p></div>
+            <span class="price">£4.95</span>
+          </div>
+        </div>
+
+        <div class="allergy-box">
+          <strong>Allergy &amp; Dietary Information:</strong> Please let our team know about any food allergies or intolerances when booking or ordering on <a href="tel:01707655200" style="color: var(--clove); font-weight: 600;">01707 655200</a> — we will gladly advise on every dish.
+        </div>
+
+        <div class="photo-duo">
+          <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=1000&q=80" alt="Tandoori grilled Indian starter">
+          <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1000&q=80" alt="Traditional Indian dishes served fresh">
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="pad">
+      <div class="container visit-grid">
+        <div class="card">
+          <div class="eyebrow">Dining &amp; Collection</div>
+          <h2 style="font-size: 1.65rem; color: var(--clove); margin-bottom: 12px;">Evening Service &amp; Offers</h2>
+          <p style="color: var(--muted); margin: 0 0 14px;">Evening service opens from 17:30 on Saturdays. Please check our live ordering page or call <a href="tel:01707655200" style="color: var(--clove); font-weight: 600;">01707 655200</a> for weekday hours and current collection offers.</p>
+          <a class="btn btn-clove" href="https://www.methibrookmanspark.com/reservation" target="_blank" rel="noopener">Reserve a Table</a>
+        </div>
+        <div class="card">
+          <div class="eyebrow">Find Us</div>
+          <h2 style="font-size: 1.65rem; color: var(--clove); margin-bottom: 12px;">Visit Methi</h2>
+          <p style="margin: 0 0 10px; color: var(--muted);">81–82 Bradmore Green, Brookmans Park, Hatfield AL9 7QT</p>
+          <p style="margin: 0 0 6px;"><strong>Phone:</strong> <a href="tel:01707655200">01707 655200</a></p>
+          <p style="margin: 0 0 12px;"><strong>Email:</strong> <a href="mailto:info@methibrookmanspark.com">info@methibrookmanspark.com</a></p>
+          <div class="socials" aria-label="Methi Indian Cuisine social media">
+            <a class="social-link" href="https://www.facebook.com/Methibrookmanspark/" target="_blank" rel="noopener" aria-label="Methi on Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07c0 4.99 3.64 9.13 8.4 9.93v-7.03H7.73v-2.9h2.53V9.85c0-2.5 1.49-3.88 3.77-3.88 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.77l-.44 2.9h-2.33V22c4.76-.8 8.4-4.94 8.4-9.93z"/></svg></a>
+            <a class="social-link" href="https://www.instagram.com/methindiancuisine/" target="_blank" rel="noopener" aria-label="Methi on Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.73 3.73 0 0 1-1.38-.9 3.73 3.73 0 0 1-.9-1.38c-.16-.43-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.12 1.38A5.87 5.87 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.12.66.66 1.33 1.08 2.12 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.87 5.87 0 0 0 2.12-1.38 5.87 5.87 0 0 0 1.38-2.12c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.87 5.87 0 0 0-1.38-2.12A5.87 5.87 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;">
+      <div>© 2026 Methi Indian Cuisine · 81–82 Bradmore Green, Brookmans Park AL9 7QT</div>
+      <div>Private concept preview</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" role="region" aria-label="Quick actions">
+    <a class="btn btn-outline" href="tel:01707655200"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
+    <a class="btn btn-clove" href="https://www.methibrookmanspark.com/reservation" target="_blank" rel="noopener">Book Table</a>
+  </div>
+</body>
+</html>

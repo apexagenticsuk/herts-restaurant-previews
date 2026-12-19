@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Blue Check Restaurant | Modern European Dining &amp; Bar, Bushey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0E1B2E;
+      --navy-mid: #162944;
+      --gold: #C9A96E;
+      --ivory: #F7F5F0;
+      --white: #FFFFFF;
+      --ink: #182230;
+      --muted: #566374;
+      --line: #E3DFD7;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--ivory);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 72px;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .concept-bar {
+      background: #08111E;
+      color: #D7C5A3;
+      text-align: center;
+      font-size: 12px;
+      padding: 7px 14px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(14, 27, 46, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(201, 169, 110, 0.25);
+      color: #fff;
+    }
+    .nav-wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #fff;
+    }
+    .brand span { color: var(--gold); }
+    .nav-links { display: none; gap: 28px; font-size: 0.88rem; color: #D5DCE6; }
+    .nav-links a:hover { color: var(--gold); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 4px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .btn-gold { background: var(--gold); color: var(--navy); }
+    .btn-gold:hover { background: #D7BA84; }
+    .btn-ghost { border-color: rgba(255,255,255,0.45); color: #fff; }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+    .btn-navy { background: var(--navy); color: #fff; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+    /* Supper-club Hero */
+    .hero {
+      position: relative;
+      min-height: 76vh;
+      display: flex;
+      align-items: center;
+      background: var(--navy);
+      color: #fff;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.42;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(14,27,46,0.55) 0%, rgba(14,27,46,0.9) 100%);
+    }
+    .hero-content { position: relative; z-index: 2; padding: 64px 0; max-width: 680px; }
+    .kicker {
+      color: var(--gold);
+      font-size: 0.78rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 14px;
+      display: block;
+    }
+    h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; margin: 0; line-height: 1.08; }
+    .hero h1 { font-size: clamp(2.5rem, 7vw, 4.3rem); font-weight: 600; margin-bottom: 16px; }
+    .hero p { font-size: 1.05rem; color: #DCE3ED; margin: 0 0 28px; max-width: 48ch; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+    .rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 28px;
+      padding: 10px 16px;
+      border: 1px solid rgba(201,169,110,0.35);
+      background: rgba(14,27,46,0.65);
+      border-radius: 4px;
+      font-size: 0.86rem;
+      color: #E8DFCE;
+    }
+
+    section { padding: 64px 0; }
+    .section-title { font-size: clamp(2rem, 4.5vw, 2.85rem); margin-bottom: 10px; color: var(--navy); }
+    .section-sub { color: var(--muted); margin: 0 0 28px; max-width: 56ch; }
+
+    /* Interactive À La Carte */
+    .filter-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+    .filter-btn {
+      padding: 9px 16px;
+      border: 1px solid var(--line);
+      background: var(--white);
+      color: var(--navy);
+      font-size: 0.84rem;
+      font-weight: 600;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .filter-btn.active { background: var(--navy); color: var(--gold); border-color: var(--navy); }
+    .dish-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .dish-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      padding: 22px 24px;
+      border-radius: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+    }
+    .dish-name { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.45rem; font-weight: 700; color: var(--navy); }
+    .dish-cat { display: block; font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin-top: 3px; }
+    .dish-price { font-weight: 600; font-size: 1.05rem; color: var(--navy); white-space: nowrap; }
+
+    /* Sinatra Nights & Events */
+    .nights { background: var(--navy); color: #fff; }
+    .nights-grid { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: center; }
+    .nights h2 { font-size: clamp(2rem, 4.5vw, 2.8rem); color: #fff; margin-bottom: 14px; }
+    .nights p { color: #CDD7E5; margin: 0 0 22px; }
+    .feature-list { display: grid; gap: 12px; margin-bottom: 24px; }
+    .feature-item { padding: 14px 16px; background: var(--navy-mid); border-left: 3px solid var(--gold); border-radius: 4px; }
+    .feature-item strong { display: block; color: var(--gold); font-size: 0.92rem; }
+    .feature-item span { font-size: 0.88rem; color: #D8E0EC; }
+    .photo-stack { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .photo-stack img { width: 100%; height: 220px; object-fit: cover; border-radius: 6px; }
+
+    /* Hours & Location */
+    .two-col { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    .panel { background: var(--white); border: 1px solid var(--line); border-radius: 6px; padding: 28px; }
+    .hours-table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.94rem; }
+    .hours-table tr { border-bottom: 1px solid var(--line); }
+    .hours-table td { padding: 12px 0; }
+    .hours-table td:last-child { text-align: right; color: var(--muted); }
+    .hours-note { font-size: 0.86rem; background: #F1ECE1; color: var(--navy); padding: 12px 14px; border-radius: 4px; }
+
+    footer { background: #091322; color: #B8C4D4; padding: 38px 0 46px; font-size: 0.86rem; }
+    .footer-flex { display: flex; flex-direction: column; gap: 16px; justify-content: space-between; }
+    .socials { display: flex; gap: 10px; }
+    .social-btn {
+      width: 38px; height: 38px; border-radius: 4px; border: 1px solid rgba(201,169,110,0.35);
+      color: var(--gold); display: inline-flex; align-items: center; justify-content: center;
+    }
+
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--navy); border-top: 1px solid rgba(201,169,110,0.3);
+      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    .mobile-bar .btn { padding: 11px 10px; font-size: 0.82rem; }
+
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+      .mobile-bar { display: none; }
+      .nav-links { display: flex; }
+      .dish-grid { grid-template-columns: 1fr 1fr; }
+      .nights-grid { grid-template-columns: 1.05fr 0.95fr; gap: 44px; }
+      .two-col { grid-template-columns: 1fr 1fr; }
+      .footer-flex { flex-direction: row; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#top" class="brand">Blue <span>Check</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#menu">À La Carte</a>
+        <a href="#events">Sinatra Nights &amp; Functions</a>
+        <a href="#hours">Hours &amp; Visit</a>
+      </nav>
+      <a href="#book" class="btn btn-gold">Book a Table</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-bg" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80" alt="Blue Check Restaurant evening dining room" />
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="kicker">High Street · Bushey, Hertfordshire</span>
+        <h1>Modern European dining, cocktails &amp; Thursday Sinatra Nights.</h1>
+        <p>From Beef Wellington and Seared Sea Bass to live music evenings, weddings and private functions in the heart of Bushey.</p>
+        <div class="hero-cta">
+          <a href="#book" class="btn btn-gold"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book a Table</a>
+          <a href="#menu" class="btn btn-ghost">Explore À La Carte</a>
+        </div>
+        <div class="rating-pill">
+          <strong>4.8 / 5</strong> · Rated across 154 reviews · 144–146 High Street, Bushey
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="container">
+        <h2 class="section-title">À La Carte Highlights</h2>
+        <p class="section-sub">Clean, tap-friendly dining menus designed for mobile phones — replacing hard-to-read menu images with instant clarity.</p>
+        <div class="filter-row" role="tablist">
+          <button class="filter-btn active" data-filter="all">All Highlights</button>
+          <button class="filter-btn" data-filter="sea">From the Sea</button>
+          <button class="filter-btn" data-filter="grill">Prime Cuts &amp; Classics</button>
+        </div>
+        <div class="dish-grid" id="dish-grid">
+          <div class="dish-card" data-cat="sea">
+            <div><span class="dish-name">Seared Sea Bass</span><span class="dish-cat">À La Carte · Fish</span></div>
+            <span class="dish-price">£39.00</span>
+          </div>
+          <div class="dish-card" data-cat="grill">
+            <div><span class="dish-name">Porterhouse</span><span class="dish-cat">À La Carte · Prime Cut</span></div>
+            <span class="dish-price">£38.00</span>
+          </div>
+          <div class="dish-card" data-cat="grill">
+            <div><span class="dish-name">Lamb Mediterranean</span><span class="dish-cat">À La Carte · Classic</span></div>
+            <span class="dish-price">£29.95</span>
+          </div>
+          <div class="dish-card" data-cat="grill">
+            <div><span class="dish-name">Beef Wellington</span><span class="dish-cat">À La Carte · Signature</span></div>
+            <span class="dish-price">£26.00</span>
+          </div>
+          <div class="dish-card" data-cat="grill">
+            <div><span class="dish-name">Confit of Duck</span><span class="dish-cat">À La Carte · Classic</span></div>
+            <span class="dish-price">£23.00</span>
+          </div>
+          <div class="dish-card" data-cat="sea">
+            <div><span class="dish-name">Fillet of Seabass</span><span class="dish-cat">À La Carte · Fish</span></div>
+            <span class="dish-price">£23.00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="events" class="nights">
+      <div class="container nights-grid">
+        <div>
+          <span class="kicker">Evenings &amp; Private Hire</span>
+          <h2>Live music, weddings &amp; private functions</h2>
+          <p>More than a restaurant — Blue Check brings together classic Modern European dining, a lively bar and memorable events in Bushey.</p>
+          <div class="feature-list">
+            <div class="feature-item">
+              <strong>Sinatra Nights — Every Thursday</strong>
+              <span>Live music paired with dinner and drinks in our Bushey dining room.</span>
+            </div>
+            <div class="feature-item">
+              <strong>Weddings &amp; Private Functions</strong>
+              <span>Tailored hospitality for milestone celebrations, receptions and corporate gatherings.</span>
+            </div>
+          </div>
+          <a href="mailto:info@bluecheck.co.uk" class="btn btn-gold">Enquire About Events</a>
+        </div>
+        <div class="photo-stack">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=80" alt="Fine dining main course" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1000&q=80" alt="Evening bar cocktails" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1000&q=80" alt="Pan seared sea bass" loading="lazy" style="grid-column: span 2; height: 210px;" />
+        </div>
+      </div>
+    </section>
+
+    <section id="hours">
+      <div class="container two-col">
+        <div class="panel">
+          <h2 class="section-title" style="font-size:2rem;">Opening Hours</h2>
+          <table class="hours-table">
+            <tr><td><strong>Monday</strong></td><td>Lunch &amp; Evening — call to confirm times</td></tr>
+            <tr><td><strong>Tuesday – Saturday</strong></td><td>Lunch &amp; Evening — call to confirm times</td></tr>
+            <tr><td><strong>Sunday</strong></td><td>Lunch &amp; Evening — call to confirm times</td></tr>
+          </table>
+          <div class="hours-note">
+            <strong>Live times ready to plug in:</strong> Call <a href="tel:02084218811" style="text-decoration:underline;">020 8421 8811</a> for today's exact lunch and evening seating hours.
+          </div>
+        </div>
+
+        <div class="panel" id="book">
+          <h2 class="section-title" style="font-size:2rem;">Book &amp; Find Us</h2>
+          <p style="color:var(--muted);margin:10px 0 18px;">144–146 High Street, Bushey, Hertfordshire WD23 3DH</p>
+          <p style="margin:0 0 10px;"><strong>Phone:</strong> <a href="tel:02084218811">020 8421 8811</a></p>
+          <p style="margin:0 0 22px;"><strong>Email:</strong> <a href="mailto:info@bluecheck.co.uk">info@bluecheck.co.uk</a></p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <a href="https://www.bluecheck.co.uk/" target="_blank" rel="noopener noreferrer" class="btn btn-navy">Book a Table Online</a>
+            <a href="tel:02084218811" class="btn btn-gold"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call 020 8421 8811</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-flex">
+      <div>
+        <strong style="color:#fff;">Blue Check Restaurant · Bushey</strong><br />
+        <span>&copy; 2026 Blue Check Restaurant. Secure HTTPS concept by Apex Agentics Web.</span>
+      </div>
+      <div class="socials">
+        <a class="social-btn" href="https://www.facebook.com/bluecheckrestaurant" target="_blank" rel="noopener noreferrer" aria-label="Blue Check on Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg></a>
+        <a class="social-btn" href="https://www.instagram.com/bluecheckbushey/" target="_blank" rel="noopener noreferrer" aria-label="Blue Check on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:02084218811" class="btn btn-ghost"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
+    <a href="#book" class="btn btn-gold"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book Table</a>
+  </div>
+
+  <script>
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.filter;
+        document.querySelectorAll('.dish-card').forEach(card => {
+          card.style.display = (f === 'all' || card.dataset.cat === f) ? 'flex' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>

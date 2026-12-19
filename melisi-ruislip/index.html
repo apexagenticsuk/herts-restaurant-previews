@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Melisi, an independent Neapolitan pizzeria at 129 High Street, Ruislip. Book a table, order click and collect, and see our menu.">
+<title>Melisi — Authentic Independent Neapolitan Pizzeria, Ruislip</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--tomato:#C8372D;--tomato-d:#9E2720;--basil:#2E5A3C;--cream:#FBF4E8;--sand:#F1E4CF;--ink:#1E1B18;--muted:#6B6158;--white:#fff}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Karla',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:hidden;padding-bottom:76px}
+@media(min-width:820px){body{padding-bottom:0}}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Bodoni Moda',Georgia,serif;font-weight:700;line-height:1.1}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.concept{background:var(--ink);color:#f3e9da;font-size:12px;text-align:center;padding:7px 14px;letter-spacing:.02em}
+header{position:sticky;top:0;z-index:50;background:rgba(251,244,232,.95);backdrop-filter:blur(8px);border-bottom:2px solid var(--ink)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;max-width:1140px;margin:0 auto}
+.logo{font-family:'Bodoni Moda',serif;font-style:italic;font-size:30px;font-weight:700;color:var(--tomato)}
+nav{display:none;gap:24px;font-weight:500;font-size:15px}
+nav a:hover{color:var(--tomato)}
+.hd-cta{display:flex;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;font-weight:700;font-size:15px;border:2px solid var(--ink);border-radius:2px;transition:.15s;cursor:pointer;font-family:inherit}
+.btn-red{background:var(--tomato);border-color:var(--tomato);color:#fff}
+.btn-red:hover{background:var(--tomato-d);border-color:var(--tomato-d)}
+.btn-ink{background:var(--ink);color:var(--cream)}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--sand)}
+.hd-cta .btn{padding:9px 14px;font-size:14px}
+.hd-cta .call{display:none}
+@media(min-width:820px){nav{display:flex}.hd-cta .call{display:inline-flex}}
+.hero{border-bottom:2px solid var(--ink)}
+.hero-grid{display:grid;gap:0}
+.hero-copy{padding:40px 20px 36px;max-width:1140px;margin:0 auto}
+.kicker{display:inline-block;background:var(--basil);color:#fff;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:5px 12px;margin-bottom:18px}
+.hero h1{font-size:clamp(42px,11vw,88px);letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:var(--tomato)}
+.hero p.lead{font-size:18px;max-width:520px;margin:18px 0 26px;color:#3a332d}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+.hero-img{position:relative;border-top:2px solid var(--ink)}
+.hero-img img{width:100%;height:280px;object-fit:cover}
+.badge{position:absolute;left:16px;bottom:16px;background:var(--cream);border:2px solid var(--ink);padding:10px 14px;font-size:13px;font-weight:700}
+@media(min-width:820px){
+ .hero-grid{grid-template-columns:1.05fr .95fr;max-width:1140px;margin:0 auto}
+ .hero-copy{padding:80px 40px 80px 20px}
+ .hero-img{border-top:0;border-left:2px solid var(--ink)}
+ .hero-img img{height:100%;min-height:560px}
+}
+.strip{background:var(--tomato);color:#fff;border-bottom:2px solid var(--ink)}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:center;padding-top:12px;padding-bottom:12px;font-weight:700;font-size:14px;text-align:center}
+section{padding:56px 0}
+.sec-title{font-size:clamp(32px,7vw,52px);margin-bottom:8px}
+.sec-sub{color:var(--muted);margin-bottom:28px;max-width:560px}
+.about{background:var(--sand);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.about-grid{display:grid;gap:28px}
+.about h2{font-size:clamp(30px,6vw,46px)}
+.about h2 span{font-style:italic}
+.pillars{display:grid;gap:12px;margin-top:20px}
+.pillar{background:var(--cream);border:2px solid var(--ink);padding:14px 16px}
+.pillar strong{display:block;font-family:'Bodoni Moda',serif;font-size:20px}
+@media(min-width:820px){.about-grid{grid-template-columns:1fr 1fr;align-items:center}.pillars{grid-template-columns:1fr 1fr}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tab{padding:9px 18px;border:2px solid var(--ink);background:transparent;font:700 15px 'Karla',sans-serif;cursor:pointer;border-radius:999px}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--cream)}
+.panel{display:none}
+.panel.active{display:block}
+.menu-list{display:grid;gap:0 40px;border-top:2px solid var(--ink)}
+.dish{display:grid;grid-template-columns:1fr auto;gap:12px;padding:16px 0;border-bottom:1px dashed #b9a98f;align-items:baseline}
+.dish h3{font-size:21px;font-weight:500}
+.dish p{color:var(--muted);font-size:15px;grid-column:1/-1;margin-top:-6px}
+.price{font-family:'Bodoni Moda',serif;font-size:22px;color:var(--tomato);font-weight:700;white-space:nowrap}
+@media(min-width:820px){.menu-list{grid-template-columns:1fr 1fr}}
+.menu-note{font-size:13px;color:var(--muted);margin-top:14px}
+.links-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.xmas{background:var(--basil);color:#fff}
+.xmas-grid{display:grid;gap:24px;align-items:center}
+.xmas h2{font-size:clamp(30px,6vw,48px)}
+.xmas p{margin:14px 0 22px;color:#e6efe8}
+.xmas img{width:100%;height:240px;object-fit:cover;border:2px solid #fff}
+@media(min-width:820px){.xmas-grid{grid-template-columns:1fr 1fr}}
+.visit-grid{display:grid;gap:20px}
+.card{background:#fff;border:2px solid var(--ink);padding:22px;box-shadow:6px 6px 0 var(--ink)}
+.card h3{font-size:24px;margin-bottom:10px}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed #cbbca3;font-size:15px}
+.hours li span:last-child{text-align:right;font-weight:700}
+@media(min-width:820px){.visit-grid{grid-template-columns:1fr 1fr 1fr}}
+footer{background:var(--ink);color:#e9dfd1;padding:36px 0 28px}
+.ft{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+.ft .logo{color:#fff}
+.socials{display:flex;gap:10px}
+.socials a{width:42px;height:42px;border:1.5px solid #e9dfd1;border-radius:50%;display:grid;place-items:center}
+.socials a:hover{background:var(--tomato);border-color:var(--tomato)}
+.ft small{display:block;margin-top:18px;font-size:12px;color:#b7ab9c}
+.mobar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1.3fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--cream);border-top:2px solid var(--ink)}
+.mobar .btn{padding:12px 8px}
+@media(min-width:820px){.mobar{display:none}}
+</style>
+</head>
+<body>
+<div class="concept">Private design concept by Apex Agentics — not an official site</div>
+<header>
+  <div class="hd">
+    <a href="#top" class="logo" aria-label="Melisi home">Melisi</a>
+    <nav aria-label="Main">
+      <a href="#menu">Menu</a><a href="#about">About</a><a href="#christmas">Christmas</a><a href="#visit">Visit</a>
+    </nav>
+    <div class="hd-cta">
+      <a class="btn btn-line call" href="tel:01895636465">01895 63 64 65</a>
+      <a class="btn btn-red" href="https://widget.tablein.com/en/widget/melisi-ruislip?widget=5527" target="_blank" rel="noopener">Book a Table</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="kicker">Ruislip · High Street</span>
+      <h1>Authentic independent <em>Neapolitan</em> pizzeria</h1>
+      <p class="lead">A small team bringing authentic Italian food and true Neapolitan pizza to our local residents, with the freshest and finest ingredients sourced from Italy.</p>
+      <div class="hero-actions">
+        <a class="btn btn-red" href="https://widget.tablein.com/en/widget/melisi-ruislip?widget=5527" target="_blank" rel="noopener">Book a Table</a>
+        <a class="btn btn-line" href="https://melisi-ruislip.nextorder.com/" target="_blank" rel="noopener">Click &amp; Collect</a>
+        <a class="btn btn-line" href="#menu">See the menu</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1200&q=75" alt="A freshly baked pizza topped with basil" width="1200" height="800" fetchpriority="high">
+      <div class="badge">129 High Street, Ruislip HA4 8JY</div>
+    </div>
+  </div>
+</section>
+<div class="strip"><div class="wrap"><span>Book your Christmas party at Melisi now</span><span>·</span><a href="https://melisi.giftpro.co.uk/" target="_blank" rel="noopener" style="text-decoration:underline">Gift vouchers</a><span>·</span><a href="tel:01895636465" style="text-decoration:underline">Call 01895 63 64 65</a></div></div>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <h2>We are <span>passionate</span> about our food</h2>
+      <p style="margin-top:14px">Where our ingredients are sourced, our preparation and cooking methods and, importantly, our presentation and service to our customers.</p>
+      <div class="pillars">
+        <div class="pillar"><strong>From Italy</strong>Freshest and finest ingredients sourced from Italy.</div>
+        <div class="pillar"><strong>Small team</strong>Dedicated to authentic Italian food and true Neapolitan pizza.</div>
+      </div>
+    </div>
+    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=75" alt="Pizza fresh from the oven" width="1000" height="700" loading="lazy" style="border:2px solid var(--ink);width:100%;height:320px;object-fit:cover">
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <h2 class="sec-title">From the kitchen</h2>
+    <p class="sec-sub">A taste of the Melisi menu. Tap a section to switch.</p>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-tab="start">Starters</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="pasta">Pasta &amp; gnocchi</button>
+    </div>
+    <div class="panel active" id="panel-start" role="tabpanel">
+      <div class="menu-list">
+        <div class="dish"><h3>Garlic bread</h3><span class="price">£5.75</span></div>
+        <div class="dish"><h3>Bufala e crudo</h3><span class="price">£11.95</span><p>Parma ham with mozzarella di bufala.</p></div>
+        <div class="dish"><h3>Parmigiana</h3><span class="price">£10.95</span></div>
+      </div>
+    </div>
+    <div class="panel" id="panel-pasta" role="tabpanel">
+      <div class="menu-list">
+        <div class="dish"><h3>Gnocchi alla Sorrentina</h3><span class="price">£14.45</span></div>
+        <div class="dish"><h3>Pasta al ragù</h3><span class="price">£14.95</span></div>
+        <div class="dish"><h3>Pasta con gamberi e limone</h3><span class="price">£17.45</span></div>
+      </div>
+    </div>
+    <p class="menu-note">Prices as shown on the Melisi menu page.</p>
+    <div class="links-row">
+      <a class="btn btn-ink" href="https://melisi.co.uk/melisi-menu" target="_blank" rel="noopener">Full menu</a>
+      <a class="btn btn-line" href="https://melisi.co.uk/christmas" target="_blank" rel="noopener">Christmas menu</a>
+    </div>
+  </div>
+</section>
+
+<section class="xmas" id="christmas">
+  <div class="wrap xmas-grid">
+    <div>
+      <h2>Christmas parties at Melisi</h2>
+      <p>Gather your team, friends and family this festive season. Book your Christmas party at Melisi now.</p>
+      <div class="hero-actions">
+        <a class="btn btn-red" href="tel:01895636465">Call 01895 63 64 65</a>
+        <a class="btn" style="background:#fff;color:var(--basil);border-color:#fff" href="https://melisi.co.uk/christmas" target="_blank" rel="noopener">Christmas menu</a>
+      </div>
+    </div>
+    <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?auto=format&fit=crop&w=1000&q=75" alt="Slices of pizza ready to share" width="1000" height="700" loading="lazy">
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <h2 class="sec-title">Visit Melisi</h2>
+    <p class="sec-sub">Find us on Ruislip High Street.</p>
+    <div class="visit-grid">
+      <div class="card">
+        <h3>Opening hours</h3>
+        <ul class="hours">
+          <li><span>Monday – Thursday</span><span>17:00 – 22:30</span></li>
+          <li><span>Friday</span><span>12:00 – 15:00<br>17:00 – 22:30</span></li>
+          <li><span>Saturday – Sunday</span><span>12:00 – 22:30</span></li>
+        </ul>
+        <p style="font-size:14px;color:var(--muted);margin-top:10px">Last sitting 21:30.</p>
+      </div>
+      <div class="card">
+        <h3>Find us</h3>
+        <p>129 High Street,<br>Ruislip, HA4 8JY</p>
+        <p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&query=Melisi+129+High+Street+Ruislip+HA4+8JY" target="_blank" rel="noopener" style="text-decoration:underline">Get directions</a></p>
+      </div>
+      <div class="card">
+        <h3>Contact</h3>
+        <p><a href="tel:01895636465" style="text-decoration:underline">01895 63 64 65</a></p>
+        <p><a href="mailto:ruislip@melisi.co.uk" style="text-decoration:underline">ruislip@melisi.co.uk</a></p>
+        <div class="links-row"><a class="btn btn-red" href="https://widget.tablein.com/en/widget/melisi-ruislip?widget=5527" target="_blank" rel="noopener">Book a Table</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap ft">
+    <div><span class="logo">Melisi</span><br>129 High Street, Ruislip HA4 8JY · 01895 63 64 65</div>
+    <div class="socials">
+      <a href="http://www.facebook.com/pizzeriamelisi" target="_blank" rel="noopener" aria-label="Melisi on Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V22h3.3z"/></svg></a>
+      <a href="http://www.instagram.com/pizzeriamelisi" target="_blank" rel="noopener" aria-label="Melisi on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+      <a href="http://www.twitter.com/pizzeriamelisi" target="_blank" rel="noopener" aria-label="Melisi on X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L1.2 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg></a>
+    </div>
+  </div>
+  <div class="wrap"><small>© 2026 Melisi Limited · Private design concept by Apex Agentics — not an official site</small></div>
+</footer>
+
+<div class="mobar">
+  <a class="btn btn-line" href="tel:01895636465">Call us</a>
+  <a class="btn btn-red" href="https://widget.tablein.com/en/widget/melisi-ruislip?widget=5527" target="_blank" rel="noopener">Book a Table</a>
+</div>
+<script>
+document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){
+ document.querySelectorAll('.tab').forEach(function(t){t.setAttribute('aria-selected','false')});
+ document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('active')});
+ b.setAttribute('aria-selected','true');document.getElementById('panel-'+b.dataset.tab).classList.add('active');
+});});
+</script>
+</body>
+</html>

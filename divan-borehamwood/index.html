@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Divan Turkish Restaurant | Charcoal Grill &amp; Takeaway, Borehamwood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --sand: #FBF7F2;
+      --card: #FFFFFF;
+      --ember: #D15B24;
+      --ember-dark: #AE4718;
+      --charcoal: #221D1A;
+      --muted: #61554D;
+      --border: #EAE0D5;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'DM Sans', system-ui, sans-serif;
+      background: var(--sand);
+      color: var(--charcoal);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 72px;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .concept-bar {
+      background: var(--charcoal);
+      color: #F4E7DA;
+      text-align: center;
+      font-size: 12px;
+      padding: 7px 14px;
+    }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(251, 247, 242, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      max-width: 1140px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.6rem; font-weight: 700; color: var(--ember);
+    }
+    .brand small {
+      display: block; font-family: 'DM Sans', sans-serif; font-size: 0.68rem;
+      letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
+    }
+    .nav-links { display: none; gap: 24px; font-size: 0.92rem; font-weight: 500; }
+    .nav-links a:hover { color: var(--ember); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; font-weight: 600; font-size: 0.9rem;
+      border: 1.5px solid transparent; cursor: pointer;
+    }
+    .btn-primary { background: var(--ember); color: #fff; }
+    .btn-primary:hover { background: var(--ember-dark); }
+    .btn-dark { background: var(--charcoal); color: #fff; }
+    .btn-outline { border-color: var(--charcoal); color: var(--charcoal); }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+
+    /* Hero */
+    .hero { padding: 34px 0 56px; }
+    .hero-box {
+      background: var(--charcoal);
+      color: #fff;
+      border-radius: 24px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+    .hero-copy { padding: 36px 26px; display: flex; flex-direction: column; justify-content: center; }
+    .pill {
+      display: inline-block; width: fit-content;
+      background: rgba(209, 91, 36, 0.2); color: #FFB088;
+      border: 1px solid rgba(209, 91, 36, 0.45);
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 6px 12px; border-radius: 999px; margin-bottom: 16px;
+    }
+    h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; margin: 0; line-height: 1.12; }
+    .hero-copy h1 { font-size: clamp(2.1rem, 5.5vw, 3.3rem); margin-bottom: 14px; }
+    .hero-copy p { color: #D8CEC6; margin: 0 0 24px; font-size: 1.02rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    .hero-meta { font-size: 0.88rem; color: #E8DCD2; display: flex; flex-wrap: wrap; gap: 16px; }
+    .hero-img { width: 100%; height: 280px; object-fit: cover; }
+
+    section { padding: 54px 0; }
+    .section-head { display: flex; flex-direction: column; gap: 8px; margin-bottom: 26px; }
+    .section-head h2 { font-size: clamp(1.75rem, 4vw, 2.4rem); }
+    .section-head p { margin: 0; color: var(--muted); }
+
+    /* Menu Preview right on the homepage */
+    .grill-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .grill-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+    .grill-card h3 { font-size: 1.25rem; margin-bottom: 4px; }
+    .grill-card p { margin: 0; font-size: 0.88rem; color: var(--muted); }
+    .price-tag {
+      font-weight: 700; font-size: 1.05rem; color: var(--ember);
+      background: #FDF1EA; padding: 6px 12px; border-radius: 8px; white-space: nowrap;
+    }
+
+    /* Dine in & Takeaway */
+    .split-cards { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    .feature-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 20px; overflow: hidden;
+    }
+    .feature-card img { width: 100%; height: 210px; object-fit: cover; }
+    .feature-card .body { padding: 24px; }
+    .feature-card h3 { font-size: 1.4rem; margin-bottom: 8px; }
+    .feature-card p { color: var(--muted); margin: 0 0 18px; }
+
+    /* Map & Contact */
+    .find-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
+    .map-frame {
+      width: 100%; min-height: 300px; border: 1px solid var(--border); border-radius: 18px; background: #EAE0D5;
+    }
+    .contact-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 26px;
+    }
+    .contact-row { padding: 12px 0; border-bottom: 1px solid var(--border); }
+    .contact-row:last-child { border-bottom: 0; }
+    .contact-row small { display: block; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.72rem; font-weight: 700; color: var(--ember); }
+
+    footer { background: var(--charcoal); color: #CFC4BA; padding: 36px 0 44px; font-size: 0.88rem; }
+    .footer-inner { display: flex; flex-direction: column; gap: 16px; justify-content: space-between; }
+    .socials { display: flex; gap: 10px; }
+    .social-btn {
+      width: 38px; height: 38px; border-radius: 10px; background: rgba(255,255,255,0.1); color: #fff;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .social-btn:hover { background: var(--ember); }
+
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--card); border-top: 1px solid var(--border);
+      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    .mobile-bar .btn { padding: 11px 10px; font-size: 0.86rem; }
+
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+      .mobile-bar { display: none; }
+      .nav-links { display: flex; }
+      .hero-box { grid-template-columns: 1.05fr 0.95fr; }
+      .hero-copy { padding: 48px 44px; }
+      .hero-img { height: 100%; min-height: 440px; }
+      .grill-grid { grid-template-columns: 1fr 1fr; }
+      .split-cards { grid-template-columns: 1fr 1fr; }
+      .find-grid { grid-template-columns: 1fr 1.15fr; }
+      .footer-inner { flex-direction: row; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#top" class="brand">Divan<small>Turkish Restaurant · Borehamwood</small></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#menu">Menu</a>
+        <a href="#dining">Dine-In &amp; Takeaway</a>
+        <a href="#find-us">Find Us</a>
+      </nav>
+      <a href="tel:02083815294" class="btn btn-primary"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 020 8381 5294</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-box">
+          <div class="hero-copy">
+            <span class="pill">Open Daily · 12pm – 10pm</span>
+            <h1>Traditional Turkish charcoal grill on Shenley Road.</h1>
+            <p>Freshly grilled shish, Adana and Beyti kebabs served daily for relaxed dining in or takeaway in Borehamwood.</p>
+            <div class="hero-actions">
+              <a href="#find-us" class="btn btn-primary"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book a Table</a>
+              <a href="tel:02083815294" class="btn btn-outline" style="border-color:#fff;color:#fff;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Tap to Call</a>
+            </div>
+            <div class="hero-meta">
+              <span><strong>4.5 / 5</strong> (134 reviews)</span>
+              <span>2 Shenley Road, Borehamwood WD6 1DL</span>
+            </div>
+          </div>
+          <img class="hero-img" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=80" alt="Turkish charcoal grilled kebabs" />
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="container">
+        <div class="section-head">
+          <h2>From the Charcoal Grill</h2>
+          <p>Clear dishes and prices right on the front page — no hunting through outdated menu links.</p>
+        </div>
+        <div class="grill-grid">
+          <article class="grill-card">
+            <div><h3>Divan Mixed Grill</h3><p>House selection straight from the charcoal grill</p></div>
+            <span class="price-tag">£27.50</span>
+          </article>
+          <article class="grill-card">
+            <div><h3>Lamb Shish</h3><p>Charcoal-grilled marinated lamb skewers</p></div>
+            <span class="price-tag">£21.50</span>
+          </article>
+          <article class="grill-card">
+            <div><h3>Chicken Shish</h3><p>Tender marinated chicken cooked over charcoal</p></div>
+            <span class="price-tag">£20.50</span>
+          </article>
+          <article class="grill-card">
+            <div><h3>Adana Kebab</h3><p>Hand-minced spiced lamb kebab grilled to order</p></div>
+            <span class="price-tag">£19.50</span>
+          </article>
+          <article class="grill-card">
+            <div><h3>Beyti Kebab</h3><p>Seasoned lamb kebab, traditional Turkish style</p></div>
+            <span class="price-tag">£19.50</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="dining" style="padding-top:16px;">
+      <div class="container split-cards">
+        <article class="feature-card">
+          <img src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=1000&q=80" alt="Turkish dining spread" loading="lazy" />
+          <div class="body">
+            <h3>Dine In at Divan</h3>
+            <p>Join us for lunch or dinner any day of the week from 12pm to 10pm. Online table booking via Dojo or instant phone reservations.</p>
+            <a href="tel:02083815294" class="btn btn-dark">Reserve by Phone</a>
+          </div>
+        </article>
+        <article class="feature-card">
+          <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=1000&q=80" alt="Fresh Turkish kebabs" loading="lazy" />
+          <div class="body">
+            <h3>Freshly Grilled Takeaway</h3>
+            <p>Enjoy Divan's charcoal-grilled kebabs at home. Call directly on a single tap to place your takeaway order.</p>
+            <a href="tel:02083815294" class="btn btn-primary"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call 020 8381 5294</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="find-us">
+      <div class="container find-grid">
+        <div class="contact-card">
+          <h2 style="margin-bottom:10px;">Find Us in Borehamwood</h2>
+          <div class="contact-row">
+            <small>Address</small>
+            2 Shenley Road, Borehamwood, Hertfordshire WD6 1DL
+          </div>
+          <div class="contact-row">
+            <small>Opening Hours</small>
+            Monday – Sunday: 12:00pm – 10:00pm
+          </div>
+          <div class="contact-row">
+            <small>Telephone (Tap to Call)</small>
+            <a href="tel:02083815294" style="font-weight:700;color:var(--ember);">020 8381 5294</a>
+          </div>
+          <div class="contact-row">
+            <small>Bookings</small>
+            Dojo online booking links directly from this button on your live site.
+          </div>
+        </div>
+        <iframe
+          class="map-frame"
+          title="Map showing 2 Shenley Road, Borehamwood"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-0.2785%2C51.6535%2C-0.2685%2C51.6595&layer=mapnik&marker=51.6565%2C-0.2735">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#fff;">Divan Turkish Restaurant · Borehamwood</strong><br />
+        <span>&copy; 2026 Divan Turkish Restaurant. Clean HTTPS concept by Apex Agentics Web.</span>
+      </div>
+      <div class="socials">
+        <a class="social-btn" href="https://www.facebook.com/divanturkishrestaurantborehamwood" target="_blank" rel="noopener noreferrer" aria-label="Divan on Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg></a>
+        <a class="social-btn" href="https://instagram.com/divanrestaurantborehamwood" target="_blank" rel="noopener noreferrer" aria-label="Divan on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:02083815294" class="btn btn-outline"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call Now</a>
+    <a href="#find-us" class="btn btn-primary"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book Table</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Lumpini Thai Restaurant, authentic Thai cuisine at 105 High Street South, Dunstable, for over 28 years. Book a table or order for collection.">
+<title>Lumpini Thai Restaurant — Authentic Thai Cuisine in Dunstable</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0F4C4A;--teal-d:#0A3534;--gold:#C9A24B;--gold-l:#E7CF93;--cream:#FBF6EC;--sand:#F3EADA;--ink:#1F2624;--muted:#5F6A66;--orange:#D9702B}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Sarabun',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;overflow-x:hidden;padding-bottom:74px}
+@media(min-width:880px){body{padding-bottom:0}}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Marcellus',serif;font-weight:400;line-height:1.15}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.concept{background:var(--ink);color:#eee5d3;font-size:12px;text-align:center;padding:7px 14px}
+header{position:sticky;top:0;z-index:50;background:var(--teal);color:#fff}
+.hd{max-width:1120px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;flex-direction:column;line-height:1.05}
+.brand b{font-family:'Marcellus',serif;font-size:24px;color:var(--gold-l);font-weight:400;letter-spacing:.04em}
+.brand small{font-size:11px;letter-spacing:.24em;text-transform:uppercase;opacity:.8}
+nav{display:none;gap:24px;font-size:15px}
+nav a:hover{color:var(--gold-l)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:15px;border:2px solid transparent;transition:.15s;cursor:pointer;text-align:center}
+.btn-gold{background:var(--gold);color:#1d2422;border-color:var(--gold)}
+.btn-gold:hover{background:var(--gold-l)}
+.btn-teal{background:var(--teal);color:#fff;border-color:var(--teal)}
+.btn-out{border-color:currentColor;background:transparent}
+.hd .btn{padding:8px 14px;font-size:14px}
+.hd .call{display:none}
+@media(min-width:880px){nav{display:flex}.hd .call{display:inline-flex}}
+.hero{background:var(--teal);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 10%,rgba(201,162,75,.25),transparent 45%);pointer-events:none}
+.hero-grid{display:grid;gap:30px;padding:40px 20px 50px;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold-l);letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:700}
+.hero h1{font-size:clamp(38px,9.5vw,68px);margin:14px 0 14px}
+.hero h1 em{font-style:normal;color:var(--gold-l)}
+.hero p{font-size:18px;color:#dce8e5;max-width:520px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.hero-actions .btn-out{color:#fff}
+.arch{position:relative;justify-self:center;width:min(100%,380px)}
+.arch img{width:100%;height:340px;object-fit:cover;border-radius:190px 190px 14px 14px;border:3px solid var(--gold)}
+.arch .tag{position:absolute;right:-4px;bottom:18px;background:var(--orange);color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;font-size:14px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+@media(min-width:880px){.hero-grid{grid-template-columns:1.15fr .85fr;align-items:center;max-width:1120px;margin:0 auto;padding:80px 20px}.arch img{height:460px}}
+.festive{background:var(--gold);color:#1d2422;text-align:center;padding:10px 20px;font-weight:700;letter-spacing:.04em}
+section{padding:60px 0}
+.sec-kicker{text-align:center;color:var(--orange);letter-spacing:.24em;text-transform:uppercase;font-size:12px;font-weight:700}
+h2.sec{text-align:center;font-size:clamp(30px,6.5vw,46px);margin:6px 0 28px}
+.special{padding-top:50px}
+.special-card{background:#fff;border:2px solid var(--gold);border-radius:18px;padding:26px 20px;display:grid;gap:18px;text-align:center;box-shadow:0 14px 34px rgba(15,76,74,.08)}
+.special-card .price{font-family:'Marcellus',serif;font-size:clamp(40px,10vw,60px);color:var(--teal);line-height:1;white-space:nowrap}
+.special-card .pp{display:block;font-size:16px;color:var(--muted);font-family:'Sarabun',sans-serif;margin-top:4px}
+.special-card h3{font-size:28px;color:var(--teal)}
+.courses{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0}
+.courses span{background:var(--sand);border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px}
+@media(min-width:760px){.special-card{grid-template-columns:auto 1fr;text-align:left;align-items:center;padding:34px 40px}.courses{justify-content:flex-start}}
+.about-grid{display:grid;gap:28px;align-items:center}
+.about-grid img{width:100%;height:280px;object-fit:cover;border-radius:14px}
+.about h2{font-size:clamp(30px,6vw,44px);color:var(--teal);margin-bottom:12px}
+.stats{display:flex;gap:14px;margin-top:20px;flex-wrap:wrap}
+.stat{flex:1 1 140px;background:var(--sand);border-radius:12px;padding:14px;text-align:center}
+.stat b{display:block;font-family:'Marcellus',serif;font-size:28px;color:var(--teal)}
+@media(min-width:880px){.about-grid{grid-template-columns:1fr 1fr}.about-grid img{height:400px}}
+.order{background:var(--sand)}
+.order-grid{display:grid;gap:14px}
+.ocard{background:#fff;border-radius:14px;padding:22px;text-align:center;border-top:4px solid var(--teal)}
+.ocard h3{font-size:22px;margin-bottom:6px;color:var(--teal)}
+.ocard p{color:var(--muted);font-size:15px;margin-bottom:14px}
+.deliv{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.deliv span{border:1.5px solid var(--teal);color:var(--teal);border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px}
+@media(min-width:760px){.order-grid{grid-template-columns:1fr 1fr}}
+.visit-grid{display:grid;gap:18px}
+.vcard{border:1px solid #e3d7c1;border-radius:14px;padding:22px;background:#fff}
+.vcard h3{font-size:24px;color:var(--teal);margin-bottom:10px}
+table.hrs{width:100%;border-collapse:collapse;font-size:15px}
+table.hrs th{text-align:left;font-weight:700;padding:9px 6px 9px 0;vertical-align:top;white-space:nowrap}
+table.hrs td{padding:9px 0;text-align:right;vertical-align:top}
+table.hrs tr+tr{border-top:1px solid #eee3cf}
+@media(min-width:880px){.visit-grid{grid-template-columns:1.3fr 1fr 1fr}}
+footer{background:var(--teal-d);color:#d9e4e1;padding:34px 0;text-align:center}
+footer b{font-family:'Marcellus',serif;font-size:24px;color:var(--gold-l);font-weight:400}
+.socials{display:flex;justify-content:center;gap:10px;margin:14px 0}
+.socials a{width:42px;height:42px;border-radius:50%;border:1px solid #6f9693;display:grid;place-items:center;color:#fff}
+.socials a:hover{background:var(--gold);border-color:var(--gold);color:#1d2422}
+footer small{font-size:12px;color:#9fb8b5}
+.mobar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1.3fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #e3d7c1}
+@media(min-width:880px){.mobar{display:none}}
+</style>
+</head>
+<body>
+<div class="concept">Private design concept by Apex Agentics — not an official site</div>
+<header>
+  <div class="hd">
+    <a href="#top" class="brand"><b>Lumpini Thai</b><small>Dunstable</small></a>
+    <nav aria-label="Main"><a href="#special">Specials</a><a href="#about">About</a><a href="#order">Order</a><a href="#visit">Visit</a></nav>
+    <div style="display:flex;gap:8px">
+      <a class="btn btn-out call" style="color:#fff" href="tel:01582601788">01582 601788</a>
+      <a class="btn btn-gold" href="https://www.lumpini.org/order/reservations.php" target="_blank" rel="noopener">Book a table</a>
+    </div>
+  </div>
+</header>
+<main id="top">
+  <section class="hero" style="padding:0">
+    <div class="hero-grid wrap">
+      <div>
+        <span class="eyebrow">Authentic Thai cuisine · Dunstable</span>
+        <h1>Think Thai.<br><em>Think Lumpini Thai.</em></h1>
+        <p>A delicious selection of authentic Thai cuisine, served with warm hospitality in a traditional Thai-style setting.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="https://www.lumpini.org/order/reservations.php" target="_blank" rel="noopener">Book a table</a>
+          <a class="btn btn-out" href="https://lumpinithai.co.uk/menus-1" target="_blank" rel="noopener">View menus</a>
+        </div>
+      </div>
+      <div class="arch">
+        <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=900&q=75" alt="Thai stir-fried noodles with prawns" width="900" height="1100" fetchpriority="high">
+        <span class="tag">Over 28 years</span>
+      </div>
+    </div>
+  </section>
+  <div class="festive">Merry Christmas &amp; Happy New Year from Lumpini Thai</div>
+
+  <section class="special" id="special">
+    <div class="wrap">
+      <div class="special-card">
+        <div><div class="price">£21.95<span class="pp">per person</span></div></div>
+        <div>
+          <h3>Weekday &amp; Sunday Special</h3>
+          <p style="color:var(--muted)">Dine-in only (Sunday – Thursday)</p>
+          <div class="courses"><span>1 starter</span><span>1 main course</span><span>1 rice</span><span>1 noodles</span></div>
+          <a class="btn btn-teal" href="https://www.lumpini.org/order/reservations.php" target="_blank" rel="noopener">Book your table</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="padding-top:10px">
+    <div class="wrap about-grid">
+      <img src="https://images.unsplash.com/photo-1562565652-a0d8f0c59eb4?auto=format&fit=crop&w=1000&q=75" alt="A spread of Thai dishes" width="1000" height="700" loading="lazy">
+      <div>
+        <h2>A local favourite for over 28 years</h2>
+        <p>Dunstable's most popular Thai restaurant has been a local favourite for over 28 years. Whether you're dining in or ordering takeaway, you're guaranteed a fantastic meal and a welcoming atmosphere.</p>
+        <div class="stats">
+          <div class="stat"><b>28+</b>years in Dunstable</div>
+          <div class="stat"><b>4.6★</b>132 reviews on Restaurantji</div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px">
+          <a class="btn btn-out" style="color:var(--teal)" href="https://lumpinithai.co.uk/christmas-%26-new-year-menu" target="_blank" rel="noopener">Christmas &amp; New Year menu</a>
+          <a class="btn btn-out" style="color:var(--teal)" href="https://lumpinithai.co.uk/lunch-menus" target="_blank" rel="noopener">Lunch menus</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <div class="wrap">
+      <div class="sec-kicker">Takeaway</div>
+      <h2 class="sec">Order for collection or delivery</h2>
+      <div class="order-grid">
+        <div class="ocard">
+          <h3>Collection</h3>
+          <p>10% discount on online orders for collection takeaway (minimum £15).</p>
+          <a class="btn btn-teal" href="https://www.lumpini.org/order/order_type.php" target="_blank" rel="noopener">Order for collection</a>
+        </div>
+        <div class="ocard">
+          <h3>Home delivery</h3>
+          <p>Delivery orders through:</p>
+          <div class="deliv"><span>Uber Eats</span><span>Just Eat</span><span>Deliveroo</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="sec-kicker">Plan your visit</div>
+      <h2 class="sec">Opening hours &amp; location</h2>
+      <div class="visit-grid">
+        <div class="vcard">
+          <h3>Opening hours</h3>
+          <table class="hrs">
+            <tr><th>Monday</th><td>Closed all day</td></tr>
+            <tr><th>Tuesday to Thursday</th><td>Lunch 12:00 – 14:30<br>Dinner 17:30 – 22:30</td></tr>
+            <tr><th>Friday &amp; Saturday</th><td>Lunch 12:00 – 14:30<br>Dinner 17:30 – 23:00</td></tr>
+            <tr><th>Sunday</th><td>Lunch 12:00 – 15:00<br>Dinner 17:00 – 21:30</td></tr>
+          </table>
+        </div>
+        <div class="vcard">
+          <h3>Find us</h3>
+          <p>105 High Street South,<br>Dunstable, LU6 3SQ</p>
+          <p style="margin-top:10px"><a href="https://lumpinithai.co.uk/how-to-find-us" target="_blank" rel="noopener" style="text-decoration:underline;color:var(--teal)">How to find us</a></p>
+        </div>
+        <div class="vcard">
+          <h3>Contact</h3>
+          <p><a href="tel:01582601788" style="text-decoration:underline">01582 601788</a></p>
+          <p><a href="mailto:lumpinithai@hotmail.com" style="text-decoration:underline;overflow-wrap:anywhere">lumpinithai@hotmail.com</a></p>
+          <p style="margin-top:14px"><a class="btn btn-gold" href="https://www.lumpini.org/order/reservations.php" target="_blank" rel="noopener">Book online</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <b>Lumpini Thai Restaurant</b>
+    <p>105 High Street South, Dunstable, LU6 3SQ · 01582 601788</p>
+    <div class="socials">
+      <a href="tel:01582601788" aria-label="Call Lumpini Thai"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+      <a href="mailto:lumpinithai@hotmail.com" aria-label="Email Lumpini Thai"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+    </div>
+    <small>© 2026 Lumpini Thai Restaurant, Meetang Limited · Private design concept by Apex Agentics — not an official site</small>
+  </div>
+</footer>
+<div class="mobar">
+  <a class="btn btn-out" style="color:var(--teal)" href="tel:01582601788">Call</a>
+  <a class="btn btn-gold" href="https://www.lumpini.org/order/reservations.php" target="_blank" rel="noopener">Book a table</a>
+</div>
+</body>
+</html>
