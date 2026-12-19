@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow">
+  <title>Menad — Turkish Restaurant &amp; Meze Bar in Billericay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --obsidian: #121212;
+      --charcoal: #1E1C1A;
+      --ember: #E07A1F;
+      --ember-dark: #BC6112;
+      --gold: #D4AF37;
+      --stone: #F9F6F0;
+      --paper: #FFFFFF;
+      --muted: #5F5A52;
+      --border: #E6DFD3;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Outfit', system-ui, sans-serif;
+      background: var(--stone);
+      color: var(--obsidian);
+      line-height: 1.6;
+      padding-bottom: 72px;
+      overflow-x: hidden;
+    }
+    .concept-bar {
+      background: #0A0A0A;
+      color: #CFC8BC;
+      font-size: 0.78rem;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    .concept-bar strong { color: var(--gold); }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(18, 18, 18, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+    }
+    .nav-wrap {
+      max-width: 1140px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .brand { text-decoration: none; color: var(--gold); }
+    .brand-main { font-family: 'Marcellus', serif; font-size: 1.55rem; letter-spacing: 0.1em; display: block; line-height: 1; }
+    .brand-sub { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.18em; color: #E2DBD0; }
+    nav { display: none; gap: 26px; }
+    nav a { color: #F0ECE6; text-decoration: none; font-size: 0.9rem; font-weight: 500; }
+    nav a:hover { color: var(--gold); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 8px; font-weight: 600; font-size: 0.9rem;
+      text-decoration: none; border: 1.5px solid transparent; cursor: pointer;
+    }
+    .btn-ember { background: var(--ember); color: #FFF; }
+    .btn-ember:hover { background: var(--ember-dark); }
+    .btn-gold { border-color: var(--gold); color: var(--gold); background: transparent; }
+
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+    .hero {
+      position: relative;
+      background: var(--obsidian);
+      color: #FFF;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; opacity: 0.38;
+    }
+    .hero-inner {
+      position: relative; z-index: 2;
+      max-width: 1140px; margin: 0 auto;
+      padding: 64px 20px 72px;
+      text-align: left;
+    }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      border: 1px solid rgba(212, 175, 55, 0.5); color: var(--gold);
+      padding: 6px 14px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; margin-bottom: 16px;
+    }
+    h1, h2, h3 { font-family: 'Marcellus', serif; margin: 0; line-height: 1.15; }
+    h1 { font-size: clamp(2.2rem, 7vw, 3.8rem); color: #FFF; max-width: 16ch; }
+    .hero-inner p { color: #E4DDD2; font-size: 1.04rem; max-width: 50ch; margin: 16px 0 26px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    section { padding: 52px 0; }
+    .kicker { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.16em; color: var(--ember-dark); font-weight: 700; display: block; margin-bottom: 6px; }
+    h2 { font-size: clamp(1.85rem, 5vw, 2.6rem); }
+    .lead { color: var(--muted); max-width: 58ch; margin: 10px 0 24px; }
+
+    .filter-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+    .fbtn {
+      padding: 9px 16px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--paper); font-family: inherit; font-weight: 600; font-size: 0.86rem; cursor: pointer;
+    }
+    .fbtn.active { background: var(--obsidian); color: var(--gold); border-color: var(--obsidian); }
+
+    .menu-grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+    .dish {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 14px;
+      padding: 18px 20px; display: flex; justify-content: space-between; align-items: baseline; gap: 14px;
+    }
+    .dish h3 { font-size: 1.2rem; }
+    .dish span { font-weight: 700; color: var(--ember-dark); white-space: nowrap; }
+
+    .photo-strip { display: grid; gap: 18px; grid-template-columns: 1fr; margin-top: 32px; }
+    .photo-card {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 16px; overflow: hidden;
+    }
+    .photo-card img { width: 100%; height: 220px; object-fit: cover; display: block; }
+    .photo-card div { padding: 20px; }
+    .photo-card h3 { font-size: 1.3rem; margin-bottom: 6px; }
+    .photo-card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+
+    .visit-grid { display: grid; gap: 22px; grid-template-columns: 1fr; }
+    .card { background: var(--paper); border: 1px solid var(--border); border-radius: 16px; padding: 26px 22px; }
+    .hours-list { list-style: none; padding: 0; margin: 14px 0 0; }
+    .hours-list li { display: flex; justify-content: space-between; padding: 9px 0; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+    .field { margin-bottom: 12px; }
+    label { display: block; font-size: 0.82rem; font-weight: 600; margin-bottom: 4px; }
+    input, select { width: 100%; padding: 11px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--stone); font-family: inherit; }
+    .confirm { display: none; margin-top: 12px; padding: 12px; border-radius: 8px; background: #EAF4ED; color: #1D3E28; font-size: 0.88rem; }
+    .socials { display: flex; gap: 10px; margin-top: 16px; }
+    .socials a {
+      width: 38px; height: 38px; border-radius: 50%; background: var(--obsidian); color: var(--gold);
+      display: grid; place-items: center; text-decoration: none;
+    }
+
+    footer { background: var(--obsidian); color: #ABA396; padding: 34px 0; font-size: 0.84rem; }
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--obsidian); border-top: 1px solid rgba(212,175,55,0.3);
+      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    .mobile-bar .btn { padding: 11px 12px; font-size: 0.86rem; }
+
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+      nav { display: flex; }
+      .menu-grid { grid-template-columns: repeat(2, 1fr); }
+      .photo-strip { grid-template-columns: repeat(2, 1fr); }
+      .visit-grid { grid-template-columns: 1fr 1fr; }
+      .mobile-bar { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by <strong>Apex Agentics</strong> — not an official site</div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <span class="brand-main">MENAD</span>
+        <span class="brand-sub">Turkish Meze &amp; Grill · Billericay</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#menu">Menu</a>
+        <a href="#dining">Dine In &amp; Order</a>
+        <a href="#visit">Hours &amp; Booking</a>
+      </nav>
+      <a class="btn btn-ember" style="padding:9px 18px;font-size:0.84rem;" href="#book">Book Now</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <img class="hero-bg" src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=1400&q=80" alt="Charcoal-grilled Turkish shish and meze" loading="eager" />
+      <div class="hero-inner">
+        <span class="pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.7 Rated on Billericay High Street · 58 Reviews</span>
+        <h1>Welcome to Menad.</h1>
+        <p>Traditional Turkish meze, charcoal-grilled shish and warm hospitality at 7 High Street, Billericay — open seven days a week for dining, collection and delivery.</p>
+        <div class="hero-actions">
+          <a class="btn btn-ember" href="#book"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book a Table</a>
+          <a class="btn btn-gold" href="tel:01277651177"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01277 651 177</a>
+        </div>
+      </div>
+    </div>
+
+    <section id="menu">
+      <div class="container">
+        <span class="kicker">From the Mangal &amp; Meze Bar</span>
+        <h2>Menu Highlights</h2>
+        <p class="lead">Clean, compact layout with zero empty gaps — browse our cold and hot meze platters and charcoal-grilled mains.</p>
+
+        <div class="filter-row">
+          <button class="fbtn active" data-m="all">All Dishes</button>
+          <button class="fbtn" data-m="meze">Meze &amp; Platters</button>
+          <button class="fbtn" data-m="grill">Charcoal Grill</button>
+        </div>
+
+        <div class="menu-grid">
+          <article class="dish" data-m="meze"><h3>Humus (V)</h3><span>£5.50</span></article>
+          <article class="dish" data-m="meze"><h3>Mix Cold Meze Platter (V) (N)</h3><span>£17.50</span></article>
+          <article class="dish" data-m="meze"><h3>Mix Hot Meze Platter</h3><span>£18.00</span></article>
+          <article class="dish" data-m="grill"><h3>Menad Special Kofte</h3><span>£17.50</span></article>
+          <article class="dish" data-m="grill"><h3>Mix Shish</h3><span>£21.00</span></article>
+          <article class="dish" data-m="grill"><h3>Lamb Shish</h3><span>£21.90</span></article>
+        </div>
+
+        <div class="photo-strip" id="dining">
+          <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=1200&q=80" alt="Traditional Turkish cold and hot meze table" loading="lazy" />
+            <div>
+              <h3>Meze Made for Sharing</h3>
+              <p>Start with freshly prepared humus, cold and hot meze platters designed for the whole table.</p>
+            </div>
+          </div>
+          <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80" alt="Charcoal-grilled meats and skewers" loading="lazy" />
+            <div>
+              <h3>Dine In, Collection &amp; Delivery</h3>
+              <p>Join us on Billericay High Street or order online for freshly grilled Turkish takeaway and local delivery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" style="padding-top:0;">
+      <div class="container">
+        <div class="visit-grid">
+          <div class="card">
+            <span class="kicker">Opening Hours &amp; Location</span>
+            <h2>7 High Street, Billericay</h2>
+            <p style="color:var(--muted);margin:8px 0 0;">Essex, CM12 9BE</p>
+            <ul class="hours-list">
+              <li><strong>Monday – Thursday</strong><span>12:00 PM – 11:00 PM</span></li>
+              <li><strong>Friday &amp; Saturday</strong><span>12:00 PM – 12:00 AM</span></li>
+              <li><strong>Sunday</strong><span>12:00 PM – 11:00 PM</span></li>
+            </ul>
+            <p style="margin:14px 0 4px;"><strong>Phone:</strong> <a href="tel:01277651177" style="color:var(--ember-dark);font-weight:700;text-decoration:none;">01277 651 177</a></p>
+            <p style="margin:0;"><strong>Email:</strong> <a href="mailto:info@menad.co.uk" style="color:var(--obsidian);text-decoration:none;">info@menad.co.uk</a></p>
+            <div class="socials" aria-label="Social media">
+              <a href="https://www.facebook.com/Menad-Meze-Grill-Restaurant-764718903634188/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/></svg></a>
+            </div>
+          </div>
+
+          <div class="card" id="book">
+            <span class="kicker">Reservations</span>
+            <h2>Book a Table</h2>
+            <form id="menadForm" style="margin-top:14px;">
+              <div class="field"><label for="mnd">Date</label><input id="mnd" type="date" required /></div>
+              <div class="field"><label for="mnt">Time</label><select id="mnt"><option>13:00</option><option>18:30</option><option selected>19:30</option><option>20:30</option></select></div>
+              <div class="field"><label for="mng">Guests</label><select id="mng"><option>2 Guests</option><option>4 Guests</option><option>6 Guests</option></select></div>
+              <div class="field"><label for="mnn">Name</label><input id="mnn" type="text" placeholder="Your name" required /></div>
+              <button type="submit" class="btn btn-ember" style="width:100%;">Request Reservation</button>
+              <div class="confirm" id="menadConf">Demo preview: on the live site this connects straight to Menad's reservation system.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p style="margin:0;">© 2026 Menad Turkish Restaurant &amp; Meze Bar · 7 High Street, Billericay, CM12 9BE · Private design concept by Apex Agentics (not an official site).</p>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="btn btn-gold" href="tel:01277651177"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
+    <a class="btn btn-ember" href="#book"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book Now</a>
+  </div>
+
+  <script>
+    const fbtns = document.querySelectorAll('.fbtn');
+    const dishes = document.querySelectorAll('.dish');
+    fbtns.forEach(b => b.addEventListener('click', () => {
+      fbtns.forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      const m = b.dataset.m;
+      dishes.forEach(d => d.style.display = (m === 'all' || d.dataset.m === m) ? 'flex' : 'none');
+    }));
+    document.getElementById('menadForm').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('menadConf').style.display = 'block';
+    });
+  </script>
+</body>
+</html>

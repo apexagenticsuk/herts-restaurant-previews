@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow">
+  <title>Thai House Restaurant — Authentic Thai Cuisine in Billericay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --silk: #FAF6F0;
+      --paper: #FFFFFF;
+      --lotus: #8B1E3F;
+      --lotus-dark: #68132D;
+      --saffron: #C98A1C;
+      --ink: #23151B;
+      --muted: #66555C;
+      --border: #E8DDD3;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--silk);
+      color: var(--ink);
+      line-height: 1.6;
+      padding-bottom: 72px;
+      overflow-x: hidden;
+    }
+    .concept-bar {
+      background: var(--ink);
+      color: #F4E9DF;
+      text-align: center;
+      font-size: 0.78rem;
+      padding: 8px 16px;
+      letter-spacing: 0.02em;
+    }
+    .concept-bar strong { color: #F2C97D; font-weight: 600; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 246, 240, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--lotus);
+      color: #FFF;
+      display: grid;
+      place-items: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .brand-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.05;
+    }
+    .brand-sub {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--lotus);
+      font-weight: 600;
+    }
+    nav { display: none; gap: 28px; align-items: center; }
+    nav a {
+      text-decoration: none;
+      color: var(--ink);
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    nav a:hover { color: var(--lotus); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--lotus); color: #FFF; }
+    .btn-primary:hover { background: var(--lotus-dark); }
+    .btn-outline { border-color: var(--lotus); color: var(--lotus); background: transparent; }
+    .btn-outline:hover { background: rgba(139, 30, 63, 0.06); }
+    .header-cta { padding: 9px 18px; font-size: 0.85rem; }
+
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+    .hero {
+      padding: 36px 0 48px;
+      display: grid;
+      gap: 32px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #FFF;
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--lotus);
+      margin-bottom: 16px;
+    }
+    .eyebrow svg { color: var(--saffron); }
+    h1, h2, h3 { font-family: 'Cormorant Garamond', serif; margin: 0; line-height: 1.1; }
+    h1 { font-size: clamp(2.4rem, 7vw, 4.1rem); font-weight: 700; color: var(--ink); }
+    .hero p { font-size: 1.03rem; color: var(--muted); margin: 18px 0 26px; max-width: 52ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-media {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      box-shadow: 0 24px 50px rgba(35, 21, 27, 0.14);
+    }
+    .hero-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hero-badge {
+      position: absolute;
+      bottom: 16px;
+      left: 16px;
+      background: rgba(35, 21, 27, 0.88);
+      color: #FFF;
+      padding: 10px 16px;
+      border-radius: 14px;
+      font-size: 0.82rem;
+      backdrop-filter: blur(6px);
+    }
+    .hero-badge strong { color: #F2C97D; display: block; font-size: 0.9rem; }
+
+    .info-strip {
+      background: var(--paper);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+    }
+    .info-grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: 1fr;
+    }
+    .info-item { display: flex; align-items: flex-start; gap: 12px; }
+    .info-icon {
+      width: 38px; height: 38px; border-radius: 10px;
+      background: #F7ECEF; color: var(--lotus);
+      display: grid; place-items: center; flex-shrink: 0;
+    }
+    .info-item strong { display: block; font-size: 0.9rem; }
+    .info-item span { font-size: 0.84rem; color: var(--muted); }
+
+    section { padding: 60px 0; }
+    .section-head { margin-bottom: 28px; }
+    .section-kicker {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--lotus);
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: block;
+    }
+    .section-head h2 { font-size: clamp(2rem, 5vw, 3rem); }
+    .section-head p { color: var(--muted); max-width: 58ch; margin: 10px 0 0; }
+
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .tab-btn {
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--paper);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab-btn.active { background: var(--lotus); color: #FFF; border-color: var(--lotus); }
+
+    .menu-grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+    .dish-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .dish-card h3 { font-size: 1.35rem; margin-bottom: 4px; }
+    .dish-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--saffron);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .dish-desc { font-size: 0.88rem; color: var(--muted); margin: 0; }
+    .dish-price {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--lotus);
+      white-space: nowrap;
+    }
+
+    .gallery-pair { display: grid; gap: 20px; grid-template-columns: 1fr; margin-top: 32px; }
+    .feature-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .feature-card img { width: 100%; height: 220px; object-fit: cover; display: block; }
+    .feature-body { padding: 24px; }
+    .feature-body h3 { font-size: 1.6rem; margin-bottom: 8px; }
+    .feature-body p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+
+    .booking-panel {
+      background: var(--ink);
+      color: #FFF;
+      border-radius: 24px;
+      padding: 32px 24px;
+      display: grid;
+      gap: 28px;
+    }
+    .booking-panel h2 { color: #FFF; font-size: clamp(2rem, 5vw, 2.8rem); }
+    .booking-panel p { color: #D8C7CE; margin: 10px 0 0; }
+    .form-grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+    label { display: block; font-size: 0.8rem; color: #E8D5DC; margin-bottom: 6px; font-weight: 500; }
+    input, select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid #4A353E;
+      background: #2F1E25;
+      color: #FFF;
+      font-family: inherit;
+      font-size: 0.94rem;
+    }
+    .form-note { font-size: 0.8rem; color: #D8C7CE; margin-top: 8px; }
+    .form-confirm {
+      display: none;
+      background: #224433;
+      border: 1px solid #3C7A5B;
+      color: #E5FFF1;
+      padding: 14px 16px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      margin-top: 12px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .footer-grid { display: grid; gap: 24px; }
+    .footer-links a { color: var(--ink); text-decoration: none; font-weight: 500; }
+    .footer-links a:hover { color: var(--lotus); }
+
+    .mobile-bar {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      z-index: 50;
+      background: var(--paper);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.08);
+    }
+    .mobile-bar .btn { padding: 11px 12px; font-size: 0.88rem; border-radius: 12px; }
+
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+      nav { display: flex; }
+      .hero { grid-template-columns: 1.05fr 0.95fr; padding: 56px 0 64px; }
+      .info-grid { grid-template-columns: repeat(3, 1fr); }
+      .menu-grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery-pair { grid-template-columns: repeat(2, 1fr); }
+      .booking-panel { grid-template-columns: 1fr 1.1fr; padding: 48px; align-items: center; }
+      .form-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1.3fr 1fr 1fr; }
+      .mobile-bar { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by <strong>Apex Agentics</strong> — not an official site</div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <span class="brand-mark">TH</span>
+        <span class="brand-text">Thai House<span class="brand-sub">Billericay High Street</span></span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#menu">Menu</a>
+        <a href="#dining">Dining &amp; Takeaway</a>
+        <a href="#visit">Hours &amp; Location</a>
+        <a href="#book">Reservations</a>
+      </nav>
+      <a class="btn btn-primary header-cta" href="#book">Book a Table</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="container">
+      <div class="hero">
+        <div>
+          <span class="eyebrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.7 Rated in Billericay · 71 Local Reviews</span>
+          <h1>Authentic Thai dining on Billericay High Street.</h1>
+          <p>Welcome to Thai House Restaurant — your local destination for freshly cooked Thai dishes, fragrant soups and classic noodles. Dine in with seating for up to 100 guests, or order for collection seven days a week.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#book"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book a Table</a>
+            <a class="btn btn-outline" href="tel:01277632424"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01277 632424</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=1400&q=80" alt="Freshly prepared Pad Thai with herbs and lime" loading="eager" />
+          <div class="hero-badge">
+            <strong>Open 7 Days a Week</strong>
+            Lunch 12:00–14:00 · Dinner 17:30–23:00 (incl. Bank Holidays)
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="info-strip" id="visit">
+      <div class="container">
+        <div class="info-grid">
+          <div class="info-item">
+            <div class="info-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><strong>21B High Street, Billericay</strong><span>Essex, CM12 9BA</span></div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div><strong>Open 7 Days a Week</strong><span>12:00–14:00 &amp; 17:30–23:00 (incl. Bank Holidays)</span></div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div><strong>Reservations &amp; Takeaway</strong><span>01277 632424 · info@thaihouseessex.co.uk</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="menu">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">House Favourites</span>
+          <h2>Highlights from Our Kitchen</h2>
+          <p>A selection of popular starters, soups, noodles and prawn dishes from our current menu — clearly priced and easy to read on any phone.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Menu categories">
+          <button class="tab-btn active" data-cat="all" role="tab" aria-selected="true">All Highlights</button>
+          <button class="tab-btn" data-cat="starters" role="tab" aria-selected="false">Appetisers &amp; Soups</button>
+          <button class="tab-btn" data-cat="mains" role="tab" aria-selected="false">Noodles &amp; Mains</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <article class="dish-card" data-cat="starters">
+            <div>
+              <span class="dish-tag">Appetiser</span>
+              <h3>Spring Rolls (Popia Thod)</h3>
+              <p class="dish-desc">Crisp golden Thai spring rolls served hot with dipping sauce.</p>
+            </div>
+            <span class="dish-price">£5.60</span>
+          </article>
+          <article class="dish-card" data-cat="starters">
+            <div>
+              <span class="dish-tag">Soup</span>
+              <h3>Tom Yum Koong (Prawn)</h3>
+              <p class="dish-desc">Classic hot and sour Thai prawn soup with fragrant herbs.</p>
+            </div>
+            <span class="dish-price">£6.60</span>
+          </article>
+          <article class="dish-card" data-cat="mains">
+            <div>
+              <span class="dish-tag">Noodles</span>
+              <h3>Pad Thai (Chicken)</h3>
+              <p class="dish-desc">Traditional wok-fried Thai rice noodles with tender chicken.</p>
+            </div>
+            <span class="dish-price">£8.50</span>
+          </article>
+          <article class="dish-card" data-cat="mains">
+            <div>
+              <span class="dish-tag">Noodles</span>
+              <h3>Plain Noodles with Egg (Phad Guitiew)</h3>
+              <p class="dish-desc">Lightly wok-tossed noodles with egg — ideal alongside stir-fries.</p>
+            </div>
+            <span class="dish-price">£5.95</span>
+          </article>
+          <article class="dish-card" data-cat="mains">
+            <div>
+              <span class="dish-tag">Prawn Special</span>
+              <h3>Prawn Kratiem</h3>
+              <p class="dish-desc">Succulent prawns stir-fried with aromatic garlic and cracked pepper.</p>
+            </div>
+            <span class="dish-price">£9.95</span>
+          </article>
+          <article class="dish-card" data-cat="mains">
+            <div>
+              <span class="dish-tag">Prawn Special</span>
+              <h3>Prawn Krapraw</h3>
+              <p class="dish-desc">Wok-fired prawns cooked in traditional Thai basil style.</p>
+            </div>
+            <span class="dish-price">£9.95</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="dining" style="padding-top: 0;">
+      <div class="container">
+        <div class="gallery-pair">
+          <div class="feature-card">
+            <img src="https://images.unsplash.com/photo-1562565652-a0d8f0c59eb4?auto=format&fit=crop&w=1200&q=80" alt="Thai dishes served for sharing" loading="lazy" />
+            <div class="feature-body">
+              <h3>Spacious Dining for Up to 100 Guests</h3>
+              <p>Whether you're joining us for a quiet midweek lunch, a family celebration or a group dinner on Billericay High Street, our dining room comfortably seats up to 100 guests.</p>
+            </div>
+          </div>
+          <div class="feature-card">
+            <img src="https://images.unsplash.com/photo-1548943487-a2e4e43b4853?auto=format&fit=crop&w=1200&q=80" alt="Fragrant Thai prawn soup" loading="lazy" />
+            <div class="feature-body">
+              <h3>Eat In or Order Online</h3>
+              <p>Enjoy Thai House at our table or at yours. Call 01277 632424 to place an order or reserve your table directly — open every day including Bank Holidays.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" style="padding-top: 12px;">
+      <div class="container">
+        <div class="booking-panel">
+          <div>
+            <span class="section-kicker" style="color: #F2C97D;">Reservations</span>
+            <h2>Book Your Table at Thai House</h2>
+            <p>Reserve online in seconds or call us on <a href="tel:01277632424" style="color:#F2C97D;font-weight:600;text-decoration:none;">01277 632424</a> for same-day tables and large groups.</p>
+          </div>
+          <form id="bookForm">
+            <div class="form-grid">
+              <div>
+                <label for="b-date">Date</label>
+                <input id="b-date" type="date" required />
+              </div>
+              <div>
+                <label for="b-time">Service</label>
+                <select id="b-time">
+                  <option>Lunch — 12:30</option>
+                  <option>Lunch — 13:15</option>
+                  <option selected>Dinner — 19:00</option>
+                  <option>Dinner — 20:00</option>
+                  <option>Dinner — 21:00</option>
+                </select>
+              </div>
+              <div>
+                <label for="b-guests">Guests</label>
+                <select id="b-guests">
+                  <option>2 Guests</option>
+                  <option>4 Guests</option>
+                  <option>6 Guests</option>
+                  <option>8+ Group Booking</option>
+                </select>
+              </div>
+              <div>
+                <label for="b-name">Your Name</label>
+                <input id="b-name" type="text" placeholder="Full name" required />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;margin-top:16px;background:var(--saffron);color:#1E1308;">Request Table</button>
+            <div class="form-confirm" id="bookConfirm">Demo preview: on the live site this request goes straight to Thai House Restaurant's booking system.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="color:var(--ink);font-size:1rem;">Thai House Restaurant</strong>
+          <p style="margin:6px 0 0;">21B High Street, Billericay, Essex, CM12 9BA</p>
+        </div>
+        <div class="footer-links">
+          <strong style="color:var(--ink);display:block;margin-bottom:6px;">Contact</strong>
+          <a href="tel:01277632424">01277 632424</a><br />
+          <a href="mailto:info@thaihouseessex.co.uk">info@thaihouseessex.co.uk</a>
+        </div>
+        <div>
+          <strong style="color:var(--ink);display:block;margin-bottom:6px;">Hours</strong>
+          Daily: 12:00–14:00 &amp; 17:30–23:00<br />
+          Open 7 days including Bank Holidays
+        </div>
+      </div>
+      <p style="margin-top:28px;font-size:0.8rem;">© 2026 Thai House Restaurant, Billericay · Private design concept by Apex Agentics (not an official site).</p>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" role="region" aria-label="Quick actions">
+    <a class="btn btn-outline" href="tel:01277632424"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call Now</a>
+    <a class="btn btn-primary" href="#book"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book Table</a>
+  </div>
+
+  <script>
+    const tabs = document.querySelectorAll('.tab-btn');
+    const cards = document.querySelectorAll('.dish-card');
+    tabs.forEach(btn => btn.addEventListener('click', () => {
+      tabs.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+      const cat = btn.dataset.cat;
+      cards.forEach(c => { c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'flex' : 'none'; });
+    }));
+    document.getElementById('bookForm').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('bookConfirm').style.display = 'block';
+    });
+  </script>
+</body>
+</html>

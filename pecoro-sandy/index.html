@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow">
+  <title>Pecoro — Neapolitan Pizza, Dine-In &amp; Takeaway in Sandy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --flour: #F7F3EC;
+      --paper: #FFFFFF;
+      --oven: #1C1917;
+      --tomato: #C8372D;
+      --tomato-dark: #A12820;
+      --basil: #3D5A3E;
+      --muted: #5E5852;
+      --border: #E5DDD2;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Work Sans', system-ui, sans-serif;
+      background: var(--flour);
+      color: var(--oven);
+      line-height: 1.6;
+      padding-bottom: 72px;
+      overflow-x: hidden;
+    }
+    .concept-bar {
+      background: var(--oven);
+      color: #DDD6CE;
+      font-size: 0.78rem;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    .concept-bar strong { color: #F5A39B; }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(247, 243, 236, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      max-width: 1140px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand { text-decoration: none; color: var(--oven); }
+    .brand-main { font-family: 'Bitter', serif; font-size: 1.6rem; font-weight: 700; letter-spacing: -0.02em; display: block; line-height: 1; }
+    .brand-sub { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.16em; color: var(--tomato); font-weight: 700; }
+    nav { display: none; gap: 26px; }
+    nav a { text-decoration: none; color: var(--oven); font-size: 0.9rem; font-weight: 600; }
+    nav a:hover { color: var(--tomato); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 8px; font-weight: 600; font-size: 0.9rem;
+      text-decoration: none; border: 1.5px solid transparent; cursor: pointer;
+    }
+    .btn-tomato { background: var(--tomato); color: #FFF; }
+    .btn-tomato:hover { background: var(--tomato-dark); }
+    .btn-oven { background: var(--oven); color: #FFF; }
+    .btn-outline { border-color: var(--oven); color: var(--oven); background: transparent; }
+
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+    .hero { padding: 36px 0 56px; display: grid; gap: 28px; align-items: center; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: #E9EFE9; color: var(--basil); font-weight: 700;
+      padding: 6px 14px; border-radius: 999px; font-size: 0.8rem; margin-bottom: 16px;
+    }
+    h1, h2, h3 { font-family: 'Bitter', serif; margin: 0; line-height: 1.15; }
+    h1 { font-size: clamp(2.2rem, 6.5vw, 3.6rem); }
+    .hero p { color: var(--muted); font-size: 1.02rem; margin: 16px 0 26px; max-width: 50ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-photo { border-radius: 18px; overflow: hidden; aspect-ratio: 4/3; border: 1px solid var(--border); }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    section { padding: 52px 0; }
+    .kicker { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.16em; color: var(--tomato); font-weight: 700; display: block; margin-bottom: 6px; }
+    h2 { font-size: clamp(1.85rem, 5vw, 2.6rem); }
+    .lead { color: var(--muted); max-width: 58ch; margin: 10px 0 24px; }
+
+    .menu-notice {
+      background: #FFF6E8; border: 1px solid #ECD6B2; border-radius: 12px;
+      padding: 14px 18px; font-size: 0.9rem; color: #543D1B; margin-bottom: 24px;
+    }
+    .pizza-grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+    .pizza-card {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    }
+    .pizza-card h3 { font-size: 1.25rem; margin-bottom: 6px; color: var(--oven); }
+    .pizza-card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+
+    .services-grid { display: grid; gap: 20px; grid-template-columns: 1fr; margin-top: 32px; }
+    .service-card {
+      background: var(--paper); border: 1px solid var(--border); border-radius: 16px; overflow: hidden;
+    }
+    .service-card img { width: 100%; height: 210px; object-fit: cover; display: block; }
+    .service-card div { padding: 22px; }
+    .service-card h3 { font-size: 1.35rem; margin-bottom: 8px; }
+    .service-card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+
+    .visit-grid { display: grid; gap: 24px; grid-template-columns: 1fr; }
+    .box { background: var(--paper); border: 1px solid var(--border); border-radius: 16px; padding: 26px 22px; }
+    .hours-list { list-style: none; padding: 0; margin: 14px 0 0; }
+    .hours-list li { display: flex; justify-content: space-between; padding: 9px 0; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+    .socials { display: flex; gap: 10px; margin-top: 16px; }
+    .socials a {
+      width: 40px; height: 40px; border-radius: 50%; background: var(--flour);
+      border: 1px solid var(--border); color: var(--oven);
+      display: grid; place-items: center; text-decoration: none;
+    }
+
+    footer { border-top: 1px solid var(--border); padding: 36px 0; font-size: 0.85rem; color: var(--muted); }
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--paper); border-top: 1px solid var(--border);
+      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    .mobile-bar .btn { padding: 11px 12px; font-size: 0.88rem; }
+
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+      nav { display: flex; }
+      .hero { grid-template-columns: 1.05fr 0.95fr; padding: 52px 0 60px; }
+      .pizza-grid { grid-template-columns: repeat(2, 1fr); }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .visit-grid { grid-template-columns: 1fr 1fr; }
+      .mobile-bar { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by <strong>Apex Agentics</strong> — not an official site</div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <span class="brand-main">PECORO</span>
+        <span class="brand-sub">Market Square · Sandy</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#menu">Pizza Menu</a>
+        <a href="#services">Takeaway &amp; Pizza Van</a>
+        <a href="#visit">Hours &amp; Location</a>
+      </nav>
+      <a class="btn btn-tomato" style="padding:9px 18px;font-size:0.85rem;" href="#visit">Book a Table</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="container">
+      <div class="hero">
+        <div>
+          <span class="pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.7 Rated in Sandy · 113 Local Reviews</span>
+          <h1>Neapolitan-style pizza in our rustic Sandy pizzeria.</h1>
+          <p>Hand-stretched dough, San Marzano flavours and a warm dining room crafted with reclaimed materials on Market Square. Dine in, collect, order delivery to nearby villages, or book our pizza van for parties.</p>
+          <div class="hero-actions">
+            <a class="btn btn-tomato" href="#visit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book a Table</a>
+            <a class="btn btn-oven" href="tel:01767683259"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01767 683259</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1400&q=80" alt="Neapolitan Margherita pizza fresh from the oven" loading="eager" />
+        </div>
+      </div>
+    </div>
+
+    <section id="menu" style="padding-top:16px;">
+      <div class="container">
+        <span class="kicker">From Our Oven</span>
+        <h2>Neapolitan Pizzas &amp; Italian Classics</h2>
+        <p class="lead">Every pizza is freshly stretched and baked to order. Extra toppings available from £0.50 to £2.00; live prices are shown in our online Toast ordering menu.</p>
+        <div class="menu-notice">
+          <strong>Good to know:</strong> All pizzas include mozzarella unless otherwise stated. Mini-size pizzas are available for children.
+        </div>
+
+        <div class="pizza-grid">
+          <article class="pizza-card"><h3>Margherita</h3><p>Tomato sauce and mozzarella.</p></article>
+          <article class="pizza-card"><h3>Capricciosa</h3><p>Chestnut mushrooms, roast ham, olives and artichokes.</p></article>
+          <article class="pizza-card"><h3>Quattro Formaggi</h3><p>Gorgonzola, smoked mozzarella, mozzarella and pecorino.</p></article>
+          <article class="pizza-card"><h3>Bufala</h3><p>Buffalo mozzarella, cherry tomatoes and rocket pesto.</p></article>
+          <article class="pizza-card"><h3>Inferno</h3><p>Carolina Reaper-infused tomato sauce, 'nduja, spicy salami and chillies.</p></article>
+          <article class="pizza-card"><h3>Lasagna</h3><p>Traditional oven-baked Italian lasagna from our kitchen.</p></article>
+        </div>
+
+        <div class="services-grid" id="services">
+          <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80" alt="Freshly baked artisan pizza for takeaway" loading="lazy" />
+            <div>
+              <h3>Takeaway &amp; Village Delivery</h3>
+              <p>Order online through Toast for collection from Market Square or delivery to nearby Bedfordshire villages.</p>
+            </div>
+          </div>
+          <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1595854341625-f33ee10dbf94?auto=format&fit=crop&w=1200&q=80" alt="Wood-fired Neapolitan pizza for parties" loading="lazy" />
+            <div>
+              <h3>Pecoro Pizza Van for Parties</h3>
+              <p>Planning a garden party, wedding reception or local event? Email <a href="mailto:ciao@pecoro.co.uk" style="color:var(--tomato);font-weight:600;text-decoration:none;">ciao@pecoro.co.uk</a> to enquire about our pizza van.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" style="padding-top:12px;">
+      <div class="container">
+        <div class="visit-grid">
+          <div class="box">
+            <span class="kicker">Nov – Mar Hours</span>
+            <h2>Opening Hours</h2>
+            <ul class="hours-list">
+              <li><strong>Monday</strong><span>Closed</span></li>
+              <li><strong>Tuesday &amp; Wednesday</strong><span>17:00 – 21:00</span></li>
+              <li><strong>Thursday, Friday &amp; Saturday</strong><span>09:00 – 21:30</span></li>
+              <li><strong>Sunday</strong><span>17:00 – 20:30</span></li>
+            </ul>
+          </div>
+          <div class="box">
+            <span class="kicker">Find &amp; Contact Us</span>
+            <h2>12A Market Square, Sandy</h2>
+            <p style="color:var(--muted);margin:10px 0 14px;">Bedfordshire, SG19 1HU</p>
+            <p style="margin:0 0 8px;"><strong>Phone:</strong> <a href="tel:01767683259" style="color:var(--tomato);font-weight:700;text-decoration:none;">01767 683259</a></p>
+            <p style="margin:0 0 16px;"><strong>Email:</strong> <a href="mailto:ciao@pecoro.co.uk" style="color:var(--oven);text-decoration:none;">ciao@pecoro.co.uk</a></p>
+            <p style="font-size:0.86rem;color:var(--muted);margin:0;">On the live site, the Book a Table and Order Takeaway buttons link straight to Pecoro's Toast booking and ordering pages.</p>
+            <div class="socials" aria-label="Social media">
+              <a href="https://www.facebook.com/pages/category/Italian-Restaurant/ilpecorosandy" target="_blank" rel="noopener" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p style="margin:0;">© 2026 Pecoro, Sandy · 12A Market Square, Sandy, SG19 1HU · Private design concept by Apex Agentics (not an official site).</p>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="btn btn-outline" href="tel:01767683259"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
+    <a class="btn btn-tomato" href="#visit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book / Hours</a>
+  </div>
+</body>
+</html>

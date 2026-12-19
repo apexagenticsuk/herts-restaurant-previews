@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow">
+  <title>La Terrazza Bedford — Italian Restaurant, Bar &amp; Grill</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --white: #FFFFFF;
+      --stone: #F3EFEA;
+      --ink: #191919;
+      --bronze: #A67C52;
+      --bronze-dark: #855F39;
+      --muted: #615D58;
+      --border: #E5DFD7;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Manrope', system-ui, sans-serif;
+      background: var(--white);
+      color: var(--ink);
+      line-height: 1.6;
+      padding-bottom: 72px;
+      overflow-x: hidden;
+    }
+    .concept-bar {
+      background: var(--ink);
+      color: #DDD6CE;
+      font-size: 0.78rem;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    .concept-bar strong { color: #DFBE99; }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      max-width: 1160px; margin: 0 auto; padding: 15px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand { text-decoration: none; color: var(--ink); }
+    .brand-main { font-family: 'Fraunces', serif; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; display: block; line-height: 1; }
+    .brand-sub { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.18em; color: var(--bronze); font-weight: 700; }
+    nav { display: none; gap: 28px; }
+    nav a { text-decoration: none; color: var(--ink); font-size: 0.88rem; font-weight: 600; }
+    nav a:hover { color: var(--bronze); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: 0.88rem;
+      text-decoration: none; border: 1.5px solid transparent; cursor: pointer;
+    }
+    .btn-dark { background: var(--ink); color: #FFF; }
+    .btn-dark:hover { background: var(--bronze-dark); }
+    .btn-outline { border-color: var(--ink); color: var(--ink); background: transparent; }
+
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+    .hero { padding: 36px 0 56px; display: grid; gap: 32px; align-items: center; }
+    .rating-tag {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--stone); padding: 6px 14px; border-radius: 999px;
+      font-size: 0.8rem; font-weight: 600; color: var(--bronze-dark); margin-bottom: 16px;
+    }
+    h1, h2, h3 { font-family: 'Fraunces', serif; margin: 0; line-height: 1.12; }
+    h1 { font-size: clamp(2.3rem, 7vw, 3.8rem); font-weight: 700; }
+    .hero p { color: var(--muted); font-size: 1.02rem; margin: 16px 0 26px; max-width: 50ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-img { border-radius: 20px; overflow: hidden; aspect-ratio: 4/3; }
+    .hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .strip { background: var(--stone); padding: 48px 0; }
+    .offers-grid { display: grid; gap: 18px; grid-template-columns: 1fr; }
+    .offer-card {
+      background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 24px;
+    }
+    .offer-card span { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--bronze-dark); font-weight: 700; }
+    .offer-card h3 { font-size: 1.4rem; margin: 6px 0 8px; }
+    .offer-card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+
+    section { padding: 56px 0; }
+    .kicker { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.16em; color: var(--bronze-dark); font-weight: 700; display: block; margin-bottom: 8px; }
+    h2 { font-size: clamp(1.9rem, 5vw, 2.7rem); }
+    .lead { color: var(--muted); max-width: 56ch; margin: 10px 0 28px; }
+
+    .menu-grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+    .dish {
+      border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+      display: flex; justify-content: space-between; align-items: baseline; gap: 14px;
+    }
+    .dish h3 { font-size: 1.25rem; }
+    .dish span { font-weight: 700; color: var(--bronze-dark); white-space: nowrap; }
+
+    .hide-bar {
+      display: grid; gap: 24px; align-items: center; margin-top: 36px;
+      background: var(--ink); color: #FFF; border-radius: 22px; overflow: hidden;
+    }
+    .hide-bar img { width: 100%; height: 260px; object-fit: cover; display: block; }
+    .hide-bar-body { padding: 28px 24px; }
+    .hide-bar-body h3 { font-size: 1.8rem; color: #FFF; margin-bottom: 10px; }
+    .hide-bar-body p { color: #CFC8C0; margin: 0; }
+
+    .reserve-wrap {
+      background: var(--stone); border-radius: 22px; padding: 30px 22px;
+      display: grid; gap: 28px;
+    }
+    .form-grid { display: grid; gap: 12px; grid-template-columns: 1fr; }
+    label { display: block; font-size: 0.8rem; font-weight: 600; margin-bottom: 4px; }
+    input, select { width: 100%; padding: 11px 12px; border: 1px solid var(--border); border-radius: 10px; background: #FFF; font-family: inherit; }
+    .confirm { display: none; margin-top: 12px; padding: 12px; border-radius: 10px; background: #E7F2EA; color: #1E3D27; font-size: 0.88rem; }
+
+    .socials { display: flex; gap: 10px; margin-top: 14px; }
+    .socials a {
+      width: 40px; height: 40px; border-radius: 50%; background: var(--white);
+      border: 1px solid var(--border); color: var(--ink);
+      display: grid; place-items: center; text-decoration: none;
+    }
+
+    footer { border-top: 1px solid var(--border); padding: 36px 0; font-size: 0.86rem; color: var(--muted); }
+    .mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--white); border-top: 1px solid var(--border);
+      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    }
+    .mobile-bar .btn { padding: 11px 12px; font-size: 0.88rem; }
+
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+      nav { display: flex; }
+      .hero { grid-template-columns: 1fr 1.05fr; padding: 56px 0 64px; }
+      .offers-grid { grid-template-columns: repeat(3, 1fr); }
+      .menu-grid { grid-template-columns: repeat(2, 1fr); }
+      .hide-bar { grid-template-columns: 1fr 1.1fr; }
+      .hide-bar img { height: 100%; min-height: 290px; }
+      .reserve-wrap { grid-template-columns: 0.95fr 1.05fr; padding: 44px; align-items: center; }
+      .form-grid { grid-template-columns: repeat(2, 1fr); }
+      .mobile-bar { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by <strong>Apex Agentics</strong> — not an official site</div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <span class="brand-main">La Terrazza</span>
+        <span class="brand-sub">Ram Yard · Bedford</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#offers">Dining</a>
+        <a href="#menu">À La Carte</a>
+        <a href="#hide-bar">Hide Bar</a>
+        <a href="#reserve">Reserve</a>
+      </nav>
+      <a class="btn btn-dark" style="padding:9px 18px;font-size:0.84rem;" href="#reserve">Reserve a Table</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="container">
+      <div class="hero">
+        <div>
+          <span class="rating-tag"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.7 Rated in Bedford · 165 Reviews</span>
+          <h1>Italian restaurant, bar &amp; grill in Ram Yard.</h1>
+          <p>Fresh handmade pasta, chargrilled seafood and steaks alongside cocktails at Hide Bar next door, bottomless brunch and private hire in central Bedford.</p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#reserve"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Reserve a Table</a>
+            <a class="btn btn-outline" href="tel:01234352577"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01234 352577</a>
+          </div>
+        </div>
+        <div class="hero-img">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=80" alt="Chargrilled steak and Italian grill plate" loading="eager" />
+        </div>
+      </div>
+    </div>
+
+    <div class="strip" id="offers">
+      <div class="container">
+        <div class="offers-grid">
+          <div class="offer-card">
+            <span>Tue – Thu · From 6pm</span>
+            <h3>Pasta Weekdays</h3>
+            <p>Enjoy our midweek pasta dining experience at £30 per person every Tuesday to Thursday evening from 6pm.</p>
+          </div>
+          <div class="offer-card">
+            <span>Sundays · 12pm – 3pm</span>
+            <h3>Sunday Lunch</h3>
+            <p>Relaxed family-style Sunday dining in Ram Yard — ideal for weekend gatherings and celebrations.</p>
+          </div>
+          <div class="offer-card">
+            <span>Groups &amp; Events</span>
+            <h3>Bottomless Brunch &amp; Private Hire</h3>
+            <p>Host birthdays, corporate dinners or celebrations with dedicated menus and cocktails from Hide Bar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="menu">
+      <div class="container">
+        <span class="kicker">À La Carte Highlights</span>
+        <h2>Read the Menu Without Downloading a PDF</h2>
+        <p class="lead">Verified dishes and prices from our À La Carte menu, cleanly formatted for quick browsing on mobile and desktop.</p>
+        <div class="menu-grid">
+          <div class="dish"><h3>Nocellara Olives</h3><span>£6.00</span></div>
+          <div class="dish"><h3>Saffron Arancini, Beef Ragu</h3><span>£11.50</span></div>
+          <div class="dish"><h3>Linguine Carbonara</h3><span>£18.50</span></div>
+          <div class="dish"><h3>Chargrilled Octopus</h3><span>£30.00</span></div>
+          <div class="dish"><h3>10 oz Sirloin Steak</h3><span>£32.00</span></div>
+          <div class="dish"><h3>Pasta Weekdays Offer (Tue–Thu)</h3><span>£30.00 pp</span></div>
+        </div>
+
+        <div class="hide-bar" id="hide-bar">
+          <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=80" alt="Craft cocktails at Hide Bar" loading="lazy" />
+          <div class="hide-bar-body">
+            <span class="kicker" style="color:#DFBE99;">Next Door</span>
+            <h3>Cocktails at Hide Bar</h3>
+            <p>Start with an aperitivo or linger after dinner at our sister cocktail bar right next door in Ram Yard. Ask about pairing drinks with private hire or bottomless brunch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reserve" style="padding-top:0;">
+      <div class="container">
+        <div class="reserve-wrap">
+          <div>
+            <span class="kicker">Reservations</span>
+            <h2>Book Your Table</h2>
+            <p style="color:var(--muted);margin:10px 0 16px;">Fast, reliable mobile booking — no blank widget gaps. Visit us at <strong>2a Ram Yard, Bedford, MK40 1AL</strong>, call <a href="tel:01234352577" style="color:var(--ink);font-weight:700;text-decoration:none;">01234 352577</a> or email <a href="mailto:food@la-terrazza.co.uk" style="color:var(--ink);text-decoration:none;">food@la-terrazza.co.uk</a>.</p>
+            <div class="socials" aria-label="Social media">
+              <a href="https://www.instagram.com/laaterrazza" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23a3.7 3.7 0 0 1-.9 1.38 3.7 3.7 0 0 1-1.38.9c-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.43-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.86 5.86 0 0 0-2.13 1.38A5.86 5.86 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.8.72 1.47 1.38 2.13a5.86 5.86 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.86 5.86 0 0 0 2.13-1.38 5.86 5.86 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.86 5.86 0 0 0-1.38-2.13A5.86 5.86 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zm0 10.16A4 4 0 1 1 16 12a4 4 0 0 1-4 4zm6.41-11.85a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44z"/></svg></a>
+            </div>
+          </div>
+          <form id="ltForm">
+            <div class="form-grid">
+              <div><label for="ltd">Date</label><input id="ltd" type="date" required /></div>
+              <div><label for="ltt">Time</label><select id="ltt"><option>12:30 (Sunday Lunch)</option><option>18:00</option><option selected>19:30</option><option>20:30</option></select></div>
+              <div><label for="ltg">Guests</label><select id="ltg"><option>2 Guests</option><option>4 Guests</option><option>6 Guests</option><option>Private Hire</option></select></div>
+              <div><label for="ltn">Name</label><input id="ltn" type="text" placeholder="Your name" required /></div>
+            </div>
+            <button type="submit" class="btn btn-dark" style="width:100%;margin-top:14px;">Reserve via OpenTable / Direct</button>
+            <div class="confirm" id="ltConf">Demo preview: on the live site this connects directly to La Terrazza's OpenTable booking flow.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p style="margin:0;">© 2026 La Terrazza Bedford · 2a Ram Yard, Bedford, MK40 1AL · Private design concept by Apex Agentics (not an official site).</p>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="btn btn-outline" href="tel:01234352577"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
+    <a class="btn btn-dark" href="#reserve"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Reserve</a>
+  </div>
+
+  <script>
+    document.getElementById('ltForm').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('ltConf').style.display = 'block';
+    });
+  </script>
+</body>
+</html>
