@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>L'Olivo Ristorante Italiano — Southern Italian Dining, Wheathampstead</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --parchment: #f9f6f0;
+      --white: #ffffff;
+      --olive: #3b4d34;
+      --olive-dark: #263321;
+      --terracotta: #9c4a32;
+      --ink: #1c1a17;
+      --muted: #5e5952;
+      --line: #e4ddd1;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Lato', -apple-system, sans-serif;
+      background: var(--parchment);
+      color: var(--ink);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    .concept-bar {
+      background: var(--olive-dark); color: #dce6d7; text-align: center;
+      font-size: 12px; padding: 8px 14px;
+    }
+    .concept-bar strong { color: #fff; }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(249, 246, 240, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-wrap {
+      max-width: 1120px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .logo { text-decoration: none; color: var(--olive-dark); }
+    .logo-main {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.65rem; font-weight: 700; letter-spacing: 0.04em; display: block; line-height: 1;
+    }
+    .logo-sub { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--terracotta); }
+    nav { display: flex; align-items: center; gap: 22px; }
+    nav a { text-decoration: none; color: var(--ink); font-size: 0.92rem; font-weight: 700; }
+    .call-btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: var(--olive); color: #fff !important;
+      padding: 10px 16px; border-radius: 6px; font-size: 0.88rem; white-space: nowrap;
+    }
+    @media (max-width: 720px) { nav a.hide-sm { display: none; } }
+    .hero {
+      max-width: 1120px; margin: 0 auto; padding: 40px 20px 60px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 42px; align-items: center;
+    }
+    @media (max-width: 840px) { .hero { grid-template-columns: 1fr; padding: 28px 20px 44px; gap: 26px; } }
+    .kicker {
+      font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--terracotta); font-weight: 700; margin-bottom: 12px; display: block;
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.4rem, 5vw, 3.8rem); font-weight: 600; line-height: 1.06;
+      color: var(--ink); margin-bottom: 18px;
+    }
+    .hero p { color: var(--muted); font-size: 1.03rem; margin-bottom: 26px; }
+    .cta-group { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn-olive {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--olive); color: #fff; text-decoration: none;
+      padding: 13px 22px; border-radius: 6px; font-weight: 700; font-size: 0.94rem;
+    }
+    .btn-outline {
+      display: inline-flex; align-items: center; gap: 8px;
+      border: 1.5px solid var(--olive); color: var(--olive); text-decoration: none;
+      padding: 13px 22px; border-radius: 6px; font-weight: 700; font-size: 0.94rem;
+    }
+    .hero-img {
+      border-radius: 16px; overflow: hidden; aspect-ratio: 4/3;
+      box-shadow: 0 18px 40px rgba(38, 51, 33, 0.14);
+    }
+    .hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .meta-bar {
+      background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      padding: 20px;
+    }
+    .meta-grid {
+      max-width: 1120px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+    }
+    @media (max-width: 780px) { .meta-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 460px) { .meta-grid { grid-template-columns: 1fr; } }
+    .meta-item small { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--terracotta); font-weight: 700; }
+    .meta-item strong { font-size: 0.95rem; }
+    section { max-width: 1120px; margin: 0 auto; padding: 64px 20px; }
+    .sec-head { margin-bottom: 28px; }
+    .sec-head h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2rem, 4vw, 2.8rem); color: var(--olive-dark); margin-bottom: 6px;
+    }
+    .sec-head p { color: var(--muted); max-width: 620px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .tab-btn {
+      background: var(--white); border: 1px solid var(--line); color: var(--ink);
+      padding: 10px 18px; border-radius: 6px; font-family: inherit; font-weight: 700;
+      font-size: 0.88rem; cursor: pointer;
+    }
+    .tab-btn.active { background: var(--olive); color: #fff; border-color: var(--olive); }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .menu-item {
+      background: var(--white); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px;
+    }
+    .menu-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 5px; }
+    .menu-item h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.28rem; font-weight: 700; color: var(--olive-dark); }
+    .price { font-weight: 700; color: var(--terracotta); white-space: nowrap; }
+    .menu-item p { font-size: 0.9rem; color: var(--muted); }
+    .story-band {
+      background: var(--olive-dark); color: #f3efe8; border-radius: 18px;
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 32px; padding: 36px; align-items: center;
+    }
+    @media (max-width: 820px) { .story-band { grid-template-columns: 1fr; padding: 24px; } }
+    .story-band h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 2.2rem; margin-bottom: 12px; }
+    .story-band p { color: #d5ddd1; margin-bottom: 14px; font-size: 0.96rem; }
+    .voucher-pill {
+      display: inline-block; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.22);
+      padding: 10px 16px; border-radius: 8px; font-size: 0.9rem;
+    }
+    .story-photo { border-radius: 12px; overflow: hidden; aspect-ratio: 4/3; }
+    .story-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+    .contact-card { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 22px; }
+    .contact-card h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.35rem; color: var(--olive-dark); margin-bottom: 8px; }
+    .contact-card p, .contact-card a { color: var(--muted); font-size: 0.94rem; text-decoration: none; }
+    .contact-card a.strong-link { color: var(--olive-dark); font-weight: 700; }
+    footer { background: var(--ink); color: #ccc6bc; padding: 34px 20px; font-size: 0.88rem; }
+    .footer-inner {
+      max-width: 1120px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;
+    }
+    .socials { display: flex; gap: 10px; }
+    .socials a {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: rgba(255,255,255,0.1); color: #fff;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .socials a:hover { background: var(--terracotta); }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by <strong>Apex Agentics</strong> — not an official site</div>
+  <header>
+    <div class="nav-wrap">
+      <a class="logo" href="#">
+        <span class="logo-main">L'Olivo</span>
+        <span class="logo-sub">Ristorante Italiano · Wheathampstead</span>
+      </a>
+      <nav>
+        <a class="hide-sm" href="#menu">Menu</a>
+        <a class="hide-sm" href="#story">Sergio &amp; Jo</a>
+        <a class="hide-sm" href="#visit">Reservations</a>
+        <a class="call-btn" href="tel:01582834145"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01582 834145</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <span class="kicker">Campania &amp; Amalfi Coast Roots · ★ 4.8 Rated</span>
+        <h1>Southern Italian cooking, served with warmth in Wheathampstead.</h1>
+        <p>The fourth eatery from husband-and-wife team Sergio and Jo Perano. Handmade pasta, fresh seafood, fine Italian wines and evening dinner service Tuesday to Saturday.</p>
+        <div class="cta-group">
+          <a class="btn-olive" href="tel:01582834145"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call to Reserve</a>
+          <a class="btn-outline" href="#menu">Browse Full Menu</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1400&q=80" alt="Handmade Italian pasta dish">
+      </div>
+    </div>
+
+    <div class="meta-bar">
+      <div class="meta-grid">
+        <div class="meta-item"><small>Dinner Service</small><strong>Tue–Sat from 5:30pm</strong></div>
+        <div class="meta-item"><small>Address</small><strong>135 Marford Rd, Wheathampstead, AL4 8NH</strong></div>
+        <div class="meta-item"><small>Reservations</small><strong><a href="tel:01582834145" style="color:inherit;text-decoration:none;">01582 834145</a></strong></div>
+        <div class="meta-item"><small>Gift Vouchers</small><strong>Available from £25</strong></div>
+      </div>
+    </div>
+
+    <section id="menu">
+      <div class="sec-head">
+        <h2>La Carta</h2>
+        <p>Freshly cooked to order — now readable directly on your phone instead of a PDF download. Please let our team know of any dietary requirements.</p>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="aperitivo">Pre-Dinner &amp; Aperitivo</button>
+        <button class="tab-btn" data-tab="antipasti">Antipasti</button>
+        <button class="tab-btn" data-tab="pasta">Pasta &amp; Risotto</button>
+        <button class="tab-btn" data-tab="secondi">Secondi &amp; Contorni</button>
+      </div>
+
+      <div class="tab-panel active" id="tab-aperitivo">
+        <div class="menu-item"><div class="menu-top"><h3>Marinated Olives (v)</h3><span class="price">£4.50</span></div><p>Stuzzichini nibbles ideal for sharing before dinner.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Homemade Garlic Ciabatta (v)</h3><span class="price">£4.50</span></div><p>Warm toasted ciabatta with garlic butter and herbs.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Fresh Tomato Bruschetta (v)</h3><span class="price">£6.00</span></div><p>Ripe vine tomatoes, basil and extra virgin olive oil on toasted bread.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Aperol Spritz</h3><span class="price">£11.00</span></div><p>Aperol, Prosecco, soda water and fresh orange slice over ice.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Negroni</h3><span class="price">£12.00</span></div><p>Gin, vermouth and Campari over ice with orange slice.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Prosecco Brut NV</h3><span class="price">£9.00</span></div><p>Crisp Italian sparkling aperitivo; Champagne Brut Selection £12.00.</p></div>
+      </div>
+
+      <div class="tab-panel" id="tab-antipasti">
+        <div class="menu-item"><div class="menu-top"><h3>Antipasto Misto</h3><span class="price">£12.50 / £19.50</span></div><p>Finest cold Italian meats and cheeses, buffalo mozzarella, marinated anchovies and crostini ciabatta (for 1 or 2).</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Capesante</h3><span class="price">£14.50</span></div><p>Fresh roe-less scallops, Greenland prawns and mushrooms in a delicate creamy sauce.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Ravioli (Chef's Special)</h3><span class="price">£13.00</span></div><p>Pasta parcels filled with crab, lobster and prawns in butter, sage and cherry tomato sauce.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Fritto di Mare</h3><span class="price">£13.50</span></div><p>Seabass, calamari rings, king prawns and red mullet, lightly battered with homemade aioli.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Burratina (v)</h3><span class="price">£11.50</span></div><p>Creamy buffalo Burrata cheese with aubergine and mushrooms.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Parmigiana (v)</h3><span class="price">£10.50</span></div><p>Oven-baked aubergine layers, creamy tomato sauce and grilled mozzarella.</p></div>
+      </div>
+
+      <div class="tab-panel" id="tab-pasta">
+        <div class="menu-item"><div class="menu-top"><h3>Pappardelle Al Manzo</h3><span class="price">£22.00</span></div><p>Pappardelle ribbons with tender fillet steak strips, garlic, sage, Marsala wine sauce and a splash of cream.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Linguine Al Nero</h3><span class="price">£21.00</span></div><p>Black squid-ink linguine with prawns, clams, crab and squid in olive oil, cherry tomatoes and garlic.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Linguine Jo</h3><span class="price">£19.00</span></div><p>Linguine tossed with pancetta, prawns, courgettes, red onions, cherry tomatoes and a touch of chilli.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Casarecce Alla Norma (v)</h3><span class="price">£16.00</span></div><p>Sicilian pasta twists with tomato sauce, sautéed aubergines, ricotta cheese and fresh basil.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Risotto Funghi (v)</h3><span class="price">£15.50</span></div><p>Creamy Arborio risotto with mixed wild mushrooms and Parmesan shavings.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Lasagna</h3><span class="price">£16.00</span></div><p>Traditional homemade baked pasta sheets with rich tomato sauce, minced meat and mozzarella.</p></div>
+      </div>
+
+      <div class="tab-panel" id="tab-secondi">
+        <div class="menu-item"><div class="menu-top"><h3>Filetto Pepe</h3><span class="price">£35.00</span></div><p>Medallions of tender English fillet steak in green and black peppercorn sauce with sautéed potatoes.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Anatra</h3><span class="price">£25.00</span></div><p>Oven-baked Gressingham duck breast with honey, black pepper and Reserve brandy, sautéed potatoes.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Branzino</h3><span class="price">£26.00</span></div><p>Fresh sea bass fillet in white wine and lemon sauce over asparagus and prawn risotto.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Agnello</h3><span class="price">£28.00</span></div><p>Rack of tender lamb with garlic and rosemary in a red wine and balsamic sauce over mashed potato.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Zuppa Di Pesce</h3><span class="price">£29.00</span></div><p>Classic hearty Italian fish and shellfish soup in rich tomato broth with crostini bread.</p></div>
+        <div class="menu-item"><div class="menu-top"><h3>Contorni (Sides)</h3><span class="price">£4.50 – £5.50</span></div><p>Zucchini Fritti (£5.50), Cauliflower Gratinato (£5.50), Garlic Funghi (£5.00), Spinaci &amp; Beans (£5.00), Patatine (£4.50), Insalata (£4.50).</p></div>
+      </div>
+    </section>
+
+    <section id="story" style="padding-top: 0;">
+      <div class="story-band">
+        <div>
+          <h2>A Family Table by Sergio &amp; Jo Perano</h2>
+          <p>Rooted in Campania and the Amalfi Coast, L'Olivo is the fourth restaurant created by husband-and-wife hosts Sergio and Jo — a beloved Wheathampstead destination that has even welcomed Italian football legend Gianfranco Zola.</p>
+          <p>Every plate is cooked fresh to order for relaxed evening dining from Tuesday to Saturday.</p>
+          <div class="voucher-pill"><strong>Gift Vouchers available from £25</strong> — ask our team by phone or email.</div>
+        </div>
+        <div class="story-photo">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80" alt="Evening Italian fine dining table">
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" style="padding-top: 0;">
+      <div class="sec-head">
+        <h2>Reservations &amp; Location</h2>
+        <p>Please call to reserve your table for evening dinner service.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Find Us</h3>
+          <p>135 Marford Road<br>Wheathampstead<br>St Albans, AL4 8NH</p>
+        </div>
+        <div class="contact-card">
+          <h3>Opening Hours</h3>
+          <p>Tuesday – Saturday<br>Evening dinner service from 5:30pm</p>
+        </div>
+        <div class="contact-card">
+          <h3>Book a Table</h3>
+          <p><a class="strong-link" href="tel:01582834145">01582 834145</a></p>
+          <p><a class="strong-link" href="tel:+447361429821">+44 7361 429 821</a></p>
+          <p style="margin-top:6px;"><a href="mailto:info@lolivo-restaurant.com">info@lolivo-restaurant.com</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div><strong>L'Olivo Ristorante Italiano</strong><br>© 2026 L'Olivo Ristorante Italiano · Private design concept by Apex Agentics Web</div>
+      <div class="socials">
+        <a href="https://www.facebook.com/lolivorestaurant" target="_blank" rel="noopener" aria-label="L'Olivo Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/></svg></a>
+        <a href="https://www.instagram.com/lolivo_ristorante/" target="_blank" rel="noopener" aria-label="L'Olivo Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.22.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.05.41 2.22.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.22a3.7 3.7 0 0 1-.9 1.38 3.7 3.7 0 0 1-1.38.9c-.42.16-1.05.36-2.22.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.22-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.05-.41-2.22C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.22.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.05-.36 2.22-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.87 5.87 0 0 0-2.12 1.38A5.87 5.87 0 0 0 .63 4.14c-.3.76-.5 1.64-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.12.66.66 1.33 1.07 2.12 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.87 5.87 0 0 0 2.12-1.38 5.87 5.87 0 0 0 1.38-2.12c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.87 5.87 0 0 0-1.38-2.12A5.87 5.87 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm7.85-10.41a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

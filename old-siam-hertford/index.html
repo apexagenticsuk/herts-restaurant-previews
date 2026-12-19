@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Old Siam — Authentic Thai Restaurant, Parliament Square, Hertford</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --plum: #2b1635;
+      --plum-deep: #1c0d24;
+      --gold: #c9a24b;
+      --gold-soft: #f3e8ce;
+      --ivory: #fbf8f2;
+      --surface: #ffffff;
+      --ink: #231926;
+      --muted: #65596a;
+      --line: #e7dfd1;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'DM Sans', -apple-system, sans-serif;
+      background: var(--ivory);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    .concept-bar {
+      background: var(--plum-deep);
+      color: #e6d7ec;
+      text-align: center;
+      font-size: 12px;
+      padding: 8px 14px;
+      letter-spacing: 0.02em;
+    }
+    .concept-bar strong { color: var(--gold); font-weight: 600; }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(251, 248, 242, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      max-width: 1120px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .brand { text-decoration: none; color: var(--plum); display: flex; flex-direction: column; }
+    .brand-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.45rem; font-weight: 700; line-height: 1.1; letter-spacing: 0.01em;
+    }
+    .brand-sub { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+    nav { display: flex; align-items: center; gap: 22px; }
+    nav a { text-decoration: none; color: var(--ink); font-size: 0.92rem; font-weight: 500; }
+    nav a:hover { color: var(--plum); }
+    .nav-cta {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: var(--plum); color: #fff !important;
+      padding: 10px 16px; border-radius: 999px; font-weight: 600; font-size: 0.88rem;
+      white-space: nowrap;
+    }
+    .nav-cta:hover { background: #3e214d; }
+    @media (max-width: 720px) {
+      nav a.hide-sm { display: none; }
+      .nav-cta { padding: 9px 14px; font-size: 0.84rem; }
+    }
+    .hero {
+      max-width: 1120px; margin: 0 auto; padding: 36px 20px 56px;
+      display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center;
+    }
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; padding: 28px 20px 44px; gap: 28px; }
+    }
+    .eyebrow {
+      display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--plum);
+      background: var(--gold-soft); border: 1px solid #e2cfa1;
+      padding: 5px 12px; border-radius: 999px; margin-bottom: 18px;
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2.15rem, 4.6vw, 3.45rem);
+      line-height: 1.12; color: var(--plum); margin-bottom: 18px;
+    }
+    .hero-copy p { font-size: 1.04rem; color: var(--muted); max-width: 520px; margin-bottom: 26px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--plum); color: #fff; text-decoration: none;
+      padding: 13px 22px; border-radius: 10px; font-weight: 600; font-size: 0.96rem;
+    }
+    .btn-primary:hover { background: #3e214d; }
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: transparent; color: var(--plum); text-decoration: none;
+      padding: 13px 22px; border-radius: 10px; font-weight: 600; font-size: 0.96rem;
+      border: 1.5px solid var(--plum);
+    }
+    .btn-secondary:hover { background: var(--gold-soft); }
+    .hero-photo {
+      position: relative; border-radius: 20px; overflow: hidden;
+      box-shadow: 0 22px 48px rgba(43, 22, 53, 0.16);
+      border: 4px solid #fff;
+      aspect-ratio: 4 / 3;
+    }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .rating-pill {
+      position: absolute; bottom: 14px; left: 14px;
+      background: rgba(28, 13, 36, 0.88); color: #fff;
+      padding: 8px 14px; border-radius: 999px; font-size: 0.84rem; font-weight: 600;
+      backdrop-filter: blur(6px);
+    }
+    .rating-pill span { color: var(--gold); }
+    .strip {
+      background: var(--plum); color: #fff; padding: 20px;
+    }
+    .strip-inner {
+      max-width: 1120px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+    }
+    @media (max-width: 720px) { .strip-inner { grid-template-columns: 1fr; gap: 14px; } }
+    .strip-item small {
+      display: block; font-size: 11px; text-transform: uppercase;
+      letter-spacing: 0.12em; color: var(--gold); margin-bottom: 3px;
+    }
+    .strip-item strong { font-size: 0.96rem; font-weight: 600; }
+    section { max-width: 1120px; margin: 0 auto; padding: 64px 20px; }
+    .sec-head { margin-bottom: 28px; }
+    .sec-head h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.75rem, 3.4vw, 2.45rem); color: var(--plum); margin-bottom: 8px;
+    }
+    .sec-head p { color: var(--muted); max-width: 600px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+    .tab-btn {
+      background: var(--surface); border: 1px solid var(--line); color: var(--ink);
+      padding: 10px 18px; border-radius: 999px; font-family: inherit;
+      font-size: 0.9rem; font-weight: 600; cursor: pointer;
+    }
+    .tab-btn.active { background: var(--plum); color: #fff; border-color: var(--plum); }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .dish {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+      padding: 20px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .dish-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .dish h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 1.12rem; color: var(--plum); }
+    .price { font-weight: 700; color: var(--plum); white-space: nowrap; }
+    .dish p { font-size: 0.9rem; color: var(--muted); }
+    .story-grid {
+      display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 36px; align-items: center;
+      background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 32px;
+    }
+    @media (max-width: 820px) { .story-grid { grid-template-columns: 1fr; padding: 22px; } }
+    .story-img { border-radius: 14px; overflow: hidden; aspect-ratio: 4/3; }
+    .story-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .story-copy h2 {
+      font-family: 'Playfair Display', Georgia, serif; font-size: 1.9rem; color: var(--plum); margin-bottom: 12px;
+    }
+    .story-copy p { color: var(--muted); margin-bottom: 14px; }
+    .offer-box {
+      background: var(--gold-soft); border-left: 4px solid var(--gold);
+      padding: 14px 16px; border-radius: 8px; font-size: 0.92rem; color: var(--plum-deep);
+    }
+    .visit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+    .visit-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px;
+    }
+    .visit-card h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 1.15rem; color: var(--plum); margin-bottom: 8px; }
+    .visit-card p, .visit-card a { color: var(--muted); font-size: 0.94rem; text-decoration: none; }
+    .visit-card a.tel-link { color: var(--plum); font-weight: 700; font-size: 1.06rem; }
+    footer {
+      background: var(--plum-deep); color: #d8c8df; padding: 36px 20px;
+    }
+    .footer-inner {
+      max-width: 1120px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px;
+      font-size: 0.88rem;
+    }
+    .socials { display: flex; gap: 12px; }
+    .socials a {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: rgba(255,255,255,0.1); color: #fff;
+      display: inline-flex; align-items: center; justify-content: center; text-decoration: none;
+    }
+    .socials a:hover { background: var(--gold); color: var(--plum-deep); }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by <strong>Apex Agentics</strong> — not an official site</div>
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="#">
+        <span class="brand-name">Old Siam</span>
+        <span class="brand-sub">Parliament Square · Hertford</span>
+      </a>
+      <nav>
+        <a class="hide-sm" href="#menu">Menu</a>
+        <a class="hide-sm" href="#story">Our Story</a>
+        <a class="hide-sm" href="#visit">Find Us</a>
+        <a class="nav-cta" href="tel:01992559999"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01992 559 999</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Hertford's Authentic Thai Kitchen</span>
+        <h1>Traditional Thai flavours in the heart of Parliament Square.</h1>
+        <p>Freshly prepared Thai classics served daily for lunch and dinner in Hertford. Family-run hospitality, aromatic curries, crispy duck and sharing platters — now easy to browse on any phone.</p>
+        <div class="btn-row">
+          <a class="btn-primary" href="tel:01992559999"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call to Reserve</a>
+          <a class="btn-secondary" href="#menu">Explore Menu</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=1400&q=80" alt="Authentic Thai dishes freshly plated">
+        <div class="rating-pill"><span>★ 4.7</span> · 122+ Hertford reviews</div>
+      </div>
+    </div>
+
+    <div class="strip">
+      <div class="strip-inner">
+        <div class="strip-item">
+          <small>Open Every Day</small>
+          <strong>Lunch 12:00–14:30 · Dinner 18:00–23:00</strong>
+        </div>
+        <div class="strip-item">
+          <small>Location</small>
+          <strong>6 Parliament Square, Hertford SG14 1EY</strong>
+        </div>
+        <div class="strip-item">
+          <small>Takeaway Offer</small>
+          <strong>10% off collection orders, Sun–Thu</strong>
+        </div>
+      </div>
+    </div>
+
+    <section id="menu">
+      <div class="sec-head">
+        <h2>From the Kitchen</h2>
+        <p>No more pinching through PDF files on your phone. Browse verified favourites from our 2025 menu, or call us for today's full selection and dietary guidance.</p>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="starters" role="tab">Starters &amp; Sharing</button>
+        <button class="tab-btn" data-tab="signature" role="tab">Signature &amp; Mains</button>
+        <button class="tab-btn" data-tab="takeaway" role="tab">Takeaway &amp; Dining</button>
+      </div>
+
+      <div class="tab-panel active" id="tab-starters">
+        <article class="dish">
+          <div class="dish-top"><h3>Prawn Crackers</h3><span class="price">£4.50</span></div>
+          <p>Crisp, light Thai prawn crackers served with sweet chilli dipping sauce.</p>
+        </article>
+        <article class="dish">
+          <div class="dish-top"><h3>Chicken Satay</h3><span class="price">£7.95</span></div>
+          <p>Chargrilled marinated chicken skewers served with rich house peanut sauce.</p>
+        </article>
+        <article class="dish">
+          <div class="dish-top"><h3>Thai Fish Cakes</h3><span class="price">£7.95</span></div>
+          <p>Fragrant Tod Mun Pla seasoned with red curry paste, lime leaf and green beans.</p>
+        </article>
+        <article class="dish">
+          <div class="dish-top"><h3>Mixed Platter (for 2)</h3><span class="price">£15.95</span></div>
+          <p>A generous sharing selection of our most popular Thai starters for the table.</p>
+        </article>
+      </div>
+
+      <div class="tab-panel" id="tab-signature">
+        <article class="dish">
+          <div class="dish-top"><h3>Thai Aromatic Crispy Duck (Half)</h3><span class="price">£22.95</span></div>
+          <p>Slow-roasted crispy duck served with warm pancakes, cucumber, spring onion and hoisin sauce.</p>
+        </article>
+        <article class="dish">
+          <div class="dish-top"><h3>Traditional Thai Curries &amp; Stir-Fries</h3></div>
+          <p>Green, Red, Massaman and Panang curries, Pad Thai and wok-tossed classics prepared fresh to order. Call for full seasonal menu details.</p>
+        </article>
+        <article class="dish">
+          <div class="dish-top"><h3>Vegetarian &amp; Allergen Care</h3></div>
+          <p>Our kitchen prepares dishes fresh to order. Please let our team know about any allergies or dietary needs when ordering.</p>
+        </article>
+      </div>
+
+      <div class="tab-panel" id="tab-takeaway">
+        <article class="dish">
+          <div class="dish-top"><h3>10% Off Collection (Sun–Thu)</h3></div>
+          <p>Enjoy 10% discount on collection takeaway orders from Sunday to Thursday. Call <a href="tel:01992559999" style="color:var(--plum);font-weight:600;">01992 559 999</a> to place your order.</p>
+        </article>
+        <article class="dish">
+          <div class="dish-top"><h3>Table Reservations</h3></div>
+          <p>Bookings are recommended, especially for weekend evenings, though walk-ins are always welcome where space allows.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="story" style="padding-top: 0;">
+      <div class="story-grid">
+        <div class="story-img">
+          <img src="https://images.unsplash.com/photo-1562565652-a0d8f0c59eb4?auto=format&fit=crop&w=1400&q=80" alt="Warm Thai dining atmosphere">
+        </div>
+        <div class="story-copy">
+          <h2>Family-Run Thai Hospitality in Hertford</h2>
+          <p>Led by Mrs Lamun Burasit and her family, Old Siam brings authentic Thai cooking to Parliament Square — the Hertford sister restaurant to Berkhamsted's beloved Thai Cottage.</p>
+          <p>Whether you're joining us for a relaxed weekday lunch, an evening celebration, or a freshly cooked takeaway, every dish is balanced with traditional Thai herbs and spices.</p>
+          <div class="offer-box">
+            <strong>Book by phone:</strong> Call <a href="tel:01992559999" style="color:inherit;font-weight:700;">01992 559 999</a> for table reservations or Sunday–Thursday 10% collection takeaways.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" style="padding-top: 0;">
+      <div class="sec-head">
+        <h2>Visit Old Siam</h2>
+        <p>Right on Parliament Square in Hertford town centre.</p>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-card">
+          <h3>Address</h3>
+          <p>6 Parliament Square<br>Hertford, SG14 1EY</p>
+        </div>
+        <div class="visit-card">
+          <h3>Opening Hours</h3>
+          <p>Open every day<br>Lunch: 12:00 – 14:30<br>Dinner: 18:00 – 23:00</p>
+        </div>
+        <div class="visit-card">
+          <h3>Reservations &amp; Enquiries</h3>
+          <p><a class="tel-link" href="tel:01992559999">01992 559 999</a></p>
+          <p style="margin-top:6px;"><a href="mailto:oldsiamhertford@hotmail.com">oldsiamhertford@hotmail.com</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong>Old Siam · Hertford</strong><br>
+        <span>© 2026 Old Siam Hertford · Private design concept by Apex Agentics Web</span>
+      </div>
+      <div class="socials">
+        <a href="https://www.oldsiamhertford.com/" target="_blank" rel="noopener" aria-label="Old Siam Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

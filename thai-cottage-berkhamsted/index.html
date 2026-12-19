@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Thai Cottage — Authentic Thai Restaurant, Berkhamsted High Street</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --emerald: #123128;
+      --emerald-mid: #1d4a3d;
+      --saffron: #d69b3e;
+      --cream: #f7f4ec;
+      --white: #ffffff;
+      --ink: #18231f;
+      --muted: #56645e;
+      --line: #e2ddd0;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    .concept-bar {
+      background: #0b1f19; color: #cfe0d9; text-align: center;
+      font-size: 12px; padding: 8px 14px;
+    }
+    .concept-bar strong { color: var(--saffron); }
+    .hero-wrap {
+      position: relative;
+      background: linear-gradient(180deg, rgba(12, 34, 28, 0.72), rgba(12, 34, 28, 0.86)),
+                  url('https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      color: #fff;
+      padding-bottom: 72px;
+    }
+    header {
+      max-width: 1120px; margin: 0 auto; padding: 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .brand { text-decoration: none; color: #fff; }
+    .brand-title {
+      font-family: 'Fraunces', Georgia, serif; font-size: 1.45rem; font-weight: 600; display: block;
+    }
+    .brand-sub { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--saffron); }
+    .top-links { display: flex; align-items: center; gap: 20px; }
+    .top-links a { color: #eaf2ef; text-decoration: none; font-size: 0.92rem; font-weight: 500; }
+    .top-call {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: var(--saffron); color: #12251e !important;
+      padding: 10px 16px; border-radius: 8px; font-weight: 700 !important; font-size: 0.88rem;
+      white-space: nowrap;
+    }
+    @media (max-width: 720px) { .top-links a.hide-sm { display: none; } }
+    .hero-body {
+      max-width: 780px; margin: 36px auto 0; padding: 0 20px; text-align: center;
+    }
+    .badge {
+      display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--saffron);
+      border: 1px solid rgba(214, 155, 62, 0.5); padding: 6px 14px; border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.1; margin-bottom: 18px;
+    }
+    .hero-body p { font-size: 1.05rem; color: #dbe6e1; max-width: 580px; margin: 0 auto 28px; }
+    .hero-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .btn-gold {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--saffron); color: #12251e; text-decoration: none;
+      padding: 13px 24px; border-radius: 10px; font-weight: 700;
+    }
+    .btn-ghost {
+      display: inline-flex; align-items: center; gap: 8px;
+      border: 1.5px solid rgba(255,255,255,0.55); color: #fff; text-decoration: none;
+      padding: 13px 24px; border-radius: 10px; font-weight: 600;
+    }
+    .facts-card {
+      max-width: 1040px; margin: -36px auto 0; padding: 0 20px; position: relative; z-index: 10;
+    }
+    .facts-grid {
+      background: var(--white); border: 1px solid var(--line); border-radius: 16px;
+      box-shadow: 0 14px 34px rgba(18, 49, 40, 0.08);
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; padding: 22px 24px;
+    }
+    @media (max-width: 720px) { .facts-grid { grid-template-columns: 1fr; } }
+    .fact small { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--emerald-mid); font-weight: 700; }
+    .fact strong { font-size: 0.96rem; color: var(--ink); }
+    section { max-width: 1040px; margin: 0 auto; padding: 64px 20px; }
+    .sec-title {
+      font-family: 'Fraunces', Georgia, serif; font-size: clamp(1.75rem, 3.6vw, 2.4rem);
+      color: var(--emerald); margin-bottom: 8px;
+    }
+    .sec-sub { color: var(--muted); max-width: 580px; margin-bottom: 26px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .tab-btn {
+      background: var(--white); border: 1px solid var(--line); color: var(--ink);
+      padding: 10px 18px; border-radius: 10px; font-family: inherit; font-weight: 600;
+      font-size: 0.9rem; cursor: pointer;
+    }
+    .tab-btn.active { background: var(--emerald); color: #fff; border-color: var(--emerald); }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
+    }
+    .card-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 6px; }
+    .card h3 { font-family: 'Fraunces', Georgia, serif; font-size: 1.12rem; color: var(--emerald); }
+    .price { font-weight: 700; color: var(--emerald-mid); white-space: nowrap; }
+    .card p { font-size: 0.9rem; color: var(--muted); }
+    .feature-split {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center;
+      background: var(--emerald); color: #fff; border-radius: 20px; overflow: hidden;
+    }
+    @media (max-width: 780px) { .feature-split { grid-template-columns: 1fr; } }
+    .feature-img { height: 100%; min-height: 260px; }
+    .feature-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .feature-text { padding: 32px; }
+    .feature-text h2 { font-family: 'Fraunces', Georgia, serif; font-size: 1.85rem; margin-bottom: 12px; }
+    .feature-text p { color: #d3e2dc; margin-bottom: 16px; font-size: 0.95rem; }
+    .visit-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+    .visit-box { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+    .visit-box h3 { font-family: 'Fraunces', Georgia, serif; color: var(--emerald); margin-bottom: 8px; }
+    .visit-box p, .visit-box a { color: var(--muted); font-size: 0.94rem; text-decoration: none; }
+    .visit-box a.tel { color: var(--emerald); font-weight: 700; font-size: 1.05rem; }
+    footer { background: #0e261f; color: #bed1ca; padding: 34px 20px; font-size: 0.88rem; }
+    .footer-inner {
+      max-width: 1040px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;
+    }
+    .socials { display: flex; gap: 10px; }
+    .socials a {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: rgba(255,255,255,0.1); color: #fff;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .socials a:hover { background: var(--saffron); color: #12251e; }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">Private design concept by <strong>Apex Agentics</strong> — not an official site</div>
+  <div class="hero-wrap">
+    <header>
+      <a class="brand" href="#">
+        <span class="brand-title">Thai Cottage</span>
+        <span class="brand-sub">149 High Street · Berkhamsted</span>
+      </a>
+      <div class="top-links">
+        <a class="hide-sm" href="#menu">Menu</a>
+        <a class="hide-sm" href="#about">About</a>
+        <a class="hide-sm" href="#visit">Visit</a>
+        <a class="top-call" href="tel:01442870808"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01442 870 808</a>
+      </div>
+    </header>
+    <div class="hero-body">
+      <span class="badge">★ 4.5 Rated · Berkhamsted's Authentic Thai Kitchen</span>
+      <h1>Warm Thai hospitality on Berkhamsted High Street.</h1>
+      <p>Freshly cooked Thai classics for lunch, dinner and collection takeaway. Browse our menu cleanly on mobile — no broken links, no squinting at PDFs.</p>
+      <div class="hero-btns">
+        <a class="btn-gold" href="tel:01442870808"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Book by Phone</a>
+        <a class="btn-ghost" href="#menu">View Menu</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="facts-card">
+    <div class="facts-grid">
+      <div class="fact"><small>Lunch &amp; Dinner</small><strong>12:00–14:30 &amp; 18:00–23:00</strong></div>
+      <div class="fact"><small>High Street Location</small><strong>149 High Street, Berkhamsted</strong></div>
+      <div class="fact"><small>Collection Offer</small><strong>10% off takeaways, Sun–Thu</strong></div>
+    </div>
+  </div>
+
+  <section id="menu">
+    <h2 class="sec-title">Menu Highlights</h2>
+    <p class="sec-sub">Verified favourites from our 2025 menu, presented cleanly on the page for easy reading on phones and desktops alike.</p>
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="starters">Starters &amp; Sharing</button>
+      <button class="tab-btn" data-tab="mains">Signature &amp; Classics</button>
+      <button class="tab-btn" data-tab="collection">Takeaway &amp; Reservations</button>
+    </div>
+
+    <div class="tab-panel active" id="tab-starters">
+      <div class="card"><div class="card-row"><h3>Prawn Crackers</h3><span class="price">£4.50</span></div><p>Crisp Thai prawn crackers served with sweet chilli dip.</p></div>
+      <div class="card"><div class="card-row"><h3>Chicken Satay</h3><span class="price">£7.95</span></div><p>Grilled marinated chicken skewers with house peanut satay sauce.</p></div>
+      <div class="card"><div class="card-row"><h3>Thai Fish Cakes</h3><span class="price">£7.95</span></div><p>Traditional spiced Thai fish cakes with sweet chilli and cucumber relish.</p></div>
+      <div class="card"><div class="card-row"><h3>Mixed Platter (for 2)</h3><span class="price">£15.95</span></div><p>An ideal introduction to Thai Cottage — our chef's selection of starters for two.</p></div>
+    </div>
+
+    <div class="tab-panel" id="tab-mains">
+      <div class="card"><div class="card-row"><h3>Thai Aromatic Crispy Duck (Half)</h3><span class="price">£22.95</span></div><p>Crispy roasted duck served with pancakes, shredded cucumber, spring onion and rich hoisin sauce.</p></div>
+      <div class="card"><div class="card-row"><h3>Curries, Stir-Fries &amp; Noodles</h3></div><p>Authentic Thai Green &amp; Red curries, Pad Thai, and wok-fried seasonal specials cooked to order. Call us for the full current menu and allergen details.</p></div>
+    </div>
+
+    <div class="tab-panel" id="tab-collection">
+      <div class="card"><div class="card-row"><h3>Sun–Thu 10% Collection Discount</h3></div><p>Enjoy 10% off takeaway orders collected directly from 149 High Street, Sunday through Thursday.</p></div>
+      <div class="card"><div class="card-row"><h3>Reserve a Table</h3></div><p>Bookings are recommended but not essential. Call <a href="tel:01442870808" style="color:var(--emerald);font-weight:700;">01442 870 808</a> to book your table.</p></div>
+    </div>
+  </section>
+
+  <section id="about" style="padding-top: 0;">
+    <div class="feature-split">
+      <div class="feature-img">
+        <img src="https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1400&q=80" alt="Fresh Thai herbs and plated cuisine">
+      </div>
+      <div class="feature-text">
+        <h2>Family-Run Since Day One</h2>
+        <p>Run by the same family behind Hertford's Old Siam, Thai Cottage has been serving Berkhamsted diners authentic Thai food made with fresh lemongrass, galangal, lime leaf and traditional pastes.</p>
+        <p>Whether it's a quiet midweek lunch or a weekend dinner with friends, you'll always find a warm welcome at 149 High Street.</p>
+        <a class="btn-gold" href="tel:01442870808"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call 01442 870 808</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top: 0;">
+    <h2 class="sec-title">Find Thai Cottage</h2>
+    <p class="sec-sub">In the heart of Berkhamsted High Street.</p>
+    <div class="visit-row">
+      <div class="visit-box">
+        <h3>Address</h3>
+        <p>149 High Street<br>Berkhamsted, Hertfordshire</p>
+      </div>
+      <div class="visit-box">
+        <h3>Opening Hours</h3>
+        <p>Lunch: 12:00 – 14:30<br>Dinner: 18:00 – 23:00</p>
+      </div>
+      <div class="visit-box">
+        <h3>Contact</h3>
+        <p><a class="tel" href="tel:01442870808">01442 870 808</a></p>
+        <p style="margin-top:6px;"><a href="mailto:thaicottageberko@hotmail.com">thaicottageberko@hotmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div><strong>Thai Cottage · Berkhamsted</strong><br>© 2026 Thai Cottage Berkhamsted · Private design concept by Apex Agentics Web</div>
+      <div class="socials">
+        <a href="https://www.facebook.com/pages/Berkhamsted-United-Kingdom/Thai-Cottage-Berkhamsted/234922002787" target="_blank" rel="noopener" aria-label="Thai Cottage Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

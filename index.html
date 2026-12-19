@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Apex Agentics — Restaurant Preview Concepts</title>
+  <title>Apex Agentics — Hertfordshire Restaurant Preview Concepts</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -16,8 +16,9 @@
       color: #edf0f4;
       line-height: 1.6;
       min-height: 100vh;
+      overflow-x: hidden;
     }
-    .wrap { max-width: 1080px; margin: 0 auto; padding: 48px 20px 80px; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 48px 20px 80px; }
     .eyebrow {
       display: inline-flex; align-items: center; gap: 8px;
       font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
@@ -30,7 +31,14 @@
       font-weight: 400; line-height: 1.1; letter-spacing: -0.01em;
       margin-bottom: 14px;
     }
-    .lead { color: #9ba5b4; max-width: 640px; font-size: 1.02rem; margin-bottom: 40px; }
+    .lead { color: #9ba5b4; max-width: 680px; font-size: 1.02rem; margin-bottom: 36px; }
+    .section-label {
+      font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+      color: #9ba5b4; margin: 36px 0 16px; display: flex; align-items: center; gap: 10px;
+    }
+    .section-label::after {
+      content: ""; flex: 1; height: 1px; background: rgba(255,255,255,0.08);
+    }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -41,7 +49,7 @@
       border: 1px solid rgba(255,255,255,0.08);
       border-radius: 16px;
       padding: 24px;
-      display: flex; flex-direction: column; gap: 14px;
+      display: flex; flex-direction: column; gap: 12px;
       text-decoration: none; color: inherit;
       transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
     }
@@ -56,9 +64,18 @@
       color: #a9b4c4; background: rgba(255,255,255,0.06); padding: 4px 10px; border-radius: 999px;
       white-space: nowrap;
     }
-    .swatch { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; margin-top: 6px; }
-    .card h2 { font-size: 1.25rem; font-weight: 600; color: #ffffff; }
-    .cuisine { font-size: 0.9rem; color: #8bb8ff; font-weight: 500; }
+    .card h2 { font-size: 1.22rem; font-weight: 600; color: #ffffff; }
+    .cuisine { font-size: 0.88rem; color: #8bb8ff; font-weight: 500; }
+    .pecr {
+      display: inline-flex; align-items: center; gap: 6px; width: fit-content;
+      font-size: 11px; font-weight: 600; padding: 3px 10px; border-radius: 999px;
+    }
+    .pecr-ok {
+      color: #7ee2a8; background: rgba(46, 160, 97, 0.14); border: 1px solid rgba(126, 226, 168, 0.28);
+    }
+    .pecr-check {
+      color: #f6c478; background: rgba(230, 155, 55, 0.14); border: 1px solid rgba(246, 196, 120, 0.3);
+    }
     .notes { font-size: 0.88rem; color: #9ba5b4; flex: 1; }
     .cta {
       display: inline-flex; align-items: center; gap: 6px;
@@ -74,68 +91,142 @@
 </head>
 <body>
   <div class="wrap">
-    <span class="eyebrow">Private Unlisted Previews · Wave 1A</span>
+    <span class="eyebrow">Private Unlisted Previews · 13 Hertfordshire Concepts</span>
     <h1>Apex Agentics — Restaurant Preview Concepts</h1>
-    <p class="lead">Bespoke, mobile-first sample front pages crafted for independent Hertfordshire restaurants. Each concept is unlisted, marked noindex, and built around real restaurant details to show what a clean modern refresh looks like.</p>
+    <p class="lead">Bespoke, mobile-first sample front pages crafted for independent Hertfordshire restaurants. Every concept is unlisted, marked noindex, and built around verified restaurant details.</p>
 
+    <div class="section-label">Batch 1A · Confirmed Ltd Companies (5)</div>
     <div class="grid">
       <a class="card" href="./bar-meze/">
         <div class="card-top">
-          <div>
-            <h2>Bar Mezé</h2>
-            <div class="cuisine">Greek Cypriot &amp; Mediterranean Meze</div>
-          </div>
+          <div><h2>Bar Mezé</h2><div class="cuisine">Greek Cypriot &amp; Mediterranean Meze</div></div>
           <span class="town">St Albans</span>
         </div>
+        <span class="pecr pecr-ok">Ltd Confirmed</span>
         <p class="notes">Sunlit Aegean refresh: interactive on-page meze menu replacing PDF-only menus, clear hero Book &amp; Call buttons, 15% collection offer, and updated © 2026 footer.</p>
         <span class="cta">Open concept preview &rarr;</span>
       </a>
 
       <a class="card" href="./la-cosa-nostra/">
         <div class="card-top">
-          <div>
-            <h2>La Cosa Nostra</h2>
-            <div class="cuisine">Family-Run Italian Trattoria</div>
-          </div>
+          <div><h2>La Cosa Nostra</h2><div class="cuisine">Family-Run Italian Trattoria</div></div>
           <span class="town">St Albans</span>
         </div>
+        <span class="pecr pecr-ok">Ltd Confirmed</span>
         <p class="notes">Classic warm Italian refresh: phone, hours &amp; address surfaced up front, tabbed mobile menu replacing PDFs, weekly offers spotlight, typos &amp; template links fixed.</p>
         <span class="cta">Open concept preview &rarr;</span>
       </a>
 
       <a class="card" href="./ginger-hertford/">
         <div class="card-top">
-          <div>
-            <h2>Ginger Bar &amp; Restaurant</h2>
-            <div class="cuisine">Award-Winning Indian Dining &amp; Bar</div>
-          </div>
+          <div><h2>Ginger Bar &amp; Restaurant</h2><div class="cuisine">Award-Winning Indian Dining &amp; Bar</div></div>
           <span class="town">Hertford</span>
         </div>
+        <span class="pecr pecr-ok">Ltd Confirmed</span>
         <p class="notes">Refined dark dining concept: removes stacked mobile pop-ups, fixes the broken US tel: link and "Hereford" typo, highlights ARTA 2024 win &amp; Sunday buffet cleanly.</p>
         <span class="cta">Open concept preview &rarr;</span>
       </a>
 
       <a class="card" href="./terranova-wgc/">
         <div class="card-top">
-          <div>
-            <h2>Terranova Italian</h2>
-            <div class="cuisine">Lakeside Italian Dining</div>
-          </div>
+          <div><h2>Terranova Italian</h2><div class="cuisine">Lakeside Italian Dining</div></div>
           <span class="town">Welwyn Garden City</span>
         </div>
+        <span class="pecr pecr-ok">Ltd Confirmed</span>
         <p class="notes">Stanborough Park lakeside refresh: clear hero booking &amp; click-to-call buttons, tabbed menu replacing the endless homepage menu wall, and clean HTTPS links.</p>
         <span class="cta">Open concept preview &rarr;</span>
       </a>
 
       <a class="card" href="./bosphorus-hitchin/">
         <div class="card-top">
-          <div>
-            <h2>Bosphorus Restaurant</h2>
-            <div class="cuisine">Turkish Meze &amp; Charcoal Grill</div>
-          </div>
+          <div><h2>Bosphorus Restaurant</h2><div class="cuisine">Turkish Meze &amp; Charcoal Grill</div></div>
           <span class="town">Hitchin</span>
         </div>
+        <span class="pecr pecr-ok">Ltd Confirmed</span>
         <p class="notes">Modern Ottoman grill concept: fixes 390px sideways scroll, corrects "Turskish / dinning / tradishional" typos, showcases set menus &amp; KuulSeats booking cleanly.</p>
+        <span class="cta">Open concept preview &rarr;</span>
+      </a>
+    </div>
+
+    <div class="section-label">Batch 1B · PECR Verification Required Before Cold Email (8)</div>
+    <div class="grid">
+      <a class="card" href="./old-siam-hertford/">
+        <div class="card-top">
+          <div><h2>Old Siam</h2><div class="cuisine">Authentic Thai Restaurant</div></div>
+          <span class="town">Hertford</span>
+        </div>
+        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
+        <p class="notes">Royal plum &amp; gold refresh: replaces 980px desktop-only layout and 2018–2020 stale PDF links with a mobile-first tabbed menu and instant click-to-call.</p>
+        <span class="cta">Open concept preview &rarr;</span>
+      </a>
+
+      <a class="card" href="./thai-cottage-berkhamsted/">
+        <div class="card-top">
+          <div><h2>Thai Cottage</h2><div class="cuisine">Authentic Thai Restaurant</div></div>
+          <span class="town">Berkhamsted</span>
+        </div>
+        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
+        <p class="notes">Botanical emerald &amp; saffron concept: mobile-first HTTPS layout replacing 980px plain HTTP pages, broken menu 404, and 2019–2020 seasonal notices.</p>
+        <span class="cta">Open concept preview &rarr;</span>
+      </a>
+
+      <a class="card" href="./lolivo-wheathampstead/">
+        <div class="card-top">
+          <div><h2>L'Olivo Ristorante Italiano</h2><div class="cuisine">Southern Italian (Campania / Amalfi)</div></div>
+          <span class="town">Wheathampstead</span>
+        </div>
+        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
+        <p class="notes">High-contrast Amalfi parchment editorial: replaces dark-on-dark contrast, plain HTTP, © 2020 footer and PDF menu with full 4-tab on-page pricing and tel: links.</p>
+        <span class="cta">Open concept preview &rarr;</span>
+      </a>
+
+      <a class="card" href="./olive-tree-berkhamsted/">
+        <div class="card-top">
+          <div><h2>The Olive Tree</h2><div class="cuisine">Greek Taverna &amp; Meze</div></div>
+          <span class="town">Berkhamsted</span>
+        </div>
+        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
+        <p class="notes">Sunlit Kalamata taverna refresh: clears the full-screen expired Christmas pop-up, updates © 2022 footer, adds click-to-call and interactive midweek meze tabs.</p>
+        <span class="cta">Open concept preview &rarr;</span>
+      </a>
+
+      <a class="card" href="./sarakh-harpenden/">
+        <div class="card-top">
+          <div><h2>Sarakh – The Roadside Indian</h2><div class="cuisine">Indian Street Food &amp; Tandoor</div></div>
+          <span class="town">Harpenden</span>
+        </div>
+        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
+        <p class="notes">Peacock-teal &amp; brass roadside concept: replaces 2017 WordPress 4.9.1 &amp; giant announcement pop-up with hours, ordering, Travellers' Choice awards and 4-tab menu.</p>
+        <span class="cta">Open concept preview &rarr;</span>
+      </a>
+
+      <a class="card" href="./namaste-watford/">
+        <div class="card-top">
+          <div><h2>Namaste Watford</h2><div class="cuisine">Indian Restaurant &amp; Bar</div></div>
+          <span class="town">Watford</span>
+        </div>
+        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
+        <p class="notes">Obsidian &amp; saffron lounge concept: removes the 1093-partner cookie wall and 5.7 MB image PDF, unifies booking, and fixes the "restaurat" parking typo.</p>
+        <span class="cta">Open concept preview &rarr;</span>
+      </a>
+
+      <a class="card" href="./dalchini-hemel/">
+        <div class="card-top">
+          <div><h2>Dalchini</h2><div class="cuisine">Old Town Indian Restaurant</div></div>
+          <span class="town">Hemel Hempstead</span>
+        </div>
+        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
+        <p class="notes">Warm cinnamon Old Town concept: fixes the overlapping mobile slideshow, showcases the £16.95 Sun–Thu Banquet Night, and replaces the 2023 menu PDF.</p>
+        <span class="cta">Open concept preview &rarr;</span>
+      </a>
+
+      <a class="card" href="./mevan-hitchin/">
+        <div class="card-top">
+          <div><h2>Mevan Restaurant &amp; Bar</h2><div class="cuisine">Turkish Charcoal Grill &amp; Cocktails</div></div>
+          <span class="town">Hitchin</span>
+        </div>
+        <span class="pecr pecr-check">Confirm Ltd Before Cold Email</span>
+        <p class="notes">Nocturnal onyx &amp; gold concept: removes the stray hero "a", template junk ("DOWNLOAD FOR DOWNLOAD FOR"), typos ("Adress", "DESSERTMENU"), and © Pro Web Design LTD footer.</p>
         <span class="cta">Open concept preview &rarr;</span>
       </a>
     </div>
