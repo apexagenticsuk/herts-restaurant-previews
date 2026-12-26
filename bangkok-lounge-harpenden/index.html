@@ -2,302 +2,283 @@
 <html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Authentic Thai restaurant and takeaway on Harpenden High Street.">
   <title>Bangkok Lounge — Authentic Thai Restaurant in Harpenden</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c2f55'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23e3c27a'%3EB%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --navy: #0F223A;
-      --navy-deep: #091627;
-      --gold: #C89942;
-      --gold-light: #E8CA89;
-      --silk: #FBF9F4;
-      --ink: #1B2430;
-      --muted: #526071;
-      --line: #E3DDD0;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: 'Lato', system-ui, sans-serif;
-      background: var(--silk);
-      color: var(--ink);
-      line-height: 1.65;
-      overflow-x: hidden;
-      padding-bottom: 74px;
-    }
-    img { max-width: 100%; display: block; }
-    .concept-bar {
-      background: var(--navy-deep);
-      color: #D1D9E6;
-      text-align: center;
-      font-size: 0.78rem;
-      padding: 8px 16px;
-    }
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(15, 34, 58, 0.97);
-      color: #fff;
-      border-bottom: 1px solid rgba(200, 153, 66, 0.3);
-    }
-    .nav-wrap {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .brand {
-      font-family: 'Cinzel', Georgia, serif;
-      font-size: 1.3rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      color: var(--gold-light);
-      text-decoration: none;
-    }
-    .nav-links { display: none; gap: 24px; align-items: center; font-size: 0.92rem; }
-    .nav-links a { color: #E2E8F0; text-decoration: none; }
-    .nav-links a:hover { color: var(--gold-light); }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 12px 22px;
-      border-radius: 4px;
-      font-weight: 700;
-      font-size: 0.9rem;
-      text-decoration: none;
-      border: 1.5px solid transparent;
-      cursor: pointer;
-    }
-    .btn-gold { background: var(--gold); color: var(--navy-deep); }
-    .btn-gold:hover { background: var(--gold-light); }
-    .btn-navy { background: var(--navy); color: #fff; }
-    .btn-ghost { border-color: rgba(232, 202, 137, 0.7); color: var(--gold-light); background: transparent; }
-    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
-    .hero {
-      position: relative;
-      background: var(--navy-deep);
-      color: #fff;
-      min-height: 510px;
-      display: flex;
-      align-items: center;
-      overflow: hidden;
-    }
-    .hero-bg {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      opacity: 0.36;
-    }
-    .hero-inner {
-      position: relative;
-      z-index: 2;
-      padding: 64px 0;
-      max-width: 640px;
-    }
-    h1, h2, h3 { font-family: 'Cinzel', Georgia, serif; line-height: 1.2; margin: 0; }
-    .gold-rule { width: 56px; height: 2px; background: var(--gold); margin-bottom: 18px; }
-    .hero h1 { font-size: clamp(2rem, 6vw, 3.3rem); color: #fff; margin-bottom: 16px; }
-    .hero p { color: #D8E0EB; font-size: 1.05rem; margin: 0 0 26px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
-    .hero-note { font-size: 0.9rem; color: var(--gold-light); }
-    section.pad { padding: 64px 0; }
-    .tabs { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0; }
-    .tab-btn {
-      padding: 10px 18px;
-      border-radius: 4px;
-      border: 1px solid var(--line);
-      background: #fff;
-      color: var(--muted);
-      font-family: inherit;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .tab-btn.active { background: var(--navy); color: var(--gold-light); border-color: var(--navy); }
-    .panel { display: none; }
-    .panel.active {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 24px;
-      align-items: center;
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 26px;
-    }
-    .panel img { border-radius: 8px; aspect-ratio: 16/10; width: 100%; object-fit: cover; }
-    .visit-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
-    .card {
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 26px;
-    }
-    .hours-row {
-      display: flex;
-      justify-content: space-between;
-      padding: 10px 0;
-      border-bottom: 1px solid var(--line);
-    }
-    .hours-row:last-child { border-bottom: none; }
-    .socials { display: flex; gap: 12px; margin-top: 16px; }
-    .social-link {
-      width: 40px; height: 40px; border-radius: 50%;
-      border: 1px solid var(--line);
-      display: inline-flex; align-items: center; justify-content: center;
-      color: var(--navy); text-decoration: none;
-    }
-    .social-link:hover { background: var(--navy); color: var(--gold-light); }
-    footer {
-      background: var(--navy);
-      color: #C7D1E0;
-      padding: 36px 0;
-      font-size: 0.88rem;
-    }
-    .mobile-bar {
-      position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
-      background: var(--navy);
-      border-top: 1px solid rgba(200, 153, 66, 0.35);
-      padding: 10px 14px;
-      display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
-    }
-    .mobile-bar .btn { width: 100%; padding: 11px; font-size: 0.86rem; }
-    @media (min-width: 768px) {
-      body { padding-bottom: 0; }
-      .nav-links { display: flex; }
-      .panel.active { grid-template-columns: 1.1fr 0.9fr; }
-      .visit-grid { grid-template-columns: 1fr 1fr; }
-      .mobile-bar { display: none; }
-    }
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
+}
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
+
+
+:root{--bg:#f8f5ee;--surface:#fff;--accent:#1c2f55;--ink:#17213a;--muted:#56607a;--line:#e2dccf;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Nunito Sans',-apple-system,sans-serif;--header-bg:rgba(248,245,238,.97);--brand:#1c2f55;--brand-ls:.12em;--footer-bg:#14213d;--concept-bg:#14213d;--price:#9a7426;--btn-bg:#1c2f55}
+.brand-name{font-family:var(--sans);font-weight:700;font-size:1.15rem;letter-spacing:.14em}
+@media (max-width:960px){.brand-name{font-size:1.02rem;letter-spacing:.06em}}
+.hero{position:relative;color:#fff;isolation:isolate;overflow:hidden;background:#14213d}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(12,20,40,.86),rgba(12,20,40,.55) 62%,rgba(12,20,40,.28))}
+.hero-in{padding:120px 0 100px}
+.hero h1{max-width:760px}
+.hero h1 em{font-style:italic;color:#e3c27a}
+.hero p{max-width:560px;font-size:1.14rem;color:#f3eee4}
+.eyebrow.light{color:#e3c27a}
+.btn-primary{background:#c9a24d;color:#14213d}
+.hero .btn-primary{background:#c9a24d;color:#14213d}
+.gallery3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.gallery3 figure{margin:0;position:relative;aspect-ratio:16/10}
+.gallery3 figcaption{position:absolute;left:12px;bottom:12px;background:#fff;color:#14213d;font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:4px}
+.story-narrow{max-width:780px}
+.menu-layout{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:start}
+.menu-grid.one{grid-template-columns:1fr}
+.panel-photos .photo{aspect-ratio:4/5;margin:0}
+.panel-photos figure[hidden]{display:none}
+.story{background:#14213d;color:#f4efe6}
+.story h2{color:#fff}
+.story p{color:#e4dccf;font-size:1.06rem}
+.story-photo{aspect-ratio:4/3}
+.story .btn-primary{background:#c9a24d;color:#14213d}
+.card .socials a{color:#1c2f55;border-color:#cfc6b4}
+.menu-note a,.dish a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:700}
+@media (max-width:860px){.gallery3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.gallery3 figure{margin:0;position:relative;aspect-ratio:16/10}
+.gallery3 figcaption{position:absolute;left:12px;bottom:12px;background:#fff;color:#14213d;font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:4px}
+.story-narrow{max-width:780px}
+.gallery3{grid-template-columns:1fr}.hero-in{padding:70px 0 56px}.hero-shade{background:rgba(12,20,40,.7)}}
+
   </style>
 </head>
-<body>
-  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
-
-  <header>
-    <div class="nav-wrap">
-      <a class="brand" href="#top">BANGKOK LOUNGE</a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#dining">Dining</a>
-        <a href="#visit">Hours &amp; Location</a>
-        <a class="btn btn-gold" href="https://www.bangkoklounge.com/reservation" target="_blank" rel="noopener">Book a Table</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <img class="hero-bg" src="https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=1600&q=80" alt="Authentic Thai dining dishes">
-      <div class="container hero-inner">
-        <div class="gold-rule"></div>
-        <h1>Authentic Thai Dining on Harpenden High Street</h1>
-        <p>Calm, welcoming Thai hospitality for midday business lunches, relaxed evening dinners and freshly cooked takeaway — without the clutter.</p>
-        <div class="hero-actions">
-          <a class="btn btn-gold" href="https://www.bangkoklounge.com/reservation" target="_blank" rel="noopener">Reserve a Table</a>
-          <a class="btn btn-ghost" href="tel:01582461282"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01582 461282</a>
-        </div>
-        <div class="hero-note">4.7 ★ (143 reviews) · 80 High Street, Harpenden AL5 2SP</div>
-      </div>
-    </section>
-
-    <section id="dining" class="pad">
-      <div class="container">
-        <div class="gold-rule"></div>
-        <h2 style="font-size: clamp(1.7rem, 4.5vw, 2.4rem); color: var(--navy); margin-bottom: 8px;">Dine With Us or Order Home</h2>
-        <p style="color: var(--muted); max-width: 58ch; margin: 0;">Whether you are joining us for lunch, hosting colleagues, or ordering an evening takeaway, everything is right where you need it.</p>
-
-        <div class="tabs" role="tablist">
-          <button class="tab-btn active" data-t="evening" role="tab" aria-selected="true">Evening Dining</button>
-          <button class="tab-btn" data-t="lunch" role="tab" aria-selected="false">Midday &amp; Business Lunch</button>
-          <button class="tab-btn" data-t="takeaway" role="tab" aria-selected="false">Takeaway</button>
-        </div>
-
-        <div class="panel active" id="p-evening">
-          <div>
-            <h3 style="font-size: 1.45rem; color: var(--navy); margin-bottom: 10px;">Relaxed Authentic Thai Evenings</h3>
-            <p style="color: var(--muted); margin: 0 0 18px;">Freshly balanced Thai curries, stir-fries, noodles and sharing starters cooked to order for couples, families and group celebrations.</p>
-            <a class="btn btn-navy" href="https://www.bangkoklounge.com/reservation" target="_blank" rel="noopener">Book Evening Table</a>
-          </div>
-          <img src="https://images.unsplash.com/photo-1562565652-a0d8f0c59eb4?auto=format&fit=crop&w=1000&q=80" alt="Thai dishes plated for evening dining">
-        </div>
-
-        <div class="panel" id="p-lunch">
-          <div>
-            <h3 style="font-size: 1.45rem; color: var(--navy); margin-bottom: 10px;">Lunch Service (12:00 – 14:30)</h3>
-            <p style="color: var(--muted); margin: 0 0 18px;">A calm High Street setting ideal for casual midday dining or client lunches in Harpenden. Call us or book online to reserve a lunch table.</p>
-            <a class="btn btn-navy" href="tel:01582461282"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call 01582 461282</a>
-          </div>
-          <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?auto=format&fit=crop&w=1000&q=80" alt="Fresh Thai curry bowl for lunch">
-        </div>
-
-        <div class="panel" id="p-takeaway">
-          <div>
-            <h3 style="font-size: 1.45rem; color: var(--navy); margin-bottom: 10px;">Fresh Thai Takeaway</h3>
-            <p style="color: var(--muted); margin: 0 0 18px;">Enjoy Bangkok Lounge at home. Order online or call our Harpenden team directly on 01582 461282 or 01582 469383.</p>
-            <a class="btn btn-navy" href="https://www.bangkoklounge.com/" target="_blank" rel="noopener">Order Online</a>
-          </div>
-          <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=1000&q=80" alt="Thai takeaway dishes">
-        </div>
-      </div>
-    </section>
-
-    <section id="visit" class="pad" style="padding-top: 12px;">
-      <div class="container visit-grid">
-        <div class="card">
-          <div class="gold-rule"></div>
-          <h2 style="font-size: 1.65rem; color: var(--navy); margin-bottom: 12px;">Opening Hours</h2>
-          <div class="hours-row"><span>Lunch Service</span><strong>12:00 – 14:30</strong></div>
-          <div class="hours-row"><span>Evening Service</span><strong>17:30 – 23:00</strong></div>
-          <p style="font-size: 0.88rem; color: var(--muted); margin: 14px 0 0;">All service hours shown clearly up front. For bank holidays or private group bookings, please call or email <a href="mailto:bookings@bangkoklounge.com">bookings@bangkoklounge.com</a>.</p>
-        </div>
-        <div class="card">
-          <div class="gold-rule"></div>
-          <h2 style="font-size: 1.65rem; color: var(--navy); margin-bottom: 12px;">Find &amp; Contact Us</h2>
-          <p style="margin: 0 0 10px; color: var(--muted);">80 High Street, Harpenden, Hertfordshire AL5 2SP</p>
-          <p style="margin: 0 0 6px;"><strong>Phone:</strong> <a href="tel:01582461282">01582 461282</a> / <a href="tel:01582469383">01582 469383</a></p>
-          <p style="margin: 0 0 12px;"><strong>Email:</strong> <a href="mailto:info@bangkoklounge.com">info@bangkoklounge.com</a> · <a href="mailto:bookings@bangkoklounge.com">bookings@bangkoklounge.com</a></p>
-          <div class="socials" aria-label="Bangkok Lounge social media">
-            <a class="social-link" href="https://www.facebook.com/BangkokLoungeHarpenden/" target="_blank" rel="noopener" aria-label="Bangkok Lounge on Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07c0 4.99 3.64 9.13 8.4 9.93v-7.03H7.73v-2.9h2.53V9.85c0-2.5 1.49-3.88 3.77-3.88 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.77l-.44 2.9h-2.33V22c4.76-.8 8.4-4.94 8.4-9.93z"/></svg></a>
-            <a class="social-link" href="https://www.instagram.com/bangkok_lounge/" target="_blank" rel="noopener" aria-label="Bangkok Lounge on Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.73 3.73 0 0 1-1.38-.9 3.73 3.73 0 0 1-.9-1.38c-.16-.43-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.12 1.38A5.87 5.87 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.12.66.66 1.33 1.08 2.12 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.87 5.87 0 0 0 2.12-1.38 5.87 5.87 0 0 0 1.38-2.12c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.87 5.87 0 0 0-1.38-2.12A5.87 5.87 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;">
-      <div>© 2026 Bangkok Lounge · 80 High Street, Harpenden AL5 2SP</div>
-      <div>Private concept preview</div>
-    </div>
-  </footer>
-
-  <div class="mobile-bar" role="region" aria-label="Quick actions">
-    <a class="btn btn-ghost" href="tel:01582461282"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
-    <a class="btn btn-gold" href="https://www.bangkoklounge.com/reservation" target="_blank" rel="noopener">Book Table</a>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
+<header class="site-header ">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top"><span class="brand-name">BANGKOK LOUNGE</span><span class="brand-sub">Thai Restaurant · Harpenden</span><span class="brand-sub brand-sub-m">Harpenden</span></a>
+    <nav class="nav-links" aria-label="Main"><a href="#menu">Menu</a><a href="#story">Our Kitchen</a><a href="#visit">Visit &amp; Hours</a></nav>
+    
+    <a class="btn btn-primary btn-book" href="https://www.bangkoklounge.com/reservation">Book a Table</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile"><a href="#menu">Menu</a><a href="#story">Our Kitchen</a><a href="#visit">Visit &amp; Hours</a><a class="btn btn-primary" href="https://www.bangkoklounge.com/reservation">Book a Table</a></nav>
+</header>
+<main>
+<section class="hero">
+  <img class="hero-bg" src="https://images.pexels.com/photos/37279442/pexels-photo-37279442.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Overhead Thai meal spread with red curry, stir-fried vegetables, rice, soup and iced Thai tea" style="object-position:50% 50%" fetchpriority="high" decoding="async">
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow light">80 High Street · Harpenden</span>
+    <h1>Authentic Thai dining on <em>Harpenden High Street</em></h1>
+    <p>Calm, welcoming Thai hospitality for midday business lunches, relaxed evening dinners and freshly cooked takeaway.</p>
+    <div class="actions"><a class="btn btn-primary" href="https://www.bangkoklounge.com/reservation">Reserve a Table</a><a class="btn btn-ghost-light" href="tel:01582461282">01582 461282</a></div>
+    <p class="hero-meta">4.7 ★ (143 reviews) · 80 High Street, Harpenden AL5 2SP</p>
+  </div>
+</section>
 
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head center"><span class="eyebrow">From our kitchen</span><h2>Thai Menu Highlights</h2><p>Sharing starters, fragrant curries, wok dishes and noodles, cooked to order by our chefs trained in Thailand.</p></div>
+    <div class="tabs center" role="tablist" data-tabs id="bk-tabs"><button class="tab" role="tab" id="b-start-tab" aria-controls="b-start" aria-selected="true" tabindex="0">Starters</button><button class="tab" role="tab" id="b-curry-tab" aria-controls="b-curry" aria-selected="false" tabindex="-1">Curries &amp; Wok</button><button class="tab" role="tab" id="b-lunch-tab" aria-controls="b-lunch" aria-selected="false" tabindex="-1">Lunch &amp; Takeaway</button></div>
+    <div class="panel " role="tabpanel" id="b-start" aria-labelledby="b-start-tab"><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Mixed Starter</h3><span class="price">£8.50 pp</span></div><p>A selection of spring rolls, chicken satay, fish cakes &amp; prawn on toast.</p></div><div class="dish"><div class="dish-top"><h3>Satay Gai</h3><span class="price">£7.95</span></div><p>Skewers of tender marinated chicken served with peanut sauce.</p></div><div class="dish"><div class="dish-top"><h3>Goong Tempura</h3><span class="price">£7.95</span></div><p>Deep fried crispy battered tiger prawns served with sweet Thai chilli sauce.</p></div><div class="dish"><div class="dish-top"><h3>Tod Mun Pla</h3><span class="price">£7.75</span></div><p>Thai style fish cake served with sweet chilli sauce.</p></div><div class="dish"><div class="dish-top"><h3>Tom Yum Soup</h3><span class="price">from £8.00</span></div><p>Classic Thai hot and spicy soup with mushroom, tomatoes, lemongrass, galangal.</p></div><div class="dish"><div class="dish-top"><h3>Tom Kha Soup</h3><span class="price">from £8.00</span></div><p>A classic coconut soup spiced with lemongrass, galangal, kaffir lime leafs and mushroom.</p></div></div></div>
+    <div class="panel " role="tabpanel" id="b-curry" aria-labelledby="b-curry-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Green Curry</h3><span class="price">from £11.95</span></div><p>Famous Thai green curry cooked in coconut milk with bamboo shoots, aubergine and fresh green herbs.</p></div><div class="dish"><div class="dish-top"><h3>Red Curry</h3><span class="price">from £11.95</span></div><p>Famous Thai red curry cooked in spiced coconut milk with vegetables and bamboo shoot.</p></div><div class="dish"><div class="dish-top"><h3>Panang Curry</h3><span class="price">from £11.95</span></div><p>Aromatic smooth panang curry cooked with coconut milk and kaffir lime leafs.</p></div><div class="dish"><div class="dish-top"><h3>Massaman Curry</h3><span class="price">from £11.95</span></div><p>A famous dish in the South of Thailand cooked slowly with coconut milk, potatoes and shallots.</p></div><div class="dish"><div class="dish-top"><h3>Pad Thai Rice Noodles</h3><span class="price">from £11.95</span></div><p>Stir-fried Thai rice noodles in tamarind sauce and bean sprout.</p></div><div class="dish"><div class="dish-top"><h3>Kra Prow</h3><span class="price">from £11.95</span></div><p>Stir-fried with crushed fresh garlic, chilli, long beans and Thai basil.</p></div><div class="dish"><div class="dish-top"><h3>Weeping Tiger Grill</h3><span class="price">£14.95</span></div><p>Marinated tender sirloin served with Crying Tiger sauce.</p></div><div class="dish"><div class="dish-top"><h3>Gai Yang Grill</h3><span class="price">£13.75</span></div><p>Marinated grilled chicken in chef’s special herbs served with sweet chilli sauce.</p></div></div></div>
+    <div class="panel " role="tabpanel" id="b-lunch" aria-labelledby="b-lunch-tab" hidden><div class="menu-grid">
+ <div class="dish"><div class="dish-top"><h3>Lunch service</h3><span class="price">12:00 – 14:30</span></div><p>A calm High Street setting for casual midday dining or client lunches in Harpenden.</p></div>
+ <div class="dish"><div class="dish-top"><h3>Evening service</h3><span class="price">17:30 – 23:00</span></div><p>Relaxed authentic Thai evenings for couples, families and group celebrations.</p></div>
+ <div class="dish"><div class="dish-top"><h3>Fresh Thai takeaway</h3><span class="price">10% off collection</span></div><p>Enjoy Bangkok Lounge at home. 10% off collection orders over £30. <a href="https://www.bangkoklounge.com/order-online">Order online</a> or call <a href="tel:01582461282">01582 461282</a>.</p></div>
+ <div class="dish"><div class="dish-top"><h3>Free delivery</h3><span class="price">Up to 3 miles</span></div><p>Free delivery within a 3 mile radius of Harpenden.</p></div>
+</div></div>
+    <div class="gallery3">
+      <figure class="photo"><img src="https://images.pexels.com/photos/39303527/pexels-photo-39303527.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Plate of pad Thai with prawns and beansprouts beside rice and a bowl of green curry" style="object-position:50% 50%" loading="lazy" decoding="async"><figcaption>Pad Thai &amp; green curry</figcaption></figure>
+      <figure class="photo"><img src="https://images.pexels.com/photos/41252409/pexels-photo-41252409.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Bowl of Thai green curry with chicken, aubergine and red chilli" style="object-position:50% 50%" loading="lazy" decoding="async"><figcaption>Thai green curry</figcaption></figure>
+      <figure class="photo"><img src="https://images.pexels.com/photos/35138090/pexels-photo-35138090.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Grilled Thai chicken with cucumber and a plate of spicy papaya salad" style="object-position:50% 50%" loading="lazy" decoding="async"><figcaption>Grilled chicken &amp; papaya salad</figcaption></figure>
+    </div>
+    <div class="menu-links center-links"><a class="btn btn-outline" href="https://www.bangkoklounge.com/order-online">See the Full Menu &amp; Order Online</a></div>
+  </div>
+</section>
+
+<section class="section story" id="story">
+  <div class="wrap story-narrow">
+    <div>
+      <span class="eyebrow light">Authentic Thai</span>
+      <h2>Fresh herbs, balanced flavours, genuine hospitality</h2>
+      <p>Our chefs, trained in Thailand, bring together traditional methods and fresh herbs, spices and carefully selected produce. Whether you dine with us or order a Thai takeaway to enjoy at home, each dish is prepared to capture the true essence of Thailand.</p>
+      <div class="actions"><a class="btn btn-primary" href="https://www.bangkoklounge.com/reservation">Book a Table</a></div>
+    </div>
+    
+  </div>
+</section>
+
+<section class="section" id="visit">
+  <div class="wrap visit-grid">
+    <div class="card"><span class="eyebrow">Opening hours</span><h2>When We're Open</h2><ul class="hours">
+      <li><span>Lunch service</span><span>12:00 – 14:30</span></li>
+      <li><span>Evening service</span><span>17:30 – 23:00</span></li>
+    </ul><p class="menu-note">For bank holidays or private group bookings, please call or email <a href="mailto:bookings@bangkoklounge.com">bookings@bangkoklounge.com</a>.</p></div>
+    <div class="card"><span class="eyebrow">Find us</span><h2>Contact &amp; Location</h2>
+      <ul class="contact-list"><li>80 High Street, Harpenden, Hertfordshire AL5 2SP</li><li>Phone: <a href="tel:01582461282">01582 461282</a> / <a href="tel:01582469383">01582 469383</a></li><li>Email: <a href="mailto:info@bangkoklounge.com">info@bangkoklounge.com</a> · <a href="mailto:bookings@bangkoklounge.com">bookings@bangkoklounge.com</a></li></ul>
+      <div class="socials"><a href="https://www.facebook.com/BangkokLoungeHarpenden/" target="_blank" rel="noopener" aria-label="Bangkok Lounge on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a><a href="https://www.instagram.com/bangkok_lounge/" target="_blank" rel="noopener" aria-label="Bangkok Lounge on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div><div class="foot-brand">BANGKOK LOUNGE</div><div class="foot-meta">80 High Street, Harpenden AL5 2SP · 01582 461282</div></div>
+    <div class="socials"><a href="https://www.facebook.com/BangkokLoungeHarpenden/" target="_blank" rel="noopener" aria-label="Bangkok Lounge on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a><a href="https://www.instagram.com/bangkok_lounge/" target="_blank" rel="noopener" aria-label="Bangkok Lounge on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© 2026 Bangkok Lounge · Harpenden</span><span>Private design concept by Apex Agentics — not an official site</span></div>
+</footer>
   <script>
-    const tBtns = document.querySelectorAll('.tab-btn');
-    const tPanels = document.querySelectorAll('.panel');
-    tBtns.forEach(b => b.addEventListener('click', () => {
-      tBtns.forEach(x => { x.classList.remove('active'); x.setAttribute('aria-selected', 'false'); });
-      tPanels.forEach(p => p.classList.remove('active'));
-      b.classList.add('active');
-      b.setAttribute('aria-selected', 'true');
-      document.getElementById('p-' + b.dataset.t).classList.add('active');
-    }));
-  </script>
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
+      });
+    });
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+</script>
 </body>
 </html>
