@@ -144,31 +144,90 @@ footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);paddin
 .visit{background:#f6efe6}
 @media (max-width:860px){.hero-grid,.pair{grid-template-columns:1fr;gap:28px}.hero{padding:32px 0}}
 
-  </style>
+  
+:root{--bg:#1c0a16;--surface:#2c1022;--accent:#e2b86a;--ink:#f8efe6;--muted:#e2cfc6;--line:#5a2a45;--header-bg:#4a0f38;--brand:#f3d38a;--brand-sub:#f0d9c8;--footer-bg:#120610;--concept-bg:#120610;--price:#f0c978;--nav-fg:#f8efe6;--btn-bg:#a3166a;--btn-fg:#fff;--outline:#e2b86a;--surface-2:#2a0f20;--input-bg:#fff;--tab-line:#7a4460;--tab-fg:#f8efe6;--tab-on-bg:#a3166a;--social-line:rgba(243,211,138,.45);--social-fg:#f3d38a}
+body{background:var(--bg);color:var(--ink)}
+.site-header{border-bottom:1px solid #6d1d52}
+.nav-links a:hover{color:#f3d38a}
+.burger{border-color:rgba(243,211,138,.6);color:#f3d38a}
+.btn-primary{background:#a3166a;color:#fff}
+.btn-primary:hover{background:#c21d7e}
+.btn-outline{border-color:#e2b86a;color:#f3d38a}
+.btn-outline:hover{background:rgba(226,184,106,.12)}
+.hero{background:radial-gradient(900px 480px at 85% 10%,#5a1444 0%,#2a0c20 55%,#1c0a16 100%);color:#f8efe6;padding:64px 0 48px}
+.hero h1{color:#fff}
+.hero h1 em{color:#f0c978}
+.hero-kicker{font-family:var(--serif);font-size:1.45rem;color:#f3d38a;margin:-.2em 0 .6em}
+.hero .lead{color:#ecdcd2}
+.hero-line{color:#e2cfc6}
+.hero-line a,.lead a{color:#f3d38a}
+.hero-img{box-shadow:0 24px 60px rgba(0,0,0,.45);border:1px solid rgba(226,184,106,.35)}
+.offers{background:#260c1e}
+.offers h2,.section-head h2{color:#f3d38a}
+.offer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.offer{position:relative;border-radius:16px;padding:26px 20px 20px;border:1px solid rgba(226,184,106,.45);color:#fff;min-width:0}
+.offer h3{font-family:var(--serif);color:#f6d98f;font-size:1.45rem;margin:0 0 8px}
+.offer p{margin:0 0 8px;color:#f8efe6;font-size:.95rem}
+.offer-big{font-family:var(--serif);font-size:2.3rem;font-weight:700;line-height:1;color:#fff;margin:6px 0 10px!important}
+.offer-big span{display:block;font-family:var(--sans);font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#f6d98f;margin-top:6px}
+.offer-small{font-size:.86rem!important;color:#f1ddd4!important}
+.offer-no{position:absolute;top:12px;right:14px;width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:700;background:rgba(255,255,255,.16);color:#fff}
+.offer-1{background:linear-gradient(160deg,#7a1248,#4d0b2e)}
+.offer-2{background:linear-gradient(160deg,#123a5c,#0b2238)}
+.offer-3{background:linear-gradient(160deg,#4b1658,#2c0c36)}
+.offer-4{background:linear-gradient(160deg,#7a1a1a,#4a0e0e)}
+.tab{color:#f8efe6}
+.card{background:#2c1022;border-color:#5a2a45;color:#f8efe6}
+.card .socials a{color:#f3d38a;border-color:#7a4460}
+.dining{background:#2a0c20}
+.visit{background:#160812}
+.highlights{background:#1c0a16}
+.form.card{background:#2c1022}
+.form label{color:#f8efe6}
+.book, #book{background:#1c0a16}
+h2,h3{color:inherit}
+.menu-note{color:var(--muted)}
+@media (max-width:1000px){.offer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.offer-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body id="top">
   <div class="concept">Private design concept by Apex Agentics — not an official site</div>
 <header class="site-header ">
   <div class="wrap nav-wrap">
     <a class="brand" href="#top"><span class="brand-name">Raj Garden</span><span class="brand-sub">Indian Restaurant · Bushey</span><span class="brand-sub brand-sub-m">Bushey · Indian</span></a>
-    <nav class="nav-links" aria-label="Main"><a href="#menu">Menu</a><a href="#dining">Dining Room</a><a href="#book">Book a Table</a><a href="#visit">Visit &amp; Hours</a></nav>
+    <nav class="nav-links" aria-label="Main"><a href="#offers">Offers</a><a href="#menu">Menu</a><a href="#dining">Dining Room</a><a href="https://rajgardenbushey.co.uk/awards">Awards</a><a href="https://rajgardenbushey.co.uk/gallery">Gallery</a><a href="#visit">Visit &amp; Hours</a></nav>
     
     <a class="btn btn-primary btn-book" href="#book">Book a Table</a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
-  <nav class="drawer" id="drawer" aria-label="Mobile"><a href="#menu">Menu</a><a href="#dining">Dining Room</a><a href="#book">Book a Table</a><a href="#visit">Visit &amp; Hours</a><a class="btn btn-primary" href="#book">Book a Table</a></nav>
+  <nav class="drawer" id="drawer" aria-label="Mobile"><a href="#offers">Offers</a><a href="#menu">Menu</a><a href="#dining">Dining Room</a><a href="https://rajgardenbushey.co.uk/awards">Awards</a><a href="https://rajgardenbushey.co.uk/gallery">Gallery</a><a href="#visit">Visit &amp; Hours</a><a class="btn btn-primary" href="#book">Book a Table</a></nav>
 </header>
 <main>
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">217–219 Park Avenue · Bushey · 4.6 ★ (164 reviews)</span>
-      <h1>An opulent Indian dining experience <em>in Bushey</em></h1>
+      <span class="eyebrow">Welcome to Raj Garden · Bushey · Est. 1997</span>
+      <h1>Best quality and <em>tasty food</em></h1>
+      <p class="hero-kicker">Best Indian restaurant &amp; takeaway in Bushey</p>
       <p class="lead">Welcome to Raj Garden — pairing fresh seasonal produce, exotic vegetables and time-honoured Indian recipes for a memorable evening in our dining room or a freshly cooked takeaway at home.</p>
-      <div class="actions"><a class="btn btn-primary" href="#book">Reserve a Table</a><a class="btn btn-outline" href="https://rajgardenbushey.co.uk/order">Order Takeaway</a></div>
+      <div class="actions"><a class="btn btn-primary" href="https://rajgardenbushey.co.uk/order">Order Online</a><a class="btn btn-outline" href="https://rajgardenbushey.co.uk/reservation">Book a Table</a></div>
       <p class="hero-line">Direct line: <a href="tel:01923493939">01923 493939</a> · 217–219 Park Avenue, Bushey, WD23 2DQ</p>
     </div>
     <div class="photo hero-img"><img src="https://images.pexels.com/photos/28674660/pexels-photo-28674660.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Chicken biryani in a dark bowl with a chicken drumstick, herbs and a bowl of curry sauce beside it" style="object-position:50% 50%" fetchpriority="high" decoding="async"></div>
+  </div>
+</section>
+
+<section class="section offers" id="offers">
+  <div class="wrap">
+    <div class="section-head center"><span class="eyebrow">Great food · Great prices · Every time</span><h2>Our Current Offers</h2></div>
+    <div class="offer-grid">
+      <article class="offer offer-1"><span class="offer-no">1</span><h3>Collection Offer</h3><p class="offer-big">10% <span>discount on collection</span></p><p>10% discount on collected orders over £10.00.</p></article>
+      <article class="offer offer-2"><span class="offer-no">2</span><h3>Delivery Offer</h3><p class="offer-big">£10.00</p><p>On orders over £10.00, within a 3-mile radius.</p></article>
+      <article class="offer offer-3"><span class="offer-no">3</span><h3>Special Gourmet Night</h3><p class="offer-big">£15.95 <span>per person</span></p><p>Every Tuesday 5:30 PM – 11:00 PM and every Sunday 5:00 PM – 10:00 PM.</p><p>Choose from: 1 starter, 1 main course, 1 side dish, rice or naan, coffee.</p><p class="offer-small">Extras: lamb chops, fish and duck dishes £3.50 extra. Container charge £1.00.</p></article>
+      <article class="offer offer-4"><span class="offer-no">4</span><h3>Special Thali Nights</h3><p class="offer-big">£15.95 <span>per person</span></p><p>Every Wednesday. Choice of 3 thalis. Includes a coffee or vanilla ice cream.</p><p class="offer-small">King prawn dishes £3.50 extra.</p></article>
+    </div>
+    <div class="menu-links center-links"><a class="btn btn-primary" href="https://rajgardenbushey.co.uk/order">Order Now</a></div>
   </div>
 </section>
 
@@ -186,18 +245,25 @@ footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);paddin
 
 <section class="section dining" id="dining">
   <div class="wrap split">
-    <div class="photo feature"><img src="https://images.pexels.com/photos/29173114/pexels-photo-29173114.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Platter of chicken tikka pieces with onion, herbs and a green chutney dip" style="object-position:50% 50%" loading="lazy" decoding="async"></div>
+    <div class="photo feature"><img src="https://images.pexels.com/photos/29173114/pexels-photo-29173114.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Platter of chicken tikka pieces with onion, herbs and a green chutney dip" style="object-position:50% 50%" loading="eager" decoding="async"></div>
     <div>
       <span class="eyebrow light">Dine with us</span>
       <h2>A smart, warm welcome on Park Avenue</h2>
       <p>Raj Garden presents a smart, dynamic and happy service to all our customers. Our menu combines traditional Indian flavours with contemporary styles, prepared with great care and attention to detail.</p>
-      <p>Join us in the dining room, or order a freshly cooked takeaway to enjoy at home — collection and delivery orders currently enjoy 10% off, with a minimum order of £10.</p>
+      <p>Join us in the dining room, or order a freshly cooked takeaway to enjoy at home. Collection orders over £10.00 enjoy 10% off.</p>
       <div class="actions"><a class="btn btn-gold" href="tel:01923493939">Call 01923 493939</a></div>
     </div>
   </div>
   <div class="wrap pair">
-    <div class="photo"><img src="https://images.pexels.com/photos/33430559/pexels-photo-33430559.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Indian thali tray with naan, bowls of dal and curry, rice and chutneys" style="object-position:50% 50%" loading="lazy" decoding="async"></div>
-    <div class="photo"><img src="https://images.pexels.com/photos/35066807/pexels-photo-35066807.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Bowl of butter chicken curry with cucumber slices and a folded napkin" style="object-position:50% 50%" loading="lazy" decoding="async"></div>
+    <div class="photo"><img src="https://images.pexels.com/photos/33430559/pexels-photo-33430559.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Indian thali tray with naan, bowls of dal and curry, rice and chutneys" style="object-position:50% 50%" loading="eager" decoding="async"></div>
+    <div class="photo"><img src="https://images.pexels.com/photos/35066807/pexels-photo-35066807.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Bowl of butter chicken curry with cucumber slices and a folded napkin" style="object-position:50% 50%" loading="eager" decoding="async"></div>
+  </div>
+</section>
+
+<section class="section highlights" id="gallery">
+  <div class="wrap">
+    <div class="section-head center"><span class="eyebrow">Awards &amp; gallery</span><h2>See more of Raj Garden</h2><p>Browse our awards and our gallery on the Raj Garden website.</p></div>
+    <div class="menu-links center-links"><a class="btn btn-outline" href="https://rajgardenbushey.co.uk/awards">View Our Awards</a><a class="btn btn-outline" href="https://rajgardenbushey.co.uk/gallery">View Our Gallery</a></div>
   </div>
 </section>
 
