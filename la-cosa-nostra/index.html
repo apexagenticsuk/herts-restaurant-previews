@@ -1,377 +1,288 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Family-run Italian trattoria on Lattimore Road, St Albans, serving home-cooked Italian food for 25 years.">
   <title>La Cosa Nostra — Authentic Italian Restaurant, St Albans</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238f2d24'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23f6efe4'%3EC%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --cream: #f6f5f1;
-      --paper: #ffffff;
-      --terracotta: #b53324;
-      --terracotta-dark: #8e2418;
-      --cypress: #244b36;
-      --espresso: #231b18;
-      --muted: #5d534f;
-      --line: #e5dfd5;
-    }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'DM Sans', -apple-system, sans-serif;
-      background: var(--cream);
-      color: var(--espresso);
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-    .concept-bar {
-      background: var(--espresso); color: #e8ded5; text-align: center;
-      font-size: 12px; padding: 7px 14px;
-    }
-    .concept-bar strong { color: #ffffff; }
-    header {
-      position: sticky; top: 0; z-index: 40;
-      background: rgba(246,245,241,0.96); backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
-    }
-    .nav {
-      max-width: 1120px; margin: 0 auto; padding: 14px 20px;
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    }
-    .logo { text-decoration: none; }
-    .logo-main {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 1.55rem; font-weight: 700; color: var(--cypress); line-height: 1.1; display: block;
-    }
-    .logo-sub { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--terracotta); }
-    .nav-links { display: none; gap: 24px; }
-    .nav-links a { text-decoration: none; color: var(--espresso); font-weight: 500; font-size: 0.92rem; }
-    .nav-links a:hover { color: var(--terracotta); }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 11px 20px; border-radius: 10px; font-weight: 600; font-size: 0.9rem;
-      text-decoration: none; transition: all 0.2s ease; cursor: pointer; border: none; white-space: nowrap;
-    }
-    .btn-red { background: var(--terracotta); color: #ffffff; }
-    .btn-red:hover { background: var(--terracotta-dark); }
-    .btn-green { background: var(--cypress); color: #ffffff; }
-    .btn-green:hover { background: #1a3828; }
-    .btn-light { background: rgba(255,255,255,0.14); color: #ffffff; border: 1px solid rgba(255,255,255,0.35); }
-    .btn-light:hover { background: rgba(255,255,255,0.24); }
-    .btn-sm { padding: 9px 14px; font-size: 0.84rem; }
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
+}
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-    /* Hero */
-    .hero {
-      position: relative; min-height: 540px; display: flex; align-items: center;
-      background:
-        linear-gradient(105deg, rgba(28,20,17,0.88) 0%, rgba(28,20,17,0.68) 55%, rgba(28,20,17,0.42) 100%),
-        url('https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
-      color: #ffffff; padding: 64px 20px;
-    }
-    .hero-inner { max-width: 1120px; margin: 0 auto; width: 100%; }
-    .hero-tag {
-      display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.14em;
-      text-transform: uppercase; color: #f6d5c8; margin-bottom: 14px;
-    }
-    .hero h1 {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 700; line-height: 1.08;
-      max-width: 650px; margin-bottom: 16px;
-    }
-    .hero h1 em { font-style: italic; font-weight: 500; color: #f3c4b2; }
-    .hero p { font-size: 1.04rem; color: #ebe4dc; max-width: 540px; margin-bottom: 28px; }
-    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px; }
-    .hero-strip {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px;
-      background: rgba(255,255,255,0.1); backdrop-filter: blur(8px);
-      border: 1px solid rgba(255,255,255,0.18); border-radius: 14px; padding: 16px 20px;
-      max-width: 780px; font-size: 0.88rem;
-    }
-    .hero-strip strong { display: block; color: #f3c4b2; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 2px; }
 
-    /* Weekly offers band */
-    .offers { background: var(--cypress); color: #ffffff; padding: 36px 20px; }
-    .offers-inner {
-      max-width: 1120px; margin: 0 auto;
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px;
-    }
-    .offer-box {
-      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16);
-      border-radius: 14px; padding: 20px 22px; display: flex; justify-content: space-between; align-items: center; gap: 14px;
-    }
-    .offer-box h3 { font-family: 'Playfair Display', serif; font-size: 1.3rem; margin-bottom: 4px; }
-    .offer-box p { font-size: 0.88rem; color: #d5e6dc; }
-    .offer-price { font-size: 1.35rem; font-weight: 700; color: #f9d9c8; white-space: nowrap; }
+:root{--bg:#fbf6ee;--surface:#fffdf9;--accent:#8f2d24;--accent-dark:#72221b;--ink:#2a211c;--muted:#6b5d53;--line:#e6dccd;--serif:'Libre Baskerville',Georgia,serif;--sans:'Source Sans 3',-apple-system,sans-serif;--header-bg:rgba(251,246,238,.97);--brand:#72221b;--footer-bg:#241a16;--concept-bg:#241a16;--btn-radius:4px;--tab-radius:4px;--img-radius:6px;--card-radius:6px;--hw:700}
+.brand-name{font-style:italic}
+.btn-primary{background:#8f2d24}
+.hero{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(28,16,12,.86) 0%,rgba(28,16,12,.66) 55%,rgba(28,16,12,.35) 100%)}
+.hero-in{padding:110px 0 90px;max-width:1160px}
+.hero h1{max-width:720px;font-size:clamp(2.6rem,6.4vw,4.8rem)}
+.hero h1 em{font-style:italic;color:#f1d3a3}
+.hero p{max-width:560px;font-size:1.15rem;color:#f4ebe1}
+.eyebrow.light{color:#f1d3a3}
+.hero-facts{list-style:none;padding:22px 0 0;margin:40px 0 0;border-top:1px solid rgba(255,255,255,.25);display:flex;gap:40px;flex-wrap:wrap}
+.hero-facts li{display:flex;flex-direction:column}
+.hero-facts span{color:#e6d8ca;font-size:.95rem}
+.offers{background:#f3eadb;padding:0}
+.offers-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.offer{padding:44px 40px;border-left:4px solid #2f5d3a}
+.offer.alt{border-left-color:#8f2d24}
+.offer h2{font-size:2rem;margin-bottom:.3em}
+.offer-k{font:700 .74rem/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.offer-p strong{font-family:var(--serif);font-size:1.6rem;color:var(--accent)}
+.offer-p span{color:var(--muted);margin-left:6px}
+.tab{border-radius:4px}
+.center-links{justify-content:center}
+.dish a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:600}
+.story{background:#2b3a2e;color:#f6efe4}
+.story h2{color:#fff}
+.story p{color:#e3dccd;font-size:1.06rem}
+.photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.photo-pair .photo{aspect-ratio:4/3}
+.photo-pair .wide{grid-column:1/-1;aspect-ratio:21/9}
+.card{box-shadow:0 10px 30px rgba(60,40,20,.06)}
+@media (max-width:860px){.offers-grid{grid-template-columns:1fr}.offer{padding:32px 22px}.hero-in{padding:64px 0 56px}.hero-shade{background:rgba(28,16,12,.74)}}
 
-    section { padding: 64px 20px; }
-    .container { max-width: 1120px; margin: 0 auto; }
-    .sec-head { text-align: center; max-width: 640px; margin: 0 auto 34px; }
-    .sec-kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--terracotta); margin-bottom: 8px; }
-    .sec-head h2 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4.5vw, 2.8rem); line-height: 1.15; margin-bottom: 10px; }
-    .sec-head p { color: var(--muted); }
-
-    /* Menu tabs */
-    .tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 28px; }
-    .tab {
-      padding: 10px 18px; border-radius: 10px; border: 1px solid var(--line);
-      background: var(--paper); color: var(--espresso); font-family: inherit;
-      font-weight: 600; font-size: 0.9rem; cursor: pointer; transition: all 0.2s;
-    }
-    .tab.active { background: var(--terracotta); color: #ffffff; border-color: var(--terracotta); }
-    .panel { display: none; }
-    .panel.active { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
-    .item {
-      background: var(--paper); border: 1px solid var(--line); border-radius: 12px;
-      padding: 18px 20px;
-    }
-    .item-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 6px; }
-    .item h3 { font-size: 1rem; font-weight: 700; }
-    .item .p { font-weight: 700; color: var(--terracotta); white-space: nowrap; }
-    .item p { font-size: 0.88rem; color: var(--muted); }
-
-    .pdf-bar {
-      margin-top: 26px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;
-    }
-    .pdf-link {
-      font-size: 0.88rem; font-weight: 600; color: var(--cypress);
-      background: var(--paper); border: 1px solid var(--line); padding: 9px 16px; border-radius: 999px;
-      text-decoration: none;
-    }
-    .pdf-link:hover { border-color: var(--cypress); }
-
-    /* Story & Gallery */
-    .trattoria { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-    .split { display: grid; gap: 28px; align-items: center; }
-    .photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .photo-pair img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 14px; display: block; }
-
-    /* Contact & Hours */
-    .visit { display: grid; gap: 20px; }
-    .card { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 26px; }
-    .card h3 { font-family: 'Playfair Display', serif; font-size: 1.55rem; color: var(--cypress); margin-bottom: 14px; }
-    .hours { list-style: none; display: grid; gap: 10px; font-size: 0.93rem; }
-    .hours li { display: flex; justify-content: space-between; gap: 12px; padding-bottom: 8px; border-bottom: 1px dashed var(--line); }
-    .hours li:last-child { border-bottom: none; padding-bottom: 0; }
-
-    footer { background: var(--espresso); color: #d8cfc7; padding: 40px 20px 28px; }
-    .foot-top {
-      max-width: 1120px; margin: 0 auto;
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px;
-    }
-    .socials { display: flex; gap: 10px; }
-    .socials a {
-      width: 40px; height: 40px; border-radius: 50%;
-      background: rgba(255,255,255,0.1); color: #ffffff;
-      display: inline-flex; align-items: center; justify-content: center;
-    }
-    .socials a:hover { background: var(--terracotta); }
-    .foot-bottom {
-      max-width: 1120px; margin: 22px auto 0; padding-top: 16px;
-      border-top: 1px solid rgba(255,255,255,0.12);
-      font-size: 0.8rem; color: #a79c93;
-      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
-    }
-
-    @media (min-width: 820px) {
-      .nav-links { display: flex; }
-      .split { grid-template-columns: 1fr 1fr; }
-      .visit { grid-template-columns: 1.1fr 0.9fr; }
-    }
   </style>
 </head>
-<body>
-  <div class="concept-bar">Private design concept by <strong>Apex Agentics</strong> — not an official site</div>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
+<header class="site-header ">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top"><span class="brand-name">La Cosa Nostra</span><span class="brand-sub">St Albans · Est. 25 Years</span></a>
+    <nav class="nav-links" aria-label="Main"><a href="#offers">Weekly Offers</a><a href="#menu">Menu</a><a href="#story">About Us</a><a href="#contact">Book &amp; Visit</a></nav>
+    
+    <a class="btn btn-primary btn-book" href="tel:01727832658">Book a Table</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile"><a href="#offers">Weekly Offers</a><a href="#menu">Menu</a><a href="#story">About Us</a><a href="#contact">Book &amp; Visit</a><a class="btn btn-primary" href="tel:01727832658">Book a Table</a></nav>
+</header>
+<main>
+<section class="hero">
+  <img class="hero-bg" src="https://images.pexels.com/photos/36909413/pexels-photo-36909413.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Warm Italian trattoria dining room with green walls, an arched window with wooden shutters and laid tables" style="object-position:50% 50%" fetchpriority="high" decoding="async">
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow light">Family-run Italian trattoria · Lattimore Road</span>
+    <h1>There is a place <em>like home.</em></h1>
+    <p>Serving authentic, home-cooked Italian food in the heart of St Albans for 25 years. Fresh pasta, crisp pizzas, classic antipasti and fine Italian wines — Buon appetito.</p>
+    <div class="actions"><a class="btn btn-primary" href="tel:01727832658">Call to Reserve: 01727 832658</a><a class="btn btn-ghost-light" href="mailto:lacosanostraltd@gmail.com?subject=Table%20Booking%20%E2%80%94%20La%20Cosa%20Nostra">Email a Table Request</a></div>
+    <ul class="hero-facts"><li><strong>62 Lattimore Road</strong><span>St Albans, AL1 3XR</span></li><li><strong>Lunch &amp; dinner</strong><span>Mon–Sat lunch &amp; evening · Sun lunch</span></li><li><strong>Festive dining</strong><span>Buon Natale · Christmas Set Menu 2026</span></li></ul>
+  </div>
+</section>
 
-  <header>
-    <div class="nav">
-      <a class="logo" href="#">
-        <span class="logo-main">La Cosa Nostra</span>
-        <span class="logo-sub">St Albans · Est. 25 Years</span>
-      </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#offers">Weekly Offers</a>
-        <a href="#menu">Menu</a>
-        <a href="#story">About Us</a>
-        <a href="#contact">Book &amp; Visit</a>
-      </nav>
-      <a class="btn btn-red btn-sm" href="tel:01727832658">Call 01727 832658</a>
+<section class="offers" id="offers">
+  <div class="wrap offers-grid">
+    <article class="offer"><span class="offer-k">7 days a week</span><h2>Lunch Special</h2><p>Choose any classic pizza or freshly cooked pasta for lunch.</p><p class="offer-p"><strong>£8.90 / £12.90</strong> <span>1 or 2 courses</span></p></article>
+    <article class="offer alt"><span class="offer-k">Every Thursday</span><h2>Thursday Fish Night</h2><p>Includes mixed olives on arrival and a bottle of white or red wine.</p><p class="offer-p"><strong>£27.95</strong> <span>per person</span></p></article>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head center"><span class="eyebrow">La cucina</span><h2>Explore Our Menu</h2><p>From classic antipasti and homemade pasta to prime meat, fresh fish and traditional Italian dolci. Gluten-free pasta available.</p></div>
+    <div class="tabs center" role="tablist" data-tabs id="lcn-tabs"><button class="tab" role="tab" id="t-anti-tab" aria-controls="t-anti" aria-selected="true" tabindex="0">Antipasti &amp; Starters</button><button class="tab" role="tab" id="t-pasta-tab" aria-controls="t-pasta" aria-selected="false" tabindex="-1">Pasta &amp; Pizza</button><button class="tab" role="tab" id="t-meat-tab" aria-controls="t-meat" aria-selected="false" tabindex="-1">Meat &amp; Fish</button><button class="tab" role="tab" id="t-dolci-tab" aria-controls="t-dolci" aria-selected="false" tabindex="-1">Dolci &amp; Drinks</button></div>
+    <div class="panel " role="tabpanel" id="t-anti" aria-labelledby="t-anti-tab"><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Calamari Fritti</h3><span class="price">£8.50</span></div><p>Crisp deep-fried squid served golden with fresh lemon.</p></div><div class="dish"><div class="dish-top"><h3>Prosciutto di Parma e Melone</h3><span class="price">£7.50</span></div><p>Delicate Parma ham paired with sweet chilled melon.</p></div><div class="dish"><div class="dish-top"><h3>Melanzane Parmigiana (v)</h3><span class="price">£8.50</span></div><p>Oven-baked aubergine layered with rich tomato sauce and Parmesan.</p></div><div class="dish"><div class="dish-top"><h3>Bruschetta Pomodoro (v)</h3><span class="price">£7.50</span></div><p>Toasted rustic bread topped with ripe tomatoes, garlic and basil.</p></div><div class="dish"><div class="dish-top"><h3>Gamberoni Piccante</h3><span class="price">£11.90</span></div><p>Sautéed king prawns with tomato and chilli, served with rustic bread.</p></div><div class="dish"><div class="dish-top"><h3>Italian Salami Board</h3><span class="price">£10.90</span></div><p>A generous selection of cured Italian meats and marinated vegetables.</p></div></div></div>
+    <div class="panel " role="tabpanel" id="t-pasta" aria-labelledby="t-pasta-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Fusilli Cosa Nostra (v)</h3><span class="price">£13.50</span></div><p>Our signature house vegetarian pasta favourite.</p></div><div class="dish"><div class="dish-top"><h3>Lasagne</h3><span class="price">£14.50</span></div><p>Traditional oven-baked Italian lasagne layered with rich ragù and béchamel.</p></div><div class="dish"><div class="dish-top"><h3>Spaghetti Bolognese</h3><span class="price">£12.90</span></div><p>Slow-simmered traditional beef ragù tossed with spaghetti.</p></div><div class="dish"><div class="dish-top"><h3>Penne Arrabbiata (v)</h3><span class="price">£11.90</span></div><p>Penne pasta in a lively tomato, garlic and fresh chilli sauce.</p></div><div class="dish"><div class="dish-top"><h3>Pizza Margherita (v)</h3><span class="price">£10.90</span></div><p>Classic crisp base with rich tomato sauce and melted mozzarella.</p></div><div class="dish"><div class="dish-top"><h3>Pizza al Trice (v)</h3><span class="price">£6.30</span></div><p>Three-in-one sharing pizza with mozzarella, garlic, tomato and Parmesan.</p></div></div></div>
+    <div class="panel " role="tabpanel" id="t-meat" aria-labelledby="t-meat-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Rib Eye Steak</h3><span class="price">£22.90</span></div><p>Prime rib eye steak served with a creamy peppercorn and brandy sauce.</p></div><div class="dish"><div class="dish-top"><h3>Filetto Emiliana</h3><span class="price">£26.90</span></div><p>Tender fillet steak in a rich blue cheese, cream and brandy sauce.</p></div><div class="dish"><div class="dish-top"><h3>Vitello Milanese</h3><span class="price">£19.90</span></div><p>Escalope of veal in golden breadcrumbs served with homemade spaghetti Bolognese.</p></div><div class="dish"><div class="dish-top"><h3>Branzino alla Griglia</h3><span class="price">£19.90</span></div><p>Grilled whole sea bass marinated with Mediterranean herbs and olive oil.</p></div><div class="dish"><div class="dish-top"><h3>Costolette di Agnello</h3><span class="price">£24.90</span></div><p>Pan-fried lamb cutlets with rosemary and a rich red wine jus.</p></div><div class="dish"><div class="dish-top"><h3>Pollo Siciliana</h3><span class="price">£16.90</span></div><p>Chicken breast with roasted red peppers, olives, onion and chilli in a rich tomato sauce.</p></div></div></div>
+    <div class="panel " role="tabpanel" id="t-dolci" aria-labelledby="t-dolci-tab" hidden><div class="menu-grid">
+ <div class="dish"><div class="dish-top"><h3>Classic Italian Dolci</h3><span class="price">Fresh daily</span></div><p>Featuring homemade Tiramisu, Cassata Siciliana and traditional Italian ice creams.</p></div>
+ <div class="dish"><div class="dish-top"><h3>Extensive Drinks &amp; Wine List</h3><span class="price">Cellar</span></div><p>Fine Italian reds, crisp whites, Prosecco and digestifs paired to complement every course.</p></div>
+ <div class="dish"><div class="dish-top"><h3>Buon Natale — Christmas 2026</h3><span class="price">Festive</span></div><p>Celebrate the festive season with classic pasta dishes, celebratory mains and fine wines. <a href="https://lacosanostraltd.co.uk/assets/files/CHRISTMAS-SETMENU2026.pdf">Christmas Set Menu 2026 (PDF)</a></p></div>
+</div></div>
+    <div class="menu-links center-links"><a class="btn btn-outline" href="https://lacosanostraltd.co.uk/assets/files/la-costranostramenu.pdf">Main Menu (PDF)</a><a class="btn btn-outline" href="https://lacosanostraltd.co.uk/assets/files/dessert-menuA5.pdf">Dessert Menu (PDF)</a><a class="btn btn-outline" href="https://lacosanostraltd.co.uk/assets/files/DRINKS-menuA4.pdf">Drinks Menu (PDF)</a></div>
+  </div>
+</section>
+
+<section class="section story" id="story">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow light">25 years in St Albans</span>
+      <h2>Warm family hospitality, timeless Italian recipes.</h2>
+      <p>For a quarter of a century, La Cosa Nostra on Lattimore Road has been a neighbourhood favourite for relaxed lunches, celebratory dinners and Sunday family gatherings. Whether you’re popping in for our weekday lunch special, sharing antipasti over a bottle of Chianti, or booking a table for a birthday, you’ll always receive a warm welcome.</p>
     </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-inner">
-        <span class="hero-tag">Family-Run Italian Trattoria · Lattimore Road</span>
-        <h1>There is a place <em>like home.</em></h1>
-        <p>Serving authentic, home-cooked Italian food in the heart of St Albans for 25 years. Fresh pasta, crisp pizzas, classic antipasti and fine Italian wines — Buon appetito.</p>
-        <div class="hero-btns">
-          <a class="btn btn-red" href="tel:01727832658">Call to Reserve: 01727 832658</a>
-          <a class="btn btn-light" href="mailto:lacosanostraltd@gmail.com?subject=Table%20Booking%20Enquiry%20%E2%80%94%20La%20Cosa%20Nostra">Email a Table Request</a>
-        </div>
-        <div class="hero-strip">
-          <div><strong>Address</strong>62 Lattimore Road, St Albans, AL1 3XR</div>
-          <div><strong>Lunch &amp; Dinner</strong>Mon–Sat Lunch &amp; Eve · Sun Lunch</div>
-          <div><strong>Festive Dining</strong>Buon Natale · Christmas Set Menu 2026</div>
-        </div>
-      </div>
-    </section>
-
-    <div class="offers" id="offers">
-      <div class="offers-inner">
-        <div class="offer-box">
-          <div>
-            <h3>7 Days a Week Lunch Special</h3>
-            <p>Choose any classic pizza or freshly cooked pasta for lunch.</p>
-          </div>
-          <div class="offer-price">£8.90 / £12.90<div style="font-size:0.72rem;font-weight:500;color:#d5e6dc;">1 or 2 courses</div></div>
-        </div>
-        <div class="offer-box">
-          <div>
-            <h3>Thursday Fish Night</h3>
-            <p>Includes mixed olives on arrival and a bottle of white or red wine.</p>
-          </div>
-          <div class="offer-price">£27.95</div>
-        </div>
-      </div>
+    <div class="photo-pair">
+      <div class="photo"><img src="https://images.pexels.com/photos/31209583/pexels-photo-31209583.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Bowl of pasta in tomato sauce beside a glass of red wine on an outdoor trattoria table" style="object-position:50% 50%" loading="lazy" decoding="async"></div>
+      <div class="photo"><img src="https://images.pexels.com/photos/29174061/pexels-photo-29174061.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Baked Italian pasta slice topped with tomato sauce and basil, with a small bowl of sauce beside it" style="object-position:50% 55%" loading="lazy" decoding="async"></div>
+      <div class="photo wide"><img src="https://images.pexels.com/photos/31637793/pexels-photo-31637793.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Spaghetti in tomato sauce twirled on a fork in a blue-patterned bowl" style="object-position:50% 50%" loading="lazy" decoding="async"></div>
     </div>
+  </div>
+</section>
 
-    <section id="menu">
-      <div class="container">
-        <div class="sec-head">
-          <div class="sec-kicker">La Cucina</div>
-          <h2>Explore Our Menu</h2>
-          <p>Easy to browse on your phone — from classic antipasti and homemade pasta to prime meat, fresh fish and traditional Italian dolci. Gluten-free pasta available.</p>
-        </div>
-
-        <div class="tabs" role="tablist">
-          <button class="tab active" role="tab" aria-selected="true" data-tab="antipasti">Antipasti &amp; Starters</button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="pasta">Pasta &amp; Pizza</button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="mains">Meat &amp; Fish</button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="dolci">Dolci &amp; Drinks</button>
-        </div>
-
-        <div id="tab-antipasti" class="panel active">
-          <article class="item"><div class="item-top"><h3>Calamari Fritti</h3><span class="p">£8.50</span></div><p>Crisp deep-fried squid served golden with fresh lemon.</p></article>
-          <article class="item"><div class="item-top"><h3>Prosciutto di Parma e Melone</h3><span class="p">£7.50</span></div><p>Delicate Parma ham paired with sweet chilled melon.</p></article>
-          <article class="item"><div class="item-top"><h3>Melanzane Parmigiana (v)</h3><span class="p">£8.50</span></div><p>Oven-baked aubergine layered with rich tomato sauce and Parmesan.</p></article>
-          <article class="item"><div class="item-top"><h3>Bruschetta Pomodoro (v)</h3><span class="p">£7.50</span></div><p>Toasted rustic bread topped with ripe tomatoes, garlic and basil.</p></article>
-          <article class="item"><div class="item-top"><h3>Gamberoni Piccante</h3><span class="p">£11.90</span></div><p>Sautéed king prawns with tomato and chilli, served with rustic bread.</p></article>
-          <article class="item"><div class="item-top"><h3>Italian Salami Board</h3><span class="p">£10.90</span></div><p>A generous selection of cured Italian meats and marinated vegetables.</p></article>
-        </div>
-
-        <div id="tab-pasta" class="panel">
-          <article class="item"><div class="item-top"><h3>Fusilli Cosa Nostra (v)</h3><span class="p">£13.50</span></div><p>Our signature house vegetarian pasta favourite.</p></article>
-          <article class="item"><div class="item-top"><h3>Lasagne</h3><span class="p">£14.50</span></div><p>Traditional oven-baked Italian lasagne layered with rich ragù and béchamel.</p></article>
-          <article class="item"><div class="item-top"><h3>Spaghetti Bolognese</h3><span class="p">£12.90</span></div><p>Slow-simmered traditional beef ragù tossed with spaghetti.</p></article>
-          <article class="item"><div class="item-top"><h3>Penne Arrabbiata (v)</h3><span class="p">£11.90</span></div><p>Penne pasta in a lively tomato, garlic and fresh chilli sauce.</p></article>
-          <article class="item"><div class="item-top"><h3>Pizza Margherita (v)</h3><span class="p">£10.90</span></div><p>Classic crisp base with rich tomato sauce and melted mozzarella.</p></article>
-          <article class="item"><div class="item-top"><h3>Pizza al Trice (v)</h3><span class="p">£6.30</span></div><p>Three-in-one sharing pizza with mozzarella, garlic, tomato and Parmesan.</p></article>
-        </div>
-
-        <div id="tab-mains" class="panel">
-          <article class="item"><div class="item-top"><h3>Rib Eye Steak</h3><span class="p">£22.90</span></div><p>Prime rib eye steak served with a creamy peppercorn and brandy sauce.</p></article>
-          <article class="item"><div class="item-top"><h3>Filetto Emiliana</h3><span class="p">£26.90</span></div><p>Tender fillet steak in a rich blue cheese, cream and brandy sauce.</p></article>
-          <article class="item"><div class="item-top"><h3>Vitello Milanese</h3><span class="p">£19.90</span></div><p>Escalope of veal in golden breadcrumbs served with homemade spaghetti Bolognese.</p></article>
-          <article class="item"><div class="item-top"><h3>Branzino alla Griglia</h3><span class="p">£19.90</span></div><p>Grilled whole sea bass marinated with Mediterranean herbs and olive oil.</p></article>
-          <article class="item"><div class="item-top"><h3>Costolette di Agnello</h3><span class="p">£24.90</span></div><p>Pan-fried lamb cutlets with rosemary and a rich red wine jus.</p></article>
-          <article class="item"><div class="item-top"><h3>Pollo Siciliana</h3><span class="p">£16.90</span></div><p>Chicken breast with roasted red peppers, olives, onion and chilli in a rich tomato sauce.</p></article>
-        </div>
-
-        <div id="tab-dolci" class="panel">
-          <article class="item"><div class="item-top"><h3>Classic Italian Dolci</h3><span class="p">Fresh Daily</span></div><p>Featuring homemade Tiramisu, Cassata Siciliana and traditional Italian ice creams.</p></article>
-          <article class="item"><div class="item-top"><h3>Extensive Drinks &amp; Wine List</h3><span class="p">Cellar</span></div><p>Fine Italian reds, crisp whites, Prosecco and digestifs paired to complement every course.</p></article>
-          <article class="item"><div class="item-top"><h3>Buon Natale — Christmas 2026</h3><span class="p">Festive</span></div><p>Celebrate the festive season with classic pasta dishes, celebratory mains and fine wines.</p></article>
-        </div>
-
-        <div class="pdf-bar">
-          <a class="pdf-link" href="https://lacosanostraltd.co.uk/assets/files/la-costranostramenu.pdf" target="_blank" rel="noopener">Main Menu PDF</a>
-          <a class="pdf-link" href="https://lacosanostraltd.co.uk/assets/files/dessert-menuA5.pdf" target="_blank" rel="noopener">Dessert Menu PDF</a>
-          <a class="pdf-link" href="https://lacosanostraltd.co.uk/assets/files/DRINKS-menuA4.pdf" target="_blank" rel="noopener">Drinks Menu PDF</a>
-          <a class="pdf-link" href="https://lacosanostraltd.co.uk/assets/files/CHRISTMAS-SETMENU2026.pdf" target="_blank" rel="noopener">Christmas Set Menu 2026</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="trattoria" id="story">
-      <div class="container split">
-        <div>
-          <div class="sec-kicker">25 Years in St Albans</div>
-          <h2 style="font-family:'Playfair Display',serif;font-size:2.2rem;line-height:1.15;margin-bottom:14px;">Warm family hospitality, timeless Italian recipes.</h2>
-          <p style="color:var(--muted);margin-bottom:16px;">For a quarter of a century, La Cosa Nostra on Lattimore Road has been a neighbourhood favourite for relaxed lunches, celebratory dinners and Sunday family gatherings.</p>
-          <p style="color:var(--muted);">Whether you’re popping in for our weekday lunch special, sharing antipasti over a bottle of Chianti, or booking a table for a birthday, you’ll always receive a warm welcome.</p>
-        </div>
-        <div class="photo-pair">
-          <img src="https://images.unsplash.com/photo-1595295333158-4742f28fbd85?auto=format&fit=crop&w=1200&q=80" alt="Authentic Italian pasta plated fresh">
-          <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1200&q=80" alt="Traditional Italian pizza from the oven">
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="container">
-        <div class="sec-head">
-          <div class="sec-kicker">Visit &amp; Book</div>
-          <h2>Reserve Your Table</h2>
-        </div>
-        <div class="visit">
-          <div class="card">
-            <h3>Opening Hours</h3>
-            <ul class="hours">
-              <li><span>Monday – Friday</span><span>12:00pm – 2:30pm · 6:00pm – 10:30pm</span></li>
-              <li><span>Saturday</span><span>12:00pm – 2:30pm · 5:30pm – 11:00pm</span></li>
-              <li><span>Sunday</span><span>12:00pm – 3:00pm</span></li>
-            </ul>
-          </div>
-          <div class="card">
-            <h3>Find Us</h3>
-            <p style="color:var(--muted);margin-bottom:14px;">62 Lattimore Road, St Albans, AL1 3XR</p>
-            <p style="margin-bottom:8px;"><strong>Telephone:</strong> <a href="tel:01727832658" style="color:var(--terracotta);font-weight:700;text-decoration:none;">01727 832658</a></p>
-            <p style="margin-bottom:22px;"><strong>Email:</strong> <a href="mailto:lacosanostraltd@gmail.com" style="color:var(--terracotta);font-weight:600;text-decoration:none;">lacosanostraltd@gmail.com</a></p>
-            <div style="display:flex;flex-wrap:wrap;gap:10px;">
-              <a class="btn btn-red" href="tel:01727832658">Call 01727 832658</a>
-              <a class="btn btn-green" href="mailto:lacosanostraltd@gmail.com?subject=Table%20Booking%20%E2%80%94%20La%20Cosa%20Nostra">Email Booking</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="foot-top">
-      <div>
-        <div class="logo-main" style="color:#ffffff;">La Cosa Nostra</div>
-        <div style="font-size:0.86rem;color:#c2b7ad;margin-top:4px;">62 Lattimore Road, St Albans, AL1 3XR · 01727 832658</div>
-      </div>
-      <div class="socials" aria-label="Social media">
-        <a href="https://www.instagram.com/lacosanostrastalbans/" target="_blank" rel="noopener" aria-label="Instagram">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4 1.3-.1 1.6-.1 4.9-.1zm0 3.6a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zm0 10.2a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z"/></svg>
-        </a>
-        <a href="https://www.tripadvisor.co.uk/Restaurant_Review-g186306-d732621-Reviews-La_Cosa_Nostra-St_Albans_Hertfordshire_England.html" target="_blank" rel="noopener" aria-label="TripAdvisor">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 5C8.5 5 5.4 6.2 3 8.1L1 6.7c.7 1.3 1.2 2.7 1.3 4.2C2.1 11.6 2 12.3 2 13c0 3.3 2.7 6 6 6 1.7 0 3.2-.7 4-1.9.8 1.2 2.3 1.9 4 1.9 3.3 0 6-2.7 6-6 0-.7-.1-1.4-.3-2.1.1-1.5.6-2.9 1.3-4.2l-2 1.4C18.6 6.2 15.5 5 12 5zm-4 11.5c-1.9 0-3.5-1.6-3.5-3.5S6.1 9.5 8 9.5s3.5 1.6 3.5 3.5-1.6 3.5-3.5 3.5zm8 0c-1.9 0-3.5-1.6-3.5-3.5s1.6-3.5 3.5-3.5 3.5 1.6 3.5 3.5-1.6 3.5-3.5 3.5zM8 11a2 2 0 100 4 2 2 0 000-4zm8 0a2 2 0 100 4 2 2 0 000-4z"/></svg>
-        </a>
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">Visit &amp; book</span><h2>Reserve Your Table</h2></div>
+    <div class="visit-grid">
+      <div class="card"><h3>Opening Hours</h3><ul class="hours">
+        <li><span>Monday – Friday</span><span>12:00pm – 2:30pm · 6:00pm – 10:30pm</span></li>
+        <li><span>Saturday</span><span>12:00pm – 2:30pm · 5:30pm – 11:00pm</span></li>
+        <li><span>Sunday</span><span>12:00pm – 3:00pm</span></li>
+      </ul></div>
+      <div class="card"><h3>Find Us</h3>
+        <ul class="contact-list"><li>62 Lattimore Road, St Albans, AL1 3XR</li><li>Telephone: <a href="tel:01727832658">01727 832658</a></li><li>Email: <a href="mailto:lacosanostraltd@gmail.com">lacosanostraltd@gmail.com</a></li></ul>
+        <div class="actions"><a class="btn btn-primary" href="tel:01727832658">Call 01727 832658</a><a class="btn btn-outline" href="mailto:lacosanostraltd@gmail.com?subject=Table%20Booking%20%E2%80%94%20La%20Cosa%20Nostra">Email Booking</a></div>
       </div>
     </div>
-    <div class="foot-bottom">
-      <span>© 2026 La Cosa Nostra Limited · St Albans</span>
-      <span>Design concept by Apex Agentics — not an official site</span>
-    </div>
-  </footer>
-
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div><div class="foot-brand">La Cosa Nostra</div><div class="foot-meta">62 Lattimore Road, St Albans, AL1 3XR · 01727 832658</div></div>
+    <div class="socials"><a href="https://www.instagram.com/lacosanostrastalbans/" target="_blank" rel="noopener" aria-label="La Cosa Nostra on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tripadvisor.co.uk/Restaurant_Review-g186306-d732621-Reviews-La_Cosa_Nostra-St_Albans_Hertfordshire_England.html" target="_blank" rel="noopener" aria-label="La Cosa Nostra on TripAdvisor"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 6.2c-3.2 0-6 1-8.2 2.6L1.6 7.3c.6 1.1 1 2.3 1.1 3.6C2.3 11.5 2.2 12.1 2.2 12.8c0 3 2.4 5.4 5.4 5.4 1.5 0 2.9-.6 3.9-1.7l.5-.6.5.6c1 1.1 2.4 1.7 3.9 1.7 3 0 5.4-2.4 5.4-5.4 0-.7-.1-1.3-.5-1.9.1-1.3.5-2.5 1.1-3.6l-2.2 1.5C18 7.2 15.2 6.2 12 6.2zM7.6 16.3a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7zm8.8 0a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/><circle cx="7.6" cy="12.8" r="1.6"/><circle cx="16.4" cy="12.8" r="1.6"/></svg></a></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© 2026 La Cosa Nostra Limited · St Albans</span><span>Private design concept by Apex Agentics — not an official site</span></div>
+</footer>
   <script>
-    document.querySelectorAll('.tab').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.tab').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
-        document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
-        btn.classList.add('active');
-        btn.setAttribute('aria-selected', 'true');
-        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
       });
     });
-  </script>
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+</script>
 </body>
 </html>

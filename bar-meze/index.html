@@ -1,493 +1,297 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Greek Cypriot meze on Adelaide Street, St Albans. Cold homemade dips, hot filo pastries and charcoal-grilled classics, made to share.">
   <title>Bar Mezé — Greek Cypriot &amp; Mediterranean Restaurant, St Albans</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23295985'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EM%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --bg: #faf8f4;
-      --surface: #ffffff;
-      --aegean: #295985;
-      --aegean-soft: #89abd9;
-      --aegean-pale: #eef4fa;
-      --olive: #68583c;
-      --ink: #1b242c;
-      --muted: #5a6672;
-      --line: #e4dfd6;
-    }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-    .concept-bar {
-      background: #1b242c; color: #dbe6f3; text-align: center;
-      font-size: 12px; padding: 7px 14px; letter-spacing: 0.02em;
-    }
-    .concept-bar strong { color: #ffffff; font-weight: 600; }
-    header {
-      position: sticky; top: 0; z-index: 40;
-      background: rgba(250,248,244,0.95); backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
-    }
-    .nav-wrap {
-      max-width: 1140px; margin: 0 auto; padding: 14px 20px;
-      display: flex; align-items: center; justify-content: space-between; gap: 14px;
-    }
-    .brand {
-      display: flex; flex-direction: column; text-decoration: none; color: var(--ink);
-    }
-    .brand-name {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.85rem; font-weight: 700; line-height: 1; letter-spacing: 0.02em;
-      color: var(--aegean);
-    }
-    .brand-sub { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--olive); margin-top: 2px; }
-    .nav-links { display: none; gap: 26px; }
-    .nav-links a { text-decoration: none; color: var(--ink); font-size: 0.92rem; font-weight: 500; }
-    .nav-links a:hover { color: var(--aegean); }
-    .nav-actions { display: flex; align-items: center; gap: 10px; }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      font-weight: 600; font-size: 0.9rem; text-decoration: none;
-      padding: 11px 18px; border-radius: 999px; transition: all 0.2s ease; cursor: pointer; border: none;
-      white-space: nowrap;
-    }
-    .btn-primary { background: var(--aegean); color: #ffffff; }
-    .btn-primary:hover { background: #1f466a; }
-    .btn-outline { background: transparent; color: var(--aegean); border: 1.5px solid var(--aegean); }
-    .btn-outline:hover { background: var(--aegean-pale); }
-    .btn-sm { padding: 9px 14px; font-size: 0.84rem; }
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
+}
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-    /* Hero */
-    .hero { max-width: 1140px; margin: 0 auto; padding: 36px 20px 56px; display: grid; gap: 32px; align-items: center; }
-    .hero-pill {
-      display: inline-flex; align-items: center; gap: 8px;
-      font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
-      color: var(--aegean); background: var(--aegean-pale); padding: 6px 14px; border-radius: 999px;
-      margin-bottom: 16px;
-    }
-    .hero h1 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(2.5rem, 6vw, 4.1rem); font-weight: 600; line-height: 1.05;
-      color: var(--ink); margin-bottom: 16px;
-    }
-    .hero h1 em { color: var(--aegean); font-style: italic; }
-    .hero p { font-size: 1.02rem; color: var(--muted); max-width: 520px; margin-bottom: 26px; }
-    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
-    .hero-meta {
-      display: flex; flex-wrap: wrap; gap: 18px; padding-top: 20px; border-top: 1px solid var(--line);
-      font-size: 0.88rem; color: var(--muted);
-    }
-    .hero-meta strong { color: var(--ink); display: block; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.06em; }
-    .hero-media { position: relative; border-radius: 22px; overflow: hidden; aspect-ratio: 4 / 3; box-shadow: 0 22px 50px rgba(27,36,44,0.12); }
-    .hero-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .hero-badge {
-      position: absolute; bottom: 16px; left: 16px; right: 16px;
-      background: rgba(255,255,255,0.94); backdrop-filter: blur(8px);
-      padding: 12px 16px; border-radius: 14px;
-      display: flex; justify-content: space-between; align-items: center; gap: 12px;
-      font-size: 0.85rem;
-    }
-    .hero-badge strong { color: var(--aegean); font-size: 0.92rem; }
 
-    /* Promo ribbon */
-    .ribbon {
-      background: var(--aegean); color: #ffffff;
-      padding: 16px 20px;
-    }
-    .ribbon-inner {
-      max-width: 1140px; margin: 0 auto;
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
-      font-size: 0.94rem;
-    }
-    .ribbon-inner strong { color: #d8ebff; }
-    .ribbon-inner a { color: #ffffff; font-weight: 600; text-underline-offset: 3px; }
+:root{--bg:#faf8f4;--surface:#fff;--accent:#295985;--accent-dark:#1f466a;--ink:#1b242c;--muted:#55616d;--line:#e4dfd6;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Plus Jakarta Sans',-apple-system,sans-serif;--header-bg:rgba(250,248,244,.97);--brand:#295985;--footer-bg:#1b2a3a;--concept-bg:#1b2a3a;--img-radius:18px}
+.hero{padding:48px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.hero-pill{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);background:#e8f0f8;padding:8px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1 em{color:var(--accent);font-style:italic}
+.hero-meta{display:flex;gap:36px;flex-wrap:wrap;margin:30px 0 0;padding-top:22px;border-top:1px solid var(--line)}
+.hero-meta dt{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#6b5a3e;font-weight:700}
+.hero-meta dd{margin:2px 0 0;font-weight:600}
+.hero-meta a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.hero-media{position:relative;margin:0;aspect-ratio:4/3;box-shadow:0 24px 50px rgba(27,42,58,.16)}
+.hero-media figcaption{position:absolute;left:16px;bottom:16px;background:#fff;border-radius:12px;padding:10px 16px;display:flex;flex-direction:column;box-shadow:0 8px 20px rgba(0,0,0,.14);font-size:.86rem}
+.hero-media figcaption strong{color:var(--accent);font-size:1.05rem}
+.offer{background:var(--accent);color:#fff}
+.offer-in{display:flex;gap:8px 14px;flex-wrap:wrap;align-items:center;justify-content:center;padding:10px 0;text-align:center}
+.offer a{display:inline-flex;align-items:center;min-height:44px;color:#fff;font-weight:700}
+#menu{background:#fff}
+.tabs{gap:10px}
+.story{background:var(--bg)}
+.story-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.story-photos .photo{aspect-ratio:4/5}
+.story-photos .photo:last-child{margin-top:40px}
+.ticks{list-style:none;padding:0;margin:18px 0 0}
+.ticks li{position:relative;padding:8px 0 8px 30px}
+.ticks li::before{content:"";position:absolute;left:0;top:15px;width:14px;height:8px;border-left:2.5px solid var(--accent);border-bottom:2.5px solid var(--accent);transform:rotate(-45deg)}
+.share{background:#eef4fa}
+.share-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.share-photo{aspect-ratio:4/3}
+.dish a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:600}
+@media (max-width:860px){.hero-grid,.share-in{grid-template-columns:1fr;gap:32px}.hero{padding:32px 0 40px}}
+@media (max-width:420px){.brand-sub{font-size:.6rem;letter-spacing:.14em}.story-photos{gap:10px}}
 
-    /* Sections */
-    section { padding: 64px 20px; }
-    .container { max-width: 1140px; margin: 0 auto; }
-    .section-head { margin-bottom: 32px; max-width: 620px; }
-    .section-kicker {
-      font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
-      color: var(--aegean); margin-bottom: 8px;
-    }
-    .section-head h2 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(2rem, 4.5vw, 3rem); font-weight: 600; line-height: 1.1; margin-bottom: 10px;
-    }
-    .section-head p { color: var(--muted); font-size: 0.98rem; }
-
-    /* Interactive Menu */
-    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
-    .tab-btn {
-      padding: 10px 18px; border-radius: 999px; font-family: inherit;
-      font-size: 0.9rem; font-weight: 600; cursor: pointer;
-      background: var(--surface); color: var(--ink); border: 1px solid var(--line);
-      transition: all 0.2s ease;
-    }
-    .tab-btn.active { background: var(--aegean); color: #ffffff; border-color: var(--aegean); }
-    .menu-panel { display: none; }
-    .menu-panel.active { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
-    .dish {
-      background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
-      padding: 18px 20px; display: flex; flex-direction: column; gap: 6px;
-    }
-    .dish-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-    .dish h3 { font-size: 1.02rem; font-weight: 600; color: var(--ink); }
-    .price { font-weight: 700; color: var(--aegean); white-space: nowrap; }
-    .dish p { font-size: 0.88rem; color: var(--muted); }
-    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
-    .tag {
-      font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;
-      color: var(--olive); background: #f3efe7; padding: 2px 8px; border-radius: 6px;
-    }
-    .menu-note {
-      margin-top: 20px; font-size: 0.88rem; color: var(--muted);
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
-      background: var(--aegean-pale); padding: 14px 18px; border-radius: 12px;
-    }
-    .menu-note a { color: var(--aegean); font-weight: 600; }
-
-    /* Story + Photo grid */
-    .story-grid { display: grid; gap: 28px; align-items: center; }
-    .story-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .story-photos img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 16px; display: block; }
-    .story-card {
-      background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 28px;
-    }
-    .story-points { list-style: none; margin-top: 18px; display: grid; gap: 10px; }
-    .story-points li { display: flex; gap: 10px; font-size: 0.94rem; color: var(--muted); }
-    .story-points li::before { content: "✦"; color: var(--aegean); font-weight: 700; }
-
-    /* Visit / Hours */
-    .visit-grid { display: grid; gap: 20px; }
-    .info-card {
-      background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 26px;
-    }
-    .info-card h3 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.65rem; font-weight: 600; margin-bottom: 14px; color: var(--aegean);
-    }
-    .hours-list { list-style: none; display: grid; gap: 10px; font-size: 0.93rem; }
-    .hours-list li { display: flex; justify-content: space-between; gap: 14px; padding-bottom: 8px; border-bottom: 1px dashed var(--line); }
-    .hours-list li:last-child { border-bottom: none; padding-bottom: 0; }
-    .hours-list span:first-child { font-weight: 600; color: var(--ink); }
-    .hours-list span:last-child { color: var(--muted); text-align: right; }
-
-    footer {
-      background: #1b242c; color: #c7d1dc; padding: 44px 20px 32px;
-    }
-    .footer-inner {
-      max-width: 1140px; margin: 0 auto;
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px;
-    }
-    .socials { display: flex; gap: 12px; }
-    .socials a {
-      width: 40px; height: 40px; border-radius: 50%;
-      background: rgba(255,255,255,0.09); color: #ffffff;
-      display: inline-flex; align-items: center; justify-content: center;
-      transition: background 0.2s ease;
-    }
-    .socials a:hover { background: var(--aegean-soft); color: #1b242c; }
-    .footer-legal {
-      max-width: 1140px; margin: 24px auto 0; padding-top: 18px;
-      border-top: 1px solid rgba(255,255,255,0.1);
-      font-size: 0.8rem; color: #8c9aab;
-      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
-    }
-
-    @media (min-width: 820px) {
-      .nav-links { display: flex; }
-      .hero { grid-template-columns: 1.05fr 0.95fr; padding: 56px 20px 72px; }
-      .story-grid { grid-template-columns: 1fr 1fr; }
-      .visit-grid { grid-template-columns: 1.1fr 0.9fr; }
-    }
   </style>
 </head>
-<body>
-  <div class="concept-bar">Private design concept by <strong>Apex Agentics</strong> — not an official site</div>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
+<header class="site-header ">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top"><span class="brand-name">Bar Mezé</span><span class="brand-sub">Eat · Drink · Share</span></a>
+    <nav class="nav-links" aria-label="Main"><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#visit">Hours &amp; Location</a></nav>
+    <a class="nav-phone nav-phone-desk" href="tel:01727847799">01727 847799</a>
+    <a class="btn btn-primary btn-book" href="https://www.barmeze.co.uk/booking.html">Book a Table</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile"><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#visit">Hours &amp; Location</a><a href="tel:01727847799">Call 01727 847799</a><a class="btn btn-primary" href="https://www.barmeze.co.uk/booking.html">Book a Table</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="hero-pill">Family-run in St Albans since 2007</span>
+      <h1>Fresh Greek Cypriot meze, <em>made to share.</em></h1>
+      <p class="lead">Welcome to Bar Mezé on Adelaide Street. Order as few or as many dishes as you like — cold homemade dips served straight away, and hot dishes straight off our charcoal grill as each one is cooked.</p>
+      <div class="actions"><a class="btn btn-primary" href="https://www.barmeze.co.uk/booking.html">Book a Table Online</a><a class="btn btn-outline" href="#menu">Explore the Menu</a></div>
+      <dl class="hero-meta"><div><dt>Address</dt><dd>8 Adelaide Street, St Albans, AL3 5BH</dd></div><div><dt>Call us</dt><dd><a href="tel:01727847799">01727 847799</a></dd></div></dl>
+    </div>
+    <figure class="hero-media photo">
+      <img src="https://images.pexels.com/photos/32080914/pexels-photo-32080914.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Overhead view of four white bowls of Mediterranean meze dips and salads on a wooden table, with water glasses and cutlery" style="object-position:50% 50%" fetchpriority="high" decoding="async">
+      <figcaption><span>Special Meze Feast · min 2 persons</span><strong>£28.50 / person</strong></figcaption>
+    </figure>
+  </div>
+</main>
+<div class="offer"><div class="wrap offer-in"><strong>Takeaway collection offer:</strong> enjoy 15% off main menu prices when you collect. <a href="tel:01727847799">Call 01727 847799 to order</a></div></div>
 
-  <header>
-    <div class="nav-wrap">
-      <a class="brand" href="#">
-        <span class="brand-name">Bar Mezé</span>
-        <span class="brand-sub">Eat · Drink · Share</span>
-      </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#menu">Menu</a>
-        <a href="#story">Our Story</a>
-        <a href="#visit">Hours &amp; Location</a>
-      </nav>
-      <div class="nav-actions">
-        <a class="btn btn-outline btn-sm" href="tel:01727847799">01727 847799</a>
-        <a class="btn btn-primary btn-sm" href="https://www.barmeze.co.uk/booking.html" target="_blank" rel="noopener">Book a Table</a>
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head center"><span class="eyebrow">Freshly prepared daily</span><h2>The Meze Menu</h2><p>No rigid starters or mains — pick cold dips, warm filo pastries and charcoal-grilled classics for the table, or let us bring out our Mezetakia or Special Meze.</p></div>
+    <div class="tabs center" role="tablist" data-tabs id="meze-tabs"><button class="tab" role="tab" id="tab-cold-tab" aria-controls="tab-cold" aria-selected="true" tabindex="0">Cold Dips &amp; Sharing</button><button class="tab" role="tab" id="tab-hot-tab" aria-controls="tab-hot" aria-selected="false" tabindex="-1">Hot Meze &amp; Pastries</button><button class="tab" role="tab" id="tab-grill-tab" aria-controls="tab-grill" aria-selected="false" tabindex="-1">Charcoal Grill &amp; Classics</button><button class="tab" role="tab" id="tab-festive-tab" aria-controls="tab-festive" aria-selected="false" tabindex="-1">Festive &amp; Parties</button></div>
+    <div class="panel " role="tabpanel" id="tab-cold" aria-labelledby="tab-cold-tab"><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Mezetakia <small>(min 2 persons)</small></h3><span class="price">£11.50 pp</span></div><p>Our selection of the first seven cold homemade dips, all served with warm pitta bread.</p></div><div class="dish"><div class="dish-top"><h3>Houmous<span class="tag">V</span><span class="tag">VE</span><span class="tag">GF</span><span class="tag">DF</span></h3><span class="price">£6.50</span></div><p>Chickpea and tahini with olive oil and herbs — a house favourite.</p></div><div class="dish"><div class="dish-top"><h3>Tzatziki<span class="tag">V</span><span class="tag">GF</span></h3><span class="price">£6.50</span></div><p>Traditional cool dip of Greek yoghurt, crisp cucumber and fresh mint.</p></div><div class="dish"><div class="dish-top"><h3>Taramasalata<span class="tag">DF</span></h3><span class="price">£7.25</span></div><p>Smoked cod roe, onion, olive oil and fresh lemon dip.</p></div><div class="dish"><div class="dish-top"><h3>Melinzanosalata<span class="tag">V</span><span class="tag">VE</span><span class="tag">GF</span><span class="tag">DF</span></h3><span class="price">£6.50</span></div><p>Roasted aubergine, tomato, hint of garlic, olive oil and lemon.</p></div><div class="dish"><div class="dish-top"><h3>Baba Ghanoush<span class="tag">V</span><span class="tag">GF</span></h3><span class="price">£6.95</span></div><p>Smoked aubergine with tahini, Greek yoghurt, olive oil and Middle Eastern seasoning.</p></div></div></div>
+    <div class="panel " role="tabpanel" id="tab-hot" aria-labelledby="tab-hot-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Spanakopitta<span class="tag">V</span></h3><span class="price">£10.50</span></div><p>Homemade spinach and feta cheese wrapped in crisp filo pastry, served hot.</p></div><div class="dish"><div class="dish-top"><h3>Egyptian Pastry (The Pharaoh’s Special)</h3><span class="price">£10.50</span></div><p>Minced chicken, chopped vegetables, feta cheese, béchamel sauce and herbs in crisp filo.</p></div><div class="dish"><div class="dish-top"><h3>Hawawshi (Traditional Egyptian)</h3><span class="price">£10.50</span></div><p>Crispy pitta bread stuffed with gently spiced minced lamb.</p></div><div class="dish"><div class="dish-top"><h3>Kalamari<span class="tag">DF</span></h3><span class="price">£10.50</span></div><p>Deep-fried hand-cut baby squid — best with plenty of fresh lemon and cracked pepper.</p></div><div class="dish"><div class="dish-top"><h3>Dolmades<span class="tag">GF</span><span class="tag">DF</span></h3><span class="price">£8.95</span></div><p>Hand-rolled vine leaves stuffed with minced lamb and rice (vegetarian option available).</p></div><div class="dish"><div class="dish-top"><h3>Falafel<span class="tag">V</span><span class="tag">VE</span><span class="tag">GF</span></h3><span class="price">£8.50</span></div><p>Classic chickpea, coriander and parsley parcels served with cool tzatziki.</p></div></div></div>
+    <div class="panel " role="tabpanel" id="tab-grill" aria-labelledby="tab-grill-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Special Meze <small>(min 2 persons)</small></h3><span class="price">£28.50 pp</span></div><p>Our signature full sharing feast across cold dips, hot meze and charcoal-grilled specialities.</p></div><div class="dish"><div class="dish-top"><h3>Kleftiko</h3><span class="price">£23.50</span></div><p>Slow-roasted Cypriot lamb cooked until tender with Mediterranean herbs.</p></div><div class="dish"><div class="dish-top"><h3>Moussaka</h3><span class="price">£17.50</span></div><p>Classic layered aubergine, spiced minced meat and rich béchamel baked golden.</p></div><div class="dish"><div class="dish-top"><h3>Mixed Grill</h3><span class="price">£31.50</span></div><p>A generous platter of prime cuts cooked over glowing charcoal.</p></div><div class="dish"><div class="dish-top"><h3>Kofta<span class="tag">GF</span><span class="tag">DF</span></h3><span class="price">£10.50</span></div><p>Homemade minced lamb kofta seasoned with fresh herbs and spices on the grill.</p></div><div class="dish"><div class="dish-top"><h3>Mediterranean Prawns<span class="tag">GF</span><span class="tag">DF</span></h3><span class="price">£18.50</span></div><p>Butterflied king prawns cooked over charcoal with olive oil and lemon.</p></div></div></div>
+    <div class="panel " role="tabpanel" id="tab-festive" aria-labelledby="tab-festive-tab" hidden><div class="menu-grid">
+ <div class="dish"><div class="dish-top"><h3>Standard Christmas Party Menu 2026</h3></div><p>Celebrate with colleagues, friends or family with our festive sharing menu. <a href="https://www.barmeze.co.uk/menus/Bar%20Meze%20Christmas%20Party%20Menu%202026.pdf">View the menu (PDF)</a></p></div>
+ <div class="dish"><div class="dish-top"><h3>Vegetarian &amp; Vegan Party Menus 2026</h3></div><p>Dedicated vegetarian and vegan festive menus crafted fresh in our kitchen. <a href="https://www.barmeze.co.uk/menus/Bar%20Meze%20Vegetarian%20Christmas%20Party%20Menu%202026.pdf">Vegetarian (PDF)</a> · <a href="https://www.barmeze.co.uk/menus/Bar%20Meze%20Vegan%20Christmas%20Party%20Menu%202026.pdf">Vegan (PDF)</a></p></div>
+ <div class="dish"><div class="dish-top"><h3>New Year’s Eve Menu 2026</h3></div><p>Ring in the New Year on Adelaide Street with a special celebratory feast. <a href="https://www.barmeze.co.uk/menus/Bar%20Meze%20New%20Year%27s%20Eve%20Menu%202026.pdf">View the menu (PDF)</a></p></div>
+</div></div>
+    <p class="menu-note">All dishes are prepared fresh in our kitchen — please tell us about any allergies or dietary needs. <span class="tag">V</span> vegetarian <span class="tag">VE</span> vegan <span class="tag">GF</span> gluten-free <span class="tag">DF</span> dairy-free</p>
+    <div class="menu-links"><a class="btn btn-outline" href="https://www.barmeze.co.uk/menus/Bar%20Meze%20Main%20Menu%202025.pdf">Full Main Menu (PDF)</a></div>
+  </div>
+</section>
+
+<section class="section story" id="story">
+  <div class="wrap split">
+    <div class="story-photos">
+      <div class="photo"><img src="https://images.pexels.com/photos/32153518/pexels-photo-32153518.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Long tray of small Mediterranean meze dishes in green, red and white on a marble table" style="object-position:50% 50%" loading="lazy" decoding="async"></div>
+      <div class="photo"><img src="https://images.pexels.com/photos/8751405/pexels-photo-8751405.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Plate of grilled halloumi slices with tomato, cucumber and basil salad, with bread and a drink beside it" style="object-position:50% 50%" loading="lazy" decoding="async"></div>
+    </div>
+    <div>
+      <span class="eyebrow">Independent &amp; family-run</span>
+      <h2>Hospitality at the heart of St Albans</h2>
+      <p class="lead">Run by Fouad and the team since 2007, Bar Mezé brings relaxed Eastern Mediterranean dining to Adelaide Street — warm service, vibrant charcoal-grilled flavours, and plates meant to be shared across the table.</p>
+      <ul class="ticks">
+        <li>Private hire available for birthdays, anniversaries and corporate evenings</li>
+        <li>Outside catering tailored for family celebrations and local events</li>
+        <li>Extensive vegetarian, vegan and gluten-free choices prepared to order</li>
+      </ul>
+      <div class="actions"><a class="btn btn-primary" href="mailto:reservations@barmeze.co.uk?subject=Enquiry%20%E2%80%94%20Bar%20Mez%C3%A9">Enquire About Private Hire</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section share">
+  <div class="wrap share-in">
+    <div class="photo share-photo"><img src="https://images.pexels.com/photos/28845495/pexels-photo-28845495.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Overhead Mediterranean meze table with bread, dips, feta salad, tomato salad and stuffed vine leaves" style="object-position:50% 50%" loading="lazy" decoding="async"></div>
+    <div><span class="eyebrow">The joy of meze</span><h2>A table full of small plates</h2><p class="lead">Start with cool dips and warm pitta, add hot filo pastries, then finish with lamb, kofta or prawns from the charcoal grill. Everyone reaches in, and every visit tastes a little different.</p></div>
+  </div>
+</section>
+
+<section class="section" id="visit">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">Visit us</span><h2>Opening Hours &amp; Reservations</h2></div>
+    <div class="visit-grid">
+      <div class="card"><h3>Opening Hours</h3><ul class="hours">
+        <li><span>Monday</span><span>Lunch closed · 6:00pm – 11:00pm</span></li>
+        <li><span>Tuesday – Thursday</span><span>12:00pm – 2:30pm · 6:00pm – 11:00pm</span></li>
+        <li><span>Friday &amp; Saturday</span><span>12:00pm – 3:00pm · 6:00pm – 11:30pm</span></li>
+        <li><span>Sunday</span><span>12:00pm – 3:00pm · 6:00pm – 11:00pm</span></li>
+      </ul></div>
+      <div class="card"><h3>Find &amp; Contact Us</h3>
+        <ul class="contact-list"><li>8 Adelaide Street, St Albans, Hertfordshire, AL3 5BH</li><li>Phone: <a href="tel:01727847799">01727 847799</a></li><li>Email: <a href="mailto:reservations@barmeze.co.uk">reservations@barmeze.co.uk</a></li></ul>
+        <div class="actions"><a class="btn btn-primary" href="https://www.barmeze.co.uk/booking.html">Book Online</a><a class="btn btn-outline" href="tel:01727847799">Call to Book</a></div>
       </div>
     </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div>
-        <span class="hero-pill">Family-Run in St Albans Since 2007</span>
-        <h1>Fresh Greek Cypriot <em>Meze</em>, Made to Share.</h1>
-        <p>Welcome to Bar Mezé on Adelaide Street. Order as few or as many dishes as you like — cold homemade dips served straight away, and hot dishes straight off our charcoal grill as each one is cooked.</p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="https://www.barmeze.co.uk/booking.html" target="_blank" rel="noopener">Book a Table Online</a>
-          <a class="btn btn-outline" href="#menu">Explore the Menu</a>
-        </div>
-        <div class="hero-meta">
-          <div><strong>Address</strong>8 Adelaide Street, St Albans, AL3 5BH</div>
-          <div><strong>Call Us</strong><a href="tel:01727847799" style="color:inherit;text-decoration:none;">01727 847799</a></div>
-        </div>
-      </div>
-      <div class="hero-media">
-        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1600&q=80" alt="Mediterranean charcoal grilled dishes and sharing table">
-        <div class="hero-badge">
-          <div><strong>Special Meze Feast</strong> · Min 2 persons</div>
-          <div><strong>£28.50</strong> / person</div>
-        </div>
-      </div>
-    </section>
-
-    <div class="ribbon">
-      <div class="ribbon-inner">
-        <span><strong>Takeaway Collection Offer:</strong> Enjoy 15% discount on main menu prices when you collect.</span>
-        <a href="tel:01727847799">Call 01727 847799 to order &rarr;</a>
-      </div>
-    </div>
-
-    <section id="menu">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-kicker">Freshly Prepared Daily</div>
-          <h2>The Meze Menu</h2>
-          <p>No rigid starters or mains — pick cold dips, warm filo pastries, and charcoal-grilled classics for the table, or let us bring out our Mezetakia or Special Meze.</p>
-        </div>
-
-        <div class="tabs" role="tablist">
-          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="cold">Cold Dips &amp; Sharing</button>
-          <button class="tab-btn" role="tab" aria-selected="false" data-tab="hot">Hot Meze &amp; Pastries</button>
-          <button class="tab-btn" role="tab" aria-selected="false" data-tab="grill">Charcoal Grill &amp; Classics</button>
-          <button class="tab-btn" role="tab" aria-selected="false" data-tab="festive">Festive &amp; Parties</button>
-        </div>
-
-        <div id="tab-cold" class="menu-panel active">
-          <article class="dish">
-            <div class="dish-top"><h3>Mezetakia (min 2 persons)</h3><span class="price">£11.50 pp</span></div>
-            <p>Our selection of the first seven cold homemade dips, all served with warm pitta bread.</p>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Houmous</h3><span class="price">£6.50</span></div>
-            <p>Chickpea and tahini with olive oil and herbs — a house favourite.</p>
-            <div class="tags"><span class="tag">V</span><span class="tag">VE</span><span class="tag">GF</span><span class="tag">DF</span></div>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Tzatziki</h3><span class="price">£6.50</span></div>
-            <p>Traditional cool dip of Greek yoghurt, crisp cucumber and fresh mint.</p>
-            <div class="tags"><span class="tag">V</span><span class="tag">GF</span></div>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Taramasalata</h3><span class="price">£7.25</span></div>
-            <p>Smoked cod roe, onion, olive oil and fresh lemon dip.</p>
-            <div class="tags"><span class="tag">DF</span></div>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Melinzanosalata</h3><span class="price">£6.50</span></div>
-            <p>Roasted aubergine, tomato, hint of garlic, olive oil and lemon.</p>
-            <div class="tags"><span class="tag">V</span><span class="tag">VE</span><span class="tag">GF</span><span class="tag">DF</span></div>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Baba Ghanoush</h3><span class="price">£6.95</span></div>
-            <p>Smoked aubergine with tahini, Greek yoghurt, olive oil and Middle Eastern seasoning.</p>
-            <div class="tags"><span class="tag">V</span><span class="tag">GF</span></div>
-          </article>
-        </div>
-
-        <div id="tab-hot" class="menu-panel">
-          <article class="dish">
-            <div class="dish-top"><h3>Spanakopitta</h3><span class="price">£10.50</span></div>
-            <p>Homemade spinach and feta cheese wrapped in crisp filo pastry, served hot.</p>
-            <div class="tags"><span class="tag">V</span></div>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Egyptian Pastry (The Pharaoh’s Special)</h3><span class="price">£10.50</span></div>
-            <p>Minced chicken, chopped vegetables, feta cheese, béchamel sauce and herbs in crisp filo.</p>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Hawawshi (Traditional Egyptian)</h3><span class="price">£10.50</span></div>
-            <p>Crispy pitta bread stuffed with gently spiced minced lamb.</p>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Kalamari</h3><span class="price">£10.50</span></div>
-            <p>Deep-fried hand-cut baby squid — best with plenty of fresh lemon and cracked pepper.</p>
-            <div class="tags"><span class="tag">DF</span></div>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Dolmades</h3><span class="price">£8.95</span></div>
-            <p>Hand-rolled vine leaves stuffed with minced lamb and rice (vegetarian option available).</p>
-            <div class="tags"><span class="tag">GF</span><span class="tag">DF</span></div>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Falafel</h3><span class="price">£8.50</span></div>
-            <p>Classic chickpea, coriander and parsley parcels served with cool tzatziki.</p>
-            <div class="tags"><span class="tag">V</span><span class="tag">VE</span><span class="tag">GF</span></div>
-          </article>
-        </div>
-
-        <div id="tab-grill" class="menu-panel">
-          <article class="dish">
-            <div class="dish-top"><h3>Special Meze (min 2 persons)</h3><span class="price">£28.50 pp</span></div>
-            <p>Our signature full sharing feast across cold dips, hot meze and charcoal-grilled specialities.</p>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Kleftiko</h3><span class="price">£23.50</span></div>
-            <p>Slow-roasted Cypriot lamb cooked until tender with Mediterranean herbs.</p>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Moussaka</h3><span class="price">£17.50</span></div>
-            <p>Classic layered aubergine, spiced minced meat and rich béchamel baked golden.</p>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Mixed Grill</h3><span class="price">£31.50</span></div>
-            <p>A generous platter of prime cuts cooked over glowing charcoal.</p>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Kofta</h3><span class="price">£10.50</span></div>
-            <p>Homemade minced lamb kofta seasoned with fresh herbs and spices on the grill.</p>
-            <div class="tags"><span class="tag">GF</span><span class="tag">DF</span></div>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Mediterranean Prawns</h3><span class="price">£18.50</span></div>
-            <p>Butterflied king prawns cooked over charcoal with olive oil and lemon.</p>
-            <div class="tags"><span class="tag">GF</span><span class="tag">DF</span></div>
-          </article>
-        </div>
-
-        <div id="tab-festive" class="menu-panel">
-          <article class="dish">
-            <div class="dish-top"><h3>Standard Christmas Party Menu</h3><span class="price">2026</span></div>
-            <p>Celebrate with colleagues, friends or family with our festive sharing menu.</p>
-            <a href="https://www.barmeze.co.uk/menus/Bar%20Meze%20Christmas%20Party%20Menu%202026.pdf" target="_blank" rel="noopener" style="color:var(--aegean);font-weight:600;font-size:0.86rem;margin-top:6px;">View PDF &rarr;</a>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>Vegetarian &amp; Vegan Party Menus</h3><span class="price">2026</span></div>
-            <p>Dedicated vegetarian and vegan festive menus crafted fresh in our kitchen.</p>
-            <div style="display:flex;gap:14px;margin-top:6px;font-size:0.86rem;">
-              <a href="https://www.barmeze.co.uk/menus/Bar%20Meze%20Vegetarian%20Christmas%20Party%20Menu%202026.pdf" target="_blank" rel="noopener" style="color:var(--aegean);font-weight:600;">Vegetarian &rarr;</a>
-              <a href="https://www.barmeze.co.uk/menus/Bar%20Meze%20Vegan%20Christmas%20Party%20Menu%202026.pdf" target="_blank" rel="noopener" style="color:var(--aegean);font-weight:600;">Vegan &rarr;</a>
-            </div>
-          </article>
-          <article class="dish">
-            <div class="dish-top"><h3>New Year’s Eve Menu</h3><span class="price">2026</span></div>
-            <p>Ring in the New Year on Adelaide Street with a special celebratory feast.</p>
-            <a href="https://www.barmeze.co.uk/menus/Bar%20Meze%20New%20Year's%20Eve%20Menu%202026.pdf" target="_blank" rel="noopener" style="color:var(--aegean);font-weight:600;font-size:0.86rem;margin-top:6px;">View PDF &rarr;</a>
-          </article>
-        </div>
-
-        <div class="menu-note">
-          <span>All dishes are prepared fresh in our kitchen — please tell us about any allergies or dietary needs.</span>
-          <a href="https://www.barmeze.co.uk/menus/Bar%20Meze%20Main%20Menu%202025.pdf" target="_blank" rel="noopener">Full Main Menu PDF &rarr;</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="story" style="background:#f3efe7;">
-      <div class="container story-grid">
-        <div class="story-photos">
-          <img src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=1200&q=80" alt="Fresh Mediterranean dips and sharing plates">
-          <img src="https://images.unsplash.com/photo-1529059997568-3d847b1154f0?auto=format&fit=crop&w=1200&q=80" alt="Fresh herbs and Mediterranean mezze table">
-        </div>
-        <div class="story-card">
-          <div class="section-kicker">Independent &amp; Family-Run</div>
-          <h2 style="font-family:'Cormorant Garamond',serif;font-size:2.3rem;line-height:1.1;margin-bottom:12px;">Hospitality at the heart of St Albans</h2>
-          <p style="color:var(--muted);font-size:0.96rem;">Run by Fouad and the team since 2007, Bar Mezé brings relaxed Eastern Mediterranean dining to Adelaide Street — warm service, vibrant charcoal-grilled flavours, and plates meant to be shared across the table.</p>
-          <ul class="story-points">
-            <li>Private hire available for birthdays, anniversaries and corporate evenings</li>
-            <li>Outside catering tailored for family celebrations and local events</li>
-            <li>Extensive vegetarian, vegan and gluten-free choices prepared to order</li>
-          </ul>
-          <div style="margin-top:22px;">
-            <a class="btn btn-primary" href="mailto:reservations@barmeze.co.uk?subject=Enquiry%20%E2%80%94%20Bar%20Mez%C3%A9">Enquire About Private Hire</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="visit">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-kicker">Visit Us</div>
-          <h2>Opening Hours &amp; Reservations</h2>
-        </div>
-        <div class="visit-grid">
-          <div class="info-card">
-            <h3>Opening Hours</h3>
-            <ul class="hours-list">
-              <li><span>Monday</span><span>Lunch Closed · 6:00pm – 11:00pm</span></li>
-              <li><span>Tuesday – Thursday</span><span>12:00pm – 2:30pm · 6:00pm – 11:00pm</span></li>
-              <li><span>Friday &amp; Saturday</span><span>12:00pm – 3:00pm · 6:00pm – 11:30pm</span></li>
-              <li><span>Sunday</span><span>12:00pm – 3:00pm · 6:00pm – 11:00pm</span></li>
-            </ul>
-          </div>
-          <div class="info-card">
-            <h3>Find &amp; Contact Us</h3>
-            <p style="color:var(--muted);margin-bottom:16px;">8 Adelaide Street, St Albans, Hertfordshire, AL3 5BH</p>
-            <p style="margin-bottom:8px;"><strong>Phone:</strong> <a href="tel:01727847799" style="color:var(--aegean);font-weight:600;text-decoration:none;">01727 847799</a></p>
-            <p style="margin-bottom:22px;"><strong>Email:</strong> <a href="mailto:reservations@barmeze.co.uk" style="color:var(--aegean);font-weight:600;text-decoration:none;">reservations@barmeze.co.uk</a></p>
-            <div style="display:flex;flex-wrap:wrap;gap:10px;">
-              <a class="btn btn-primary" href="https://www.barmeze.co.uk/booking.html" target="_blank" rel="noopener">Book Online</a>
-              <a class="btn btn-outline" href="tel:01727847799">Call to Book</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="footer-inner">
-      <div>
-        <div class="brand-name" style="color:#ffffff;">Bar Mezé</div>
-        <div style="font-size:0.86rem;color:#9eb0c4;margin-top:4px;">8 Adelaide Street, St Albans, AL3 5BH · 01727 847799</div>
-      </div>
-      <div class="socials" aria-label="Social media links">
-        <a href="https://www.facebook.com/Bar-Meze-St-Albans-457516024291808" target="_blank" rel="noopener" aria-label="Facebook">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.13 8.44 9.88v-6.99H7.9v-2.89h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.19 2.24.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.89h-2.34v6.99C18.34 21.13 22 16.99 22 12z"/></svg>
-        </a>
-        <a href="https://twitter.com/barmeze" target="_blank" rel="noopener" aria-label="X (Twitter)">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-        </a>
-        <a href="https://www.tripadvisor.co.uk/Restaurant_Review-g186306-d698114-Reviews-Bar_Meze-St_Albans_Hertfordshire_England.html" target="_blank" rel="noopener" aria-label="TripAdvisor">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 5C8.5 5 5.4 6.2 3 8.1L1 6.7c.7 1.3 1.2 2.7 1.3 4.2C2.1 11.6 2 12.3 2 13c0 3.3 2.7 6 6 6 1.7 0 3.2-.7 4-1.9.8 1.2 2.3 1.9 4 1.9 3.3 0 6-2.7 6-6 0-.7-.1-1.4-.3-2.1.1-1.5.6-2.9 1.3-4.2l-2 1.4C18.6 6.2 15.5 5 12 5zm-4 11.5c-1.9 0-3.5-1.6-3.5-3.5S6.1 9.5 8 9.5s3.5 1.6 3.5 3.5-1.6 3.5-3.5 3.5zm8 0c-1.9 0-3.5-1.6-3.5-3.5s1.6-3.5 3.5-3.5 3.5 1.6 3.5 3.5-1.6 3.5-3.5 3.5zM8 11a2 2 0 100 4 2 2 0 000-4zm8 0a2 2 0 100 4 2 2 0 000-4z"/></svg>
-        </a>
-      </div>
-    </div>
-    <div class="footer-legal">
-      <span>© 2026 Jazzys Restaurant Limited · Bar Mezé St Albans</span>
-      <span>Design concept by Apex Agentics — not an official site</span>
-    </div>
-  </footer>
-
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div><div class="foot-brand">Bar Mezé</div><div class="foot-meta">8 Adelaide Street, St Albans, AL3 5BH · 01727 847799</div></div>
+    <div class="socials"><a href="https://www.facebook.com/Bar-Meze-St-Albans-457516024291808" target="_blank" rel="noopener" aria-label="Bar Mezé on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a><a href="https://twitter.com/barmeze" target="_blank" rel="noopener" aria-label="Bar Mezé on X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.3 3h3.1l-6.8 7.8L21.6 21h-6.2l-4.9-6.3L4.9 21H1.8l7.3-8.3L1.6 3h6.4l4.4 5.8L17.3 3zm-1.1 16.2h1.7L7 4.7H5.2l11 14.5z"/></svg></a><a href="https://www.tripadvisor.co.uk/Restaurant_Review-g186306-d698114-Reviews-Bar_Meze-St_Albans_Hertfordshire_England.html" target="_blank" rel="noopener" aria-label="Bar Mezé on TripAdvisor"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 6.2c-3.2 0-6 1-8.2 2.6L1.6 7.3c.6 1.1 1 2.3 1.1 3.6C2.3 11.5 2.2 12.1 2.2 12.8c0 3 2.4 5.4 5.4 5.4 1.5 0 2.9-.6 3.9-1.7l.5-.6.5.6c1 1.1 2.4 1.7 3.9 1.7 3 0 5.4-2.4 5.4-5.4 0-.7-.1-1.3-.5-1.9.1-1.3.5-2.5 1.1-3.6l-2.2 1.5C18 7.2 15.2 6.2 12 6.2zM7.6 16.3a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7zm8.8 0a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/><circle cx="7.6" cy="12.8" r="1.6"/><circle cx="16.4" cy="12.8" r="1.6"/></svg></a></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© 2026 Jazzys Restaurant Limited · Bar Mezé St Albans</span><span>Private design concept by Apex Agentics — not an official site</span></div>
+</footer>
   <script>
-    document.querySelectorAll('.tab-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.tab-btn').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
-        document.querySelectorAll('.menu-panel').forEach(p => p.classList.remove('active'));
-        btn.classList.add('active');
-        btn.setAttribute('aria-selected', 'true');
-        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
       });
     });
-  </script>
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+</script>
 </body>
 </html>
