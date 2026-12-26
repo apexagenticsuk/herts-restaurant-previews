@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Independent Neapolitan pizzeria on Ruislip High Street, with wood-fired pizza, fresh pasta and Christmas parties.">
+  <meta name="description" content="Independent Neapolitan pizzeria on Ruislip High Street, with Neapolitan pizza, fresh pasta and Christmas parties.">
   <title>Melisi — Authentic Independent Neapolitan Pizzeria, Ruislip</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e4a38'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23f7f3ea'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffffff'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-style='italic' text-anchor='middle' fill='%232c3558'%3Em%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500;1,9..144,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500;1,9..144,600&family=Dancing+Script:wght@600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -153,13 +153,26 @@ footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);paddin
   .pillars{grid-template-columns:1fr}
 }
 
-  </style>
+  
+:root{--bg:#ffffff;--surface:#ffffff;--header-bg:rgba(255,255,255,.98);--brand:#2c3558;--brand-sub:#6b7080;--line:#ececec}
+body{background:#fff}
+.brand-name{font-family:'Dancing Script','Segoe Script',cursive;font-weight:600;font-size:2.5rem;color:#2c3558;letter-spacing:0;position:relative;display:inline-block;padding-right:14px}
+.brand-dots{position:absolute;right:0;top:8px;display:flex;gap:3px}
+.brand-dots i{width:5px;height:5px;border-radius:50%;display:block}
+.brand-dots i:first-child{background:#3f9a4a}
+.brand-dots i:last-child{background:#d23b3b}
+.brand-sub{letter-spacing:.28em;color:#5c6270}
+.foot-brand{font-family:'Dancing Script','Segoe Script',cursive;font-weight:600;font-size:2.2rem}
+.about{background:#fff}
+.hero{background:#fff}
+@media (max-width:960px){.brand-name{font-size:2.1rem}}
+</style>
 </head>
 <body id="top">
   <div class="concept">Private design concept by Apex Agentics — not an official site</div>
 <header class="site-header ">
   <div class="wrap nav-wrap">
-    <a class="brand" href="#top"><span class="brand-name">Melisi</span><span class="brand-sub">Neapolitan Pizzeria · Ruislip</span></a>
+    <a class="brand" href="#top"><span class="brand-name">melisi<span class="brand-dots" aria-hidden="true"><i></i><i></i></span></span><span class="brand-sub">Pizzeria Napoletana</span></a>
     <nav class="nav-links" aria-label="Main"><a href="#menu">Menu</a><a href="#about">About</a><a href="#christmas">Christmas</a><a href="#visit">Visit</a></nav>
     <a class="nav-phone nav-phone-desk" href="tel:01895636465">01895 63 64 65</a>
     <a class="btn btn-primary btn-book" href="https://widget.tablein.com/en/widget/melisi-ruislip?widget=5527">Book a Table</a>
@@ -190,18 +203,19 @@ footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);paddin
       <span class="eyebrow">About Melisi</span>
       <h2>We are passionate about our food</h2>
       <p class="lead">Where our ingredients are sourced, our preparation and cooking methods and, importantly, our presentation and service to our customers.</p>
+      <p class="lead">We cook in a transparent manner in our open plan kitchen for all to see.</p>
       <div class="pillars">
         <div><h3>From Italy</h3><p>Freshest and finest ingredients sourced from Italy.</p></div>
         <div><h3>Small team</h3><p>Dedicated to authentic Italian food and true Neapolitan pizza.</p></div>
       </div>
     </div>
-    <div class="photo pillar"><img src="https://images.pexels.com/photos/29793494/pexels-photo-29793494.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Pizza baking inside a wood-fired oven with flames and glowing embers" style="object-position:50% 50%" loading="lazy" decoding="async"></div>
+    <div class="photo pillar"><img src="https://images.pexels.com/photos/29793494/pexels-photo-29793494.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Pizza baking inside an oven with flames and glowing embers" style="object-position:50% 50%" loading="eager" decoding="async"></div>
   </div>
 </section>
 
 <section class="section" id="menu">
   <div class="wrap">
-    <div class="section-head center"><span class="eyebrow">From the kitchen</span><h2>A taste of the Melisi menu</h2><p>Neapolitan pizza from the wood-fired oven, antipasti and fresh pasta.</p></div>
+    <div class="section-head center"><span class="eyebrow">From the kitchen</span><h2>A taste of the Melisi menu</h2><p>Neapolitan pizza, antipasti and fresh pasta.</p></div>
     <div class="tabs center" role="tablist" data-tabs id="mel-tabs"><button class="tab" role="tab" id="m-pizza-tab" aria-controls="m-pizza" aria-selected="true" tabindex="0">Neapolitan Pizza</button><button class="tab" role="tab" id="m-start-tab" aria-controls="m-start" aria-selected="false" tabindex="-1">Starters</button><button class="tab" role="tab" id="m-pasta-tab" aria-controls="m-pasta" aria-selected="false" tabindex="-1">Pasta &amp; gnocchi</button></div>
     <div class="panel " role="tabpanel" id="m-pizza" aria-labelledby="m-pizza-tab"><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Margherita (V)</h3><span class="price">£11.45</span></div><p>Tomato sauce, fior di latte mozzarella, basil.</p></div><div class="dish"><div class="dish-top"><h3>Bufalina (V)</h3><span class="price">£13.45</span></div><p>Tomato sauce, mozzarella di bufala, basil.</p></div><div class="dish"><div class="dish-top"><h3>Diavola</h3><span class="price">£13.45</span></div><p>Tomato sauce, fior di latte mozzarella, spicy salame, chili.</p></div><div class="dish"><div class="dish-top"><h3>Marinara (Vegan)</h3><span class="price">£10.45</span></div><p>Tomato sauce, origano, garlic, basil.</p></div><div class="dish"><div class="dish-top"><h3>Tartufata (V)</h3><span class="price">£15.95</span></div><p>White base: fior di latte mozzarella, mushrooms, truffle oil, cherry tomatoes.</p></div><div class="dish"><div class="dish-top"><h3>Quattro Stagioni</h3><span class="price">£15.95</span></div><p>Tomato sauce, fior di latte mozzarella, spicy salame, cotto ham, artichokes, olives.</p></div><div class="dish"><div class="dish-top"><h3>Napoli</h3><span class="price">£14.45</span></div><p>Tomato sauce, fior di latte mozzarella, anchovies, olives, capers, origano.</p></div><div class="dish"><div class="dish-top"><h3>Margherita vegana (Vegan)</h3><span class="price">£11.95</span></div><p>Tomato sauce, vegan mozzarella, basil.</p></div></div></div>
     <div class="panel " role="tabpanel" id="m-start" aria-labelledby="m-start-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Garlic bread</h3><span class="price">£5.75</span></div><p>Homemade garlic bread.</p></div><div class="dish"><div class="dish-top"><h3>Bufala e crudo</h3><span class="price">£11.95</span></div><p>Parma ham with mozzarella di bufala D.O.P.</p></div><div class="dish"><div class="dish-top"><h3>Parmigiana (V)</h3><span class="price">£10.95</span></div><p>Layers of baked aubergine, fior di latte mozzarella and tomato.</p></div><div class="dish"><div class="dish-top"><h3>Focaccia tricolore (V)</h3><span class="price">£8.95</span></div><p>Homemade focaccia with pesto, cherry tomatoes &amp; mozzarella di bufala.</p></div><div class="dish"><div class="dish-top"><h3>Caprese (V)</h3><span class="price">£9.95</span></div><p>Fresh mozzarella di bufala D.O.P., cherry tomatoes, basil &amp; mixed leaves.</p></div><div class="dish"><div class="dish-top"><h3>Tagliere</h3><span class="price">£14.45</span></div><p>Selection of Italian cured meats &amp; cheeses.</p></div></div></div>
@@ -219,14 +233,14 @@ footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);paddin
       <p>Gather your team, friends and family this festive season. Book your Christmas party at Melisi now.</p>
       <div class="actions"><a class="btn btn-light" href="tel:01895636465">Call 01895 63 64 65</a><a class="btn btn-ghost-light" href="https://melisi.co.uk/christmas">Christmas menu</a></div>
     </div>
-    <div class="photo xmas-photo"><img src="https://images.pexels.com/photos/29380176/pexels-photo-29380176.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Bowl of burrata with tomatoes, herbs and olive oil, with bread and a glass of white wine behind" style="object-position:50% 50%" loading="lazy" decoding="async"></div>
+    <div class="photo xmas-photo"><img src="https://images.pexels.com/photos/29380176/pexels-photo-29380176.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Bowl of burrata with tomatoes, herbs and olive oil, with bread and a glass of white wine behind" style="object-position:50% 50%" loading="eager" decoding="async"></div>
   </div>
 </section>
 
 <section class="section spare-band">
   <div class="wrap split">
-    <div class="photo spare-photo"><img src="https://images.pexels.com/photos/32605621/pexels-photo-32605621.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Overhead Neapolitan margherita pizza with basil on a light surface" style="object-position:50% 50%" loading="lazy" decoding="async"></div>
-    <div><span class="eyebrow">Wood-fired</span><h2>True Neapolitan pizza</h2><p class="lead">Blistered crusts, fior di latte mozzarella and basil — pizzas baked for sharing, with vegan and vegetarian options alongside the classics.</p><div class="actions"><a class="btn btn-primary" href="#menu">See the pizza menu</a></div></div>
+    <div class="photo spare-photo"><img src="https://images.pexels.com/photos/32605621/pexels-photo-32605621.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Overhead Neapolitan margherita pizza with basil on a light surface" style="object-position:50% 50%" loading="eager" decoding="async"></div>
+    <div><span class="eyebrow">Open-plan kitchen</span><h2>True Neapolitan pizza</h2><p class="lead">Blistered crusts, fior di latte mozzarella and basil — pizzas baked for sharing, with vegan and vegetarian options alongside the classics.</p><div class="actions"><a class="btn btn-primary" href="#menu">See the pizza menu</a></div></div>
   </div>
 </section>
 
@@ -247,7 +261,7 @@ footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);paddin
 </main>
 <footer>
   <div class="wrap foot-grid">
-    <div><div class="foot-brand">Melisi</div><div class="foot-meta">129 High Street, Ruislip HA4 8JY · 01895 63 64 65</div></div>
+    <div><div class="foot-brand">melisi</div><div class="foot-meta">129 High Street, Ruislip HA4 8JY · 01895 63 64 65</div></div>
     <div class="socials"><a href="http://www.facebook.com/pizzeriamelisi" target="_blank" rel="noopener" aria-label="Melisi on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a><a href="http://www.instagram.com/pizzeriamelisi" target="_blank" rel="noopener" aria-label="Melisi on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a><a href="http://www.twitter.com/pizzeriamelisi" target="_blank" rel="noopener" aria-label="Melisi on X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.3 3h3.1l-6.8 7.8L21.6 21h-6.2l-4.9-6.3L4.9 21H1.8l7.3-8.3L1.6 3h6.4l4.4 5.8L17.3 3zm-1.1 16.2h1.7L7 4.7H5.2l11 14.5z"/></svg></a></div>
   </div>
   <div class="wrap foot-bottom"><span>© 2026 Melisi Limited</span><span>Private design concept by Apex Agentics — not an official site</span></div>
