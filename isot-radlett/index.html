@@ -197,6 +197,9 @@ footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);paddin
 @media (max-width:520px){.hero-offers{grid-template-columns:1fr}}
 @media (max-width:960px){.brand-name{font-size:1.8rem}.flame{width:26px;height:32px}}
 @media (max-width:380px){.brand-name{font-size:1.55rem}}
+
+.btn-order,.btn-primary.btn-order,.btn-coral.btn-order,.drawer a.btn.btn-order{background:#f4efc8;color:#5c1919;border-color:#5c1919}
+.btn-order:hover,.btn-primary.btn-order:hover,.btn-coral.btn-order:hover,.drawer a.btn.btn-order:hover{background:#fff;color:#5c1919;border-color:#5c1919}
 </style>
 </head>
 <body id="top">
@@ -206,10 +209,10 @@ footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);paddin
     <a class="brand" href="#top"><svg class="flame" viewBox="0 0 32 40" aria-hidden="true"><path d="M18 1c1 7-5 10-5 16 0 2 1 4 3 5-1-4 1-6 3-9 1 3 5 6 5 11 0 6-4 10-9 10S6 30 6 24c0-5 3-7 5-11 1 3 0 6 1 7 1-6 4-12 6-19z" fill="#f6c431"/><path d="M16 22c1 3-2 5-2 8 0 2 1 4 3 4s3-2 3-4c0-3-3-5-4-8z" fill="#e8562a"/></svg><span class="brand-text"><span class="brand-name">Isot</span><span class="brand-sub">Mediterranean Kurdish · Radlett</span><span class="brand-sub brand-sub-m">Radlett · Open daily</span></span></a>
     <nav class="nav-links" aria-label="Main"><a href="#menu">Menu</a><a href="#story">Our Kitchen</a><a href="#book">Book a Table</a><a href="#visit">Visit &amp; Hours</a></nav>
     <a class="nav-phone nav-phone-desk" href="tel:01923855168">01923 855168</a>
-    <a class="btn btn-primary btn-book" href="https://www.isotrestaurant.com/online-order">Order Now</a>
+    <a class="btn btn-primary btn-book btn-order" href="https://www.isotrestaurant.com/online-order">Order Now</a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
-  <nav class="drawer" id="drawer" aria-label="Mobile"><a href="#menu">Menu</a><a href="#story">Our Kitchen</a><a href="#book">Book a Table</a><a href="#visit">Visit &amp; Hours</a><a href="tel:01923855168">Call 01923 855168</a><a class="btn btn-primary" href="https://www.isotrestaurant.com/online-order">Order Now</a><a href="#book">Book a Table</a></nav>
+  <nav class="drawer" id="drawer" aria-label="Mobile"><a href="#menu">Menu</a><a href="#story">Our Kitchen</a><a href="#book">Book a Table</a><a href="#visit">Visit &amp; Hours</a><a href="tel:01923855168">Call 01923 855168</a><a class="btn btn-primary btn-order" href="https://www.isotrestaurant.com/online-order">Order Now</a><a href="#book">Book a Table</a></nav>
 </header>
 <main>
 <section class="hero">
@@ -219,7 +222,7 @@ footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);paddin
       <h1>Isot Mediterranean Kurdish Restaurant</h1>
       <p class="hero-tag">Your Mediterranean Restaurant in Radlett</p>
       <p>At Isot Restaurant, we serve beautiful Mediterranean Turkish food with a friendly hot atmosphere which you, your family and friends can enjoy. Our food ingredients are supplied fresh daily, and as we are fully licensed we also serve desserts, hot drinks, spirits, wines and liqueurs.</p>
-      <div class="actions"><a class="btn btn-coral" href="https://www.isotrestaurant.com/online-order">Order Now</a><a class="btn btn-ghost-light" href="#book">Book a Table</a></div>
+      <div class="actions"><a class="btn btn-coral btn-order" href="https://www.isotrestaurant.com/online-order">Order Now</a><a class="btn btn-ghost-light" href="#book">Book a Table</a></div>
       <ul class="hero-offers"><li><strong>10% off collection</strong><span>On collection orders from the Takeaway menu</span></li><li><strong>Free delivery</strong><span>Up to 3 miles from Radlett</span></li></ul>
     </div>
     <figure class="hero-photo"><img src="https://images.pexels.com/photos/29358856/pexels-photo-29358856.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Skewers of red pepper and seasoned minced kebab grilling over glowing charcoal with smoke rising" style="object-position:50% 50%" fetchpriority="high" decoding="async"></figure>
@@ -239,7 +242,7 @@ footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);paddin
     <div class="panel " role="tabpanel" id="t-hot" aria-labelledby="t-hot-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Hot Meze Platter</h3><span class="price">£16.99 / £21.99</span></div><p>Feta Triangles, Grilled Halloumi, Calamari, Turkish Sucuk, Falafel (plus Mitite Kofte on Large). Small / large.</p></div><div class="dish"><div class="dish-top"><h3>Grilled Halloumi<span class="tag">V</span></h3><span class="price">£5.75</span></div><p>Charcoal-grilled goat’s cheese served warm.</p></div><div class="dish"><div class="dish-top"><h3>Imam Bayildi</h3><span class="price">£6.45</span></div><p>Aubergine stuffed with shallots, tomatoes, currants, pine kernels &amp; capsicum.</p></div><div class="dish"><div class="dish-top"><h3>Feta Triangles<span class="tag">V</span></h3><span class="price">£5.75</span></div><p>Crisp filo pastry filled with feta, spinach and fresh herbs.</p></div><div class="dish"><div class="dish-top"><h3>Mitite Kofte</h3><span class="price">£6.95</span></div><p>Grilled minced lamb meatballs seasoned with fresh herbs.</p></div><div class="dish"><div class="dish-top"><h3>Calamari</h3><span class="price">£7.75</span></div><p>Crisp fried rings of squid served with tartar sauce.</p></div></div></div>
     <div class="panel " role="tabpanel" id="t-grill" aria-labelledby="t-grill-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Adana (Kofte)</h3><span class="price">£16.50</span></div><p>Lightly spiced minced lamb combined with peppers and herbs, served with vegetables &amp; rice.</p></div><div class="dish"><div class="dish-top"><h3>Hummus Kavurma<span class="tag">N</span></h3><span class="price">£6.75</span></div><p>Creamy hummus topped with diced lamb and pine kernels fried in olive oil.</p></div><div class="dish"><div class="dish-top"><h3>Tiger Prawn</h3><span class="price">£7.75</span></div><p>Succulent tiger prawns cooked in rich garlic butter sauce.</p></div><div class="dish"><div class="dish-top"><h3>Baklava<span class="tag">N</span></h3><span class="price">£4.95</span></div><p>Traditional layered filo pastry with nuts and sweet syrup.</p></div></div></div>
     <p class="menu-note">Delivery &amp; takeaway prices shown from Isot’s current menu (10% discount applies on collection orders). Ask in-restaurant or call <a href="tel:01923855168">01923 855168</a> for dine-in à la carte details. <span class="tag">V</span> vegetarian <span class="tag">N</span> contains nuts</p>
-    <div class="menu-links center-links"><a class="btn btn-outline" href="https://www.isotrestaurant.com/menu?mId=64">Main Menu</a><a class="btn btn-outline" href="https://www.isotrestaurant.com/menu?mId=67">Kids</a><a class="btn btn-outline" href="https://www.isotrestaurant.com/menu?mId=65">Desserts</a><a class="btn btn-outline" href="https://www.isotrestaurant.com/menu?mId=62">Take Away</a><a class="btn btn-primary" href="https://www.isotrestaurant.com/online-order">Order Now</a></div>
+    <div class="menu-links center-links"><a class="btn btn-outline" href="https://www.isotrestaurant.com/menu?mId=64">Main Menu</a><a class="btn btn-outline" href="https://www.isotrestaurant.com/menu?mId=67">Kids</a><a class="btn btn-outline" href="https://www.isotrestaurant.com/menu?mId=65">Desserts</a><a class="btn btn-outline" href="https://www.isotrestaurant.com/menu?mId=62">Take Away</a><a class="btn btn-primary btn-order" href="https://www.isotrestaurant.com/online-order">Order Now</a></div>
   </div>
 </section>
 
@@ -251,7 +254,7 @@ footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);paddin
       <h2>Great food, a relaxed atmosphere</h2>
       <p class="lead">Our philosophy is very simple: Isot Restaurant is about great food, a relaxed atmosphere and a wonderful dining experience perfect for everything from a quick lunch to a full course dinner.</p>
       <p class="lead">We provide all sorts of meat, chicken, fish and vegetable dishes that are prepared by experienced chefs to the very high standards.</p>
-      <div class="actions"><a class="btn btn-primary" href="https://www.isotrestaurant.com/online-order">Order Now</a><a class="btn btn-outline" href="#book">Book a Table</a></div>
+      <div class="actions"><a class="btn btn-primary btn-order" href="https://www.isotrestaurant.com/online-order">Order Now</a><a class="btn btn-outline" href="#book">Book a Table</a></div>
     </div>
     <div class="story-pair">
       <div class="photo"><img src="https://images.pexels.com/photos/9510363/pexels-photo-9510363.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Grilled skewers of charred meat pieces with lettuce on a white plate" style="object-position:50% 50%" loading="eager" decoding="async"></div>
