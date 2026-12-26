@@ -1,334 +1,309 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Terranova Italian — Lakeside Dining at Stanborough Park, Welwyn Garden City</title>
+  <meta name="description" content="Enjoy freshly cooked Italian food while overlooking the south lake at Stanborough Park, Welwyn Garden City. Terranova Italian, since 1995.">
+  <title>Terranova Italian — Italian Food Overlooking the South Lake, Stanborough Park</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23e84e0f%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2734%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ffffff%27%3ET%3C%2Ftext%3E%3C%2Fsvg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --bg: #ffffff;
-      --mist: #f4f7f6;
-      --lake: #1c4a4e;
-      --lake-dark: #143639;
-      --orange: #d6621c;
-      --orange-hover: #b85012;
-      --ink: #22282a;
-      --muted: #5a6568;
-      --line: #e2e8e7;
-    }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Outfit', -apple-system, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-    .concept-bar {
-      background: var(--lake-dark); color: #cde0e1; text-align: center;
-      font-size: 12px; padding: 7px 14px;
-    }
-    .concept-bar strong { color: #ffffff; }
-    header {
-      position: sticky; top: 0; z-index: 40;
-      background: rgba(255,255,255,0.95); backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
-    }
-    .nav {
-      max-width: 1120px; margin: 0 auto; padding: 14px 20px;
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    }
-    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
-    .brand-mark {
-      background: var(--orange); color: #ffffff; font-weight: 700; font-size: 0.95rem;
-      padding: 6px 11px; border-radius: 8px; letter-spacing: 0.04em;
-    }
-    .brand-text { font-family: 'Libre Baskerville', Georgia, serif; font-size: 1.2rem; font-weight: 700; color: var(--lake); }
-    .nav-links { display: none; gap: 24px; }
-    .nav-links a { text-decoration: none; color: var(--ink); font-size: 0.92rem; font-weight: 500; }
-    .nav-links a:hover { color: var(--orange); }
-    .nav-actions { display: flex; gap: 8px; }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 11px 20px; border-radius: 8px; font-weight: 600; font-size: 0.9rem;
-      text-decoration: none; transition: all 0.2s ease; white-space: nowrap;
-    }
-    .btn-orange { background: var(--orange); color: #ffffff; }
-    .btn-orange:hover { background: var(--orange-hover); }
-    .btn-lake { background: var(--lake); color: #ffffff; }
-    .btn-lake:hover { background: var(--lake-dark); }
-    .btn-outline { background: transparent; color: var(--lake); border: 1.5px solid var(--lake); }
-    .btn-outline:hover { background: var(--mist); }
-    .btn-sm { padding: 9px 14px; font-size: 0.84rem; }
 
-    /* Hero */
-    .hero {
-      background: var(--mist); border-bottom: 1px solid var(--line);
-      padding: 44px 20px 60px;
-    }
-    .hero-inner { max-width: 1120px; margin: 0 auto; display: grid; gap: 32px; align-items: center; }
-    .kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--orange); margin-bottom: 10px; display: block; }
-    .hero h1 {
-      font-family: 'Libre Baskerville', Georgia, serif;
-      font-size: clamp(2.1rem, 5vw, 3.3rem); line-height: 1.18; color: var(--lake-dark); margin-bottom: 16px;
-    }
-    .hero p { color: var(--muted); font-size: 1.02rem; max-width: 520px; margin-bottom: 26px; }
-    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
-    .hero-img { border-radius: 18px; overflow: hidden; aspect-ratio: 16/11; box-shadow: 0 20px 44px rgba(20,54,57,0.12); }
-    .hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
+}
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-    /* Quick info strip */
-    .info-bar {
-      background: var(--lake); color: #ffffff; padding: 20px;
-    }
-    .info-bar-inner {
-      max-width: 1120px; margin: 0 auto;
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px;
-      font-size: 0.9rem;
-    }
-    .info-bar strong { display: block; font-size: 0.76rem; letter-spacing: 0.1em; text-transform: uppercase; color: #9ec8cb; margin-bottom: 2px; }
-    .info-bar a { color: #ffffff; text-decoration: none; }
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
 
-    section { padding: 64px 20px; }
-    .container { max-width: 1120px; margin: 0 auto; }
-    .sec-head { margin-bottom: 30px; max-width: 620px; }
-    .sec-head h2 { font-family: 'Libre Baskerville', serif; font-size: clamp(1.8rem, 4vw, 2.5rem); color: var(--lake-dark); margin-bottom: 10px; line-height: 1.2; }
-    .sec-head p { color: var(--muted); }
 
-    /* Menu tabs */
-    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
-    .tab {
-      padding: 10px 18px; border-radius: 8px; border: 1px solid var(--line);
-      background: var(--mist); color: var(--ink); font-family: inherit;
-      font-weight: 600; font-size: 0.9rem; cursor: pointer;
-    }
-    .tab.active { background: var(--lake); color: #ffffff; border-color: var(--lake); }
-    .panel { display: none; }
-    .panel.active { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
-    .dish {
-      background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px;
-    }
-    .dish-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 6px; }
-    .dish h3 { font-size: 1rem; font-weight: 600; color: var(--ink); }
-    .dish .price { font-weight: 700; color: var(--orange); white-space: nowrap; }
-    .dish p { font-size: 0.88rem; color: var(--muted); }
 
-    .links-row {
-      margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
-      background: var(--mist); padding: 16px 20px; border-radius: 12px; font-size: 0.9rem;
-    }
-    .links-row a { color: var(--lake); font-weight: 600; text-decoration: none; }
-    .links-row a:hover { text-decoration: underline; }
 
-    /* Lakeside story */
-    .lakeside { background: var(--mist); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-    .split { display: grid; gap: 28px; align-items: center; }
-    .split img { width: 100%; border-radius: 16px; aspect-ratio: 4/3; object-fit: cover; display: block; }
+main a:not(.btn), footer a:not(.btn){display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.socials a{display:inline-flex}
+.menu-links{justify-content:center}
+.gallery3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.gallery3 figure{margin:0;position:relative;aspect-ratio:4/3}
+.gallery3 figcaption{position:absolute;left:12px;bottom:12px;background:var(--cap-bg,#fff);color:var(--cap-fg,#1b1b1b);font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:4px}
+@media (max-width:760px){.gallery3{grid-template-columns:1fr;gap:14px}.gallery3 figure{aspect-ratio:16/10}}
+.hero-split{padding:56px 0 64px}
+.hero-split .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-split .hero-photo{aspect-ratio:4/3;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+@media (max-width:860px){.hero-split{padding:32px 0 44px}.hero-split .hero-grid{grid-template-columns:1fr;gap:26px}}
+.hero-full{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-full .hero-shade{position:absolute;inset:0;z-index:-1}
+.hero-full .hero-in{padding:110px 0 96px}
+.hero-full h1{max-width:780px}
+.hero-full p{max-width:580px;font-size:1.14rem}
+@media (max-width:760px){.hero-full .hero-in{padding:64px 0 56px}}
+.features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.feature{padding:24px;border-radius:var(--card-radius,16px);background:var(--feature-bg,var(--surface,#fff));border:1px solid var(--feature-line,var(--line))}
+.feature h3{margin-bottom:6px}
+.feature p{margin:0;color:var(--muted);font-size:.96rem}
+@media (max-width:900px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.features{grid-template-columns:1fr}}
+.band{padding:56px 0}
+.offer{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:32px 36px;border-radius:var(--card-radius,16px)}
+.offer h2{margin:0 0 6px}
+.offer p{margin:0}
+.offer-big{font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1}
+@media (max-width:760px){.offer{grid-template-columns:1fr;gap:14px;padding:26px 22px}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duo .photo{aspect-ratio:4/3}
+@media (max-width:760px){.duo{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--chip-line,var(--line));border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.timeline li{padding:24px;border-top:4px solid var(--accent);background:var(--surface,#fff);border-radius:0 0 12px 12px}
+.timeline .yr{font-family:var(--serif);font-size:1.8rem;font-weight:700;color:var(--accent)}
+@media (max-width:760px){.timeline{grid-template-columns:1fr}}
+.price-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.price-card{padding:30px 26px;border-radius:var(--card-radius,16px);text-align:center}
+.price-card .amt{font-family:var(--serif);font-size:2.8rem;font-weight:700;line-height:1;margin:8px 0}
+@media (max-width:760px){.price-cards{grid-template-columns:1fr}}
+.announce{text-align:center;font-weight:700;padding:9px 14px;font-size:.92rem}
 
-    /* Contact */
-    .visit { display: grid; gap: 20px; }
-    .card { background: var(--mist); border: 1px solid var(--line); border-radius: 16px; padding: 26px; }
-    .card h3 { font-family: 'Libre Baskerville', serif; font-size: 1.35rem; color: var(--lake-dark); margin-bottom: 14px; }
 
-    footer { background: var(--lake-dark); color: #cde0e1; padding: 40px 20px 28px; }
-    .foot-top {
-      max-width: 1120px; margin: 0 auto;
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;
-    }
-    .socials a {
-      width: 40px; height: 40px; border-radius: 50%;
-      background: rgba(255,255,255,0.1); color: #ffffff;
-      display: inline-flex; align-items: center; justify-content: center;
-    }
-    .socials a:hover { background: var(--orange); }
-    .foot-legal {
-      max-width: 1120px; margin: 22px auto 0; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.12);
-      font-size: 0.8rem; color: #95b5b8; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
-    }
+:root{--bg:#ffffff;--surface:#fff8f4;--accent:#c43a04;--ink:#2f2f2f;--muted:#555555;--line:#f0ddd2;--serif:'Libre Baskerville',Georgia,serif;--sans:'Source Sans 3',-apple-system,sans-serif;--header-bg:rgba(255,255,255,.97);--brand:#c43a04;--footer-bg:#2b2b2b;--concept-bg:#2b2b2b;--btn-bg:#b83804;--btn-hover:#962d03;--btn-fg:#fff;--outline:#c43a04;--price:#c43a04;--tab-on-bg:#b83804;--btn-radius:4px;--tab-radius:4px;--img-radius:6px;--card-radius:6px}
+.brand{flex-direction:row;align-items:center;gap:10px}
+.logo-sq{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;background:#e84e0f;color:#fff;font-family:var(--serif);font-weight:700;font-size:1.5rem;flex:none}
+.brand-name{font-family:var(--serif);font-size:1.25rem;color:#c43a04}
+@media (max-width:960px){.brand-name{font-size:1.02rem}}
+h2{color:#c43a04}
+.hero-split{background:#fff}
+.hero-split h1{color:#2b2b2b;font-size:clamp(2.1rem,4.6vw,3.5rem)}
+.hero-photo{border-radius:6px}
+.lake-strip{background:#b83804;color:#fff;padding:18px 0;font-weight:600}
+.lake-strip .wrap{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:center}
+.story{background:#fff8f4}
+.sign{font-family:var(--serif);font-style:italic;color:#c43a04}
+.card .socials a{color:#c43a04;border-color:#f0c9b6}
+.xmas{border:2px solid #dc4405;border-radius:6px;padding:22px 26px;margin-top:30px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.xmas p{margin:0}
+@media (max-width:960px){.brand-name,.brand-sub{white-space:normal;overflow:visible;text-overflow:clip}.brand-name{line-height:1.05}}
 
-    @media (min-width: 820px) {
-      .nav-links { display: flex; }
-      .hero-inner { grid-template-columns: 1fr 1fr; }
-      .split { grid-template-columns: 1fr 1fr; }
-      .visit { grid-template-columns: 1fr 1fr; }
-    }
+
   </style>
 </head>
-<body>
-  <div class="concept-bar">Private design concept by <strong>Apex Agentics</strong> — not an official site</div>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
 
-  <header>
-    <div class="nav">
-      <a class="brand" href="#">
-        <span class="brand-mark">T</span>
-        <span class="brand-text">Terranova Italian</span>
-      </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#menu">Menus</a>
-        <a href="#story">Stanborough Park</a>
-        <a href="#visit">Book &amp; Visit</a>
-      </nav>
-      <div class="nav-actions">
-        <a class="btn btn-outline btn-sm" href="tel:07768616207">07768 616 207</a>
-        <a class="btn btn-orange btn-sm" href="mailto:bookings@terranovarestaurants.com?subject=Table%20Booking%20%E2%80%94%20Terranova%20Italian">Book Table</a>
-      </div>
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top"><span class="logo-sq">T</span><span class="brand-name">Terranova Italian</span></a>
+    <nav class="nav-links" aria-label="Main"><a href="#menu">Menus</a><a href="#story">Our Story</a><a href="#visit">Book &amp; Visit</a></nav>
+    <a class="btn btn-primary btn-book" href="#visit">Book a Table</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile"><a href="#menu">Menus</a><a href="#story">Our Story</a><a href="#visit">Book &amp; Visit</a><a class="btn btn-primary" href="#visit">Book a Table</a></nav>
+</header>
+<main>
+
+<section class="hero-split">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Stanborough Park · Since 1995</span>
+      <h1>Enjoy freshly cooked Italian food while overlooking the south lake at Stanborough Park.</h1>
+      <p class="lead">Terranova Italian is the ideal spot for lunch, dinner or celebration. Whatever the occasion, we look forward to welcoming you.</p>
+      <div class="actions"><a class="btn btn-primary" href="mailto:bookings@terranovarestaurants.com?subject=Table%20Booking%20%E2%80%94%20Terranova%20Italian">Email a Booking</a><a class="btn btn-outline" href="tel:07768616207">Call 07768 616 207</a></div>
     </div>
-  </header>
+    <div class="photo hero-photo"><img src="https://images.pexels.com/photos/31769312/pexels-photo-31769312.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Bowl of spaghetti in tomato sauce topped with basil" style="object-position:50% 50%" fetchpriority="high" decoding="async"></div>
+  </div>
+</section>
+<div class="lake-strip"><div class="wrap"><span>South side Stanborough Park, AL8 6DF</span><span>Tuesday – Saturday</span><span>Bookings by email or phone</span></div></div>
 
-  <main>
-    <section class="hero">
-      <div class="hero-inner">
-        <div>
-          <span class="kicker">Stanborough Park · Est. 1995</span>
-          <h1>Freshly cooked Italian food overlooking the south lake.</h1>
-          <p>For over thirty years, Terranova Italian has been Welwyn Garden City’s favourite lakeside spot for relaxed lunches, romantic dinners and family celebrations.</p>
-          <div class="hero-cta">
-            <a class="btn btn-orange" href="tel:07768616207">Call 07768 616 207</a>
-            <a class="btn btn-lake" href="mailto:bookings@terranovarestaurants.com?subject=Table%20Booking%20Enquiry">Email a Booking</a>
-          </div>
-        </div>
-        <div class="hero-img">
-          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=80" alt="Refined Italian fine dining dish">
-        </div>
-      </div>
-    </section>
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head center"><span class="eyebrow">Christmas 2026 menu</span><h2>From Our Italian Kitchen</h2><p>Starters, mains, pasta, risotto and pizza. Mains come with potato and fresh vegetable of the day unless served with rice or spaghetti.</p></div>
+    <div class="tabs center" role="tablist" data-tabs><button class="tab" role="tab" id="tn-0-tab" aria-controls="tn-0" aria-selected="true" tabindex="0">Starters</button><button class="tab" role="tab" id="tn-1-tab" aria-controls="tn-1" aria-selected="false" tabindex="-1">Mains</button><button class="tab" role="tab" id="tn-2-tab" aria-controls="tn-2" aria-selected="false" tabindex="-1">Pasta &amp; Risotto</button><button class="tab" role="tab" id="tn-3-tab" aria-controls="tn-3" aria-selected="false" tabindex="-1">Pizza</button></div><div class="panel" role="tabpanel" id="tn-0" aria-labelledby="tn-0-tab"><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Minestrone all’Astigiana <span class="tag">V</span></h3><span class="price">£7</span></div><p>Mixed vegetable soup.</p></div><div class="dish"><div class="dish-top"><h3>Cocktail di Gamberetti</h3><span class="price">£9.50</span></div><p>Prawn cocktail in piquant sauce.</p></div><div class="dish"><div class="dish-top"><h3>Prosciutto &amp;amp; Melone</h3><span class="price">£9.50</span></div><p>Parma ham and melon.</p></div><div class="dish"><div class="dish-top"><h3>Funghi Ripieni alla Terranova <span class="tag">V</span></h3><span class="price">£9.95</span></div><p>Baked mushroom stuffed with vegetables, mozzarella and tomato sauce.</p></div><div class="dish"><div class="dish-top"><h3>Gamberoni Terranova</h3><span class="price">£13.95</span></div><p>Pan-fried prawns, garlic, chilli and lemon butter sauce.</p></div><div class="dish"><div class="dish-top"><h3>Calamari Fritti</h3><span class="price">£11.00</span></div><p>Deep fried squid.</p></div><div class="dish"><div class="dish-top"><h3>Melanzana alla Parmigiana <span class="tag">V</span></h3><span class="price">£9.95</span></div><p>Baked aubergine with tomato sauce, mozzarella and basil.</p></div><div class="dish"><div class="dish-top"><h3>Insalata Caprese</h3><span class="price">£7.50</span></div><p>Tomato and mozzarella with fresh basil and balsamic.</p></div></div></div><div class="panel" role="tabpanel" id="tn-1" aria-labelledby="tn-1-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Scaloppa Milanese</h3><span class="price">£22.50</span></div><p>Veal escalope breaded, with spaghetti Napoli or Bolognese sauce.</p></div><div class="dish"><div class="dish-top"><h3>Tournedos di Bue Rossini</h3><span class="price">£35.00</span></div><p>Beef fillet sautéed, served on toast with liver pâté topped with Madeira sauce.</p></div><div class="dish"><div class="dish-top"><h3>Fracosta di Manzo Pavarotti</h3><span class="price">£32.00</span></div><p>Beef sirloin sautéed with garlic, herbs, brandy and green peppercorn sauce.</p></div><div class="dish"><div class="dish-top"><h3>Agnello al Rosmarino</h3><span class="price">£24.95</span></div><p>Pan-fried lamb cutlets with garlic and rosemary.</p></div><div class="dish"><div class="dish-top"><h3>Pollo Cacciatore</h3><span class="price">£20.50</span></div><p>Chicken breast sautéed in shallots, mushrooms, white wine and tomato sauce.</p></div><div class="dish"><div class="dish-top"><h3>Spigola in Padella</h3><span class="price">£24.00</span></div><p>Pan-fried sea bass fillets in white wine, garlic and lemon butter sauce.</p></div><div class="dish"><div class="dish-top"><h3>Salmone Flamingo</h3><span class="price">£24.00</span></div><p>Salmon fillet with prawns in cream and tomato sauce.</p></div><div class="dish"><div class="dish-top"><h3>Pesce Spada</h3><span class="price">£24.95</span></div><p>Swordfish with capers, garlic, black olives and tomato sauce.</p></div></div></div><div class="panel" role="tabpanel" id="tn-2" aria-labelledby="tn-2-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Lasagne</h3><span class="price">£13.50</span></div><p>Beef ragù topped with cheese sauce.</p></div><div class="dish"><div class="dish-top"><h3>Tortelloni alla Terranova</h3><span class="price">£12.00</span></div><p>Spinach and ricotta in a cream, mushroom and tomato sauce.</p></div><div class="dish"><div class="dish-top"><h3>Penne all’Arrabbiata <span class="tag">V</span></h3><span class="price">£10.50</span></div><p>Chilli, garlic, basil and tomato sauce.</p></div><div class="dish"><div class="dish-top"><h3>Spaghetti Carbonara</h3><span class="price">£13.00</span></div><p>Pancetta, egg and cream.</p></div><div class="dish"><div class="dish-top"><h3>Tagliatelle con Gamberoni</h3><span class="price">£13.00</span></div><p>Prawns, rocket, garlic, white wine and tomato sauce.</p></div><div class="dish"><div class="dish-top"><h3>Spaghetti allo Scoglio</h3><span class="price">£14.50</span></div><p>Assorted seafood.</p></div><div class="dish"><div class="dish-top"><h3>Risotto alla Marinara</h3><span class="price">£14.50</span></div><p>Assorted seafood.</p></div><div class="dish"><div class="dish-top"><h3>Risotto Primavera <span class="tag">V</span></h3><span class="price">£12.90</span></div><p>Mixed vegetables.</p></div></div></div><div class="panel" role="tabpanel" id="tn-3" aria-labelledby="tn-3-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Margherita <span class="tag">V</span></h3><span class="price">£11.00</span></div><p>Tomato, mozzarella and basil.</p></div><div class="dish"><div class="dish-top"><h3>Regina</h3><span class="price">£12.50</span></div><p>Tomato, mozzarella, ham and mushrooms.</p></div><div class="dish"><div class="dish-top"><h3>Prosciutto Crudo</h3><span class="price">£13.95</span></div><p>Tomato, mozzarella, rocket, Parma ham and parmesan.</p></div><div class="dish"><div class="dish-top"><h3>Americana</h3><span class="price">£12.50</span></div><p>Tomato, mozzarella, pepperoni, peppers and fresh chilli.</p></div><div class="dish"><div class="dish-top"><h3>Fiorentina <span class="tag">V</span></h3><span class="price">£13.00</span></div><p>Tomato, mozzarella, spinach, parmesan and egg.</p></div><div class="dish"><div class="dish-top"><h3>Vegetariana <span class="tag">V</span></h3><span class="price">£13.00</span></div><p>Tomato, mozzarella and grilled vegetables.</p></div><div class="dish"><div class="dish-top"><h3>Quattro Stagioni</h3><span class="price">£13.50</span></div><p>Tomato, mozzarella, ham, artichokes, mushroom and black olives.</p></div><div class="dish"><div class="dish-top"><h3>Gluten-free pasta</h3><span class="price">+ £1.50</span></div><p>Gluten-free pasta with any sauce.</p></div></div></div>
+    <div class="xmas"><p><strong>Christmas 2026 menu</strong> and our wine, drinks and take-away menus.</p><div class="menu-links" style="margin:0"><a class="btn btn-outline" href="https://terranovarestaurants.com/wp-content/uploads/2026/11/GDA_368_Terranova_Christmas-2026_web.pdf" target="_blank" rel="noopener">Christmas 2026 Menu</a><a class="btn btn-outline" href="https://terranovarestaurants.com/wp-content/uploads/2024/07/GDA_368_WineDrinks_Feb2026-web.pdf" target="_blank" rel="noopener">Wine &amp; Drinks</a><a class="btn btn-outline" href="https://terranovarestaurants.com/wp-content/uploads/2021/09/GDA_368_TerranovaItalian_Take-Away-Menu_March2026-web.pdf" target="_blank" rel="noopener">Take-Away Menu</a></div></div>
+    <div class="gallery3"><figure class="photo"><img src="https://images.pexels.com/photos/32750827/pexels-photo-32750827.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Italian pizza or flatbread topped with cheese and fresh basil" style="object-position:50% 50%"  decoding="async"><figcaption>Pizza with basil</figcaption></figure><figure class="photo"><img src="https://images.pexels.com/photos/29460805/pexels-photo-29460805.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Glass of tiramisù dusted with cocoa" style="object-position:50% 50%"  decoding="async"><figcaption>Tiramisù</figcaption></figure><figure class="photo"><img src="https://images.pexels.com/photos/24554392/pexels-photo-24554392.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Italian bruschetta topped with tomatoes, mozzarella and basil on a board" style="object-position:50% 50%"  decoding="async"><figcaption>Bruschetta</figcaption></figure></div>
+    <p class="menu-note"><a href="https://terranovarestaurants.com/allergens-information/" target="_blank" rel="noopener">Allergens information</a></p>
+  </div>
+</section>
 
-    <div class="info-bar">
-      <div class="info-bar-inner">
-        <div><strong>Opening Hours</strong>Tue – Sat: 12 noon – 3pm · 6pm – 10:30pm<br><span style="opacity:0.8;font-size:0.82rem;">Closed Sunday &amp; Monday</span></div>
-        <div><strong>Lakeside Location</strong>South Side Stanborough Park, AL8 6DF<br><span style="opacity:0.8;font-size:0.82rem;">what3words: ///post.bands.rapid</span></div>
-        <div><strong>Takeaway &amp; Delivery</strong><a href="https://www.just-eat.co.uk/restaurants-terranovarestaurant-welwyngardencity/menu" target="_blank" rel="noopener">Order on Just Eat &rarr;</a></div>
-      </div>
+<section class="section story" id="story">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Our story</span>
+      <h2>Good home-cooked Italian food since 1995</h2>
+      <p>Since opening in 1995, we have aimed to serve good home-cooked Italian food with family-friendly service.</p>
+      <p class="sign">Vincenzo Terranova</p>
+      <div class="actions"><a class="btn btn-primary" href="https://www.just-eat.co.uk/restaurants-terranovarestaurant-welwyngardencity/menu" target="_blank" rel="noopener">Order on Just Eat</a></div>
     </div>
+    <div class="duo"><div class="photo"><img src="https://images.pexels.com/photos/32750827/pexels-photo-32750827.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Italian pizza or flatbread topped with cheese and fresh basil" style="object-position:50% 50%"  decoding="async"></div><div class="photo"><img src="https://images.pexels.com/photos/24554392/pexels-photo-24554392.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Italian bruschetta topped with tomatoes, mozzarella and basil on a board" style="object-position:50% 50%"  decoding="async"></div></div>
+  </div>
+</section>
 
-    <section id="menu">
-      <div class="container">
-        <div class="sec-head">
-          <span class="kicker">Seasonal &amp; Classic Dishes</span>
-          <h2>Explore the Menu</h2>
-          <p>Browse our starters, classic Italian mains, fresh seafood and pasta dishes right here — with wine list, takeaway and festive menus just a tap away.</p>
-        </div>
-
-        <div class="tabs" role="tablist">
-          <button class="tab active" role="tab" aria-selected="true" data-tab="starters">Starters</button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="mains">Mains &amp; Seafood</button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="pasta">Pasta &amp; Risotto</button>
-        </div>
-
-        <div id="tab-starters" class="panel active">
-          <article class="dish"><div class="dish-top"><h3>Cocktail di Gamberetti</h3><span class="price">£9.50</span></div><p>Classic prawn cocktail served in a piquant Marie Rose sauce.</p></article>
-          <article class="dish"><div class="dish-top"><h3>Gamberoni Terranova</h3><span class="price">£13.95</span></div><p>Pan-fried king prawns with garlic, chilli and lemon butter sauce.</p></article>
-          <article class="dish"><div class="dish-top"><h3>Funghi Ripieni alla Terranova (v)</h3><span class="price">£9.95</span></div><p>Baked mushroom stuffed with vegetables, melted mozzarella and tomato sauce.</p></article>
-          <article class="dish"><div class="dish-top"><h3>Calamari Fritti</h3><span class="price">£11.00</span></div><p>Crisp deep-fried squid served golden with fresh lemon.</p></article>
-          <article class="dish"><div class="dish-top"><h3>Melanzana alla Parmigiana (v)</h3><span class="price">£9.95</span></div><p>Oven-baked aubergine layered with tomato sauce, mozzarella and fresh basil.</p></article>
-          <article class="dish"><div class="dish-top"><h3>Insalata Caprese (v)</h3><span class="price">£7.50</span></div><p>Ripe tomatoes and creamy mozzarella finished with basil and balsamic.</p></article>
-        </div>
-
-        <div id="tab-mains" class="panel">
-          <article class="dish"><div class="dish-top"><h3>Tournedos di Bue Rossini</h3><span class="price">£35.00</span></div><p>Sautéed beef fillet on crisp toast with liver pâté and rich Madeira sauce.</p></article>
-          <article class="dish"><div class="dish-top"><h3>Scaloppa Milanese</h3><span class="price">£22.50</span></div><p>Breaded veal escalope served with spaghetti Napoli or Bolognese.</p></article>
-          <article class="dish"><div class="dish-top"><h3>Spigola in Padella</h3><span class="price">£24.00</span></div><p>Pan-fried sea bass fillets in white wine, garlic and lemon butter sauce.</p></article>
-          <article class="dish"><div class="dish-top"><h3>Agnello al Rosmarino</h3><span class="price">£24.95</span></div><p>Pan-fried lamb cutlets infused with fresh garlic and rosemary.</p></article>
-          <article class="dish"><div class="dish-top"><h3>Fracosta di Manzo Pavarotti</h3><span class="price">£32.00</span></div><p>Beef sirloin sautéed with garlic, herbs, brandy and green peppercorn sauce.</p></article>
-          <article class="dish"><div class="dish-top"><h3>Salmone Flamingo</h3><span class="price">£24.00</span></div><p>Salmon fillet cooked with prawns in a silky cream and tomato sauce.</p></article>
-        </div>
-
-        <div id="tab-pasta" class="panel">
-          <article class="dish"><div class="dish-top"><h3>Tortelloni alla Terranova</h3><span class="price">£12.00</span></div><p>Spinach and ricotta tortelloni in a creamy mushroom and tomato sauce.</p></article>
-          <article class="dish"><div class="dish-top"><h3>Lasagne</h3><span class="price">£13.50</span></div><p>Traditional beef ragù lasagne topped with golden cheese sauce.</p></article>
-          <article class="dish"><div class="dish-top"><h3>Spaghetti allo Scoglio</h3><span class="price">£14.50</span></div><p>Spaghetti tossed with assorted fresh seafood.</p></article>
-          <article class="dish"><div class="dish-top"><h3>Tagliatelle con Gamberoni</h3><span class="price">£13.00</span></div><p>Prawns, peppery rocket, garlic, white wine and tomato sauce.</p></article>
-          <article class="dish"><div class="dish-top"><h3>Spaghetti Carbonara</h3><span class="price">£13.00</span></div><p>Classic carbonara with pancetta, egg and cream.</p></article>
-          <article class="dish"><div class="dish-top"><h3>Risotto Primavera (v)</h3><span class="price">£12.90</span></div><p>Creamy Italian risotto with fresh seasonal vegetables.</p></article>
-        </div>
-
-        <div class="links-row">
-          <span style="color:var(--muted);">Full PDFs &amp; info:</span>
-          <a href="https://terranovarestaurants.com/wp-content/uploads/2026/11/GDA_368_Terranova_Christmas-2026_web.pdf" target="_blank" rel="noopener">Christmas 2026 Menu</a>
-          <span>·</span>
-          <a href="https://terranovarestaurants.com/wp-content/uploads/2024/07/GDA_368_WineDrinks_Feb2026-web.pdf" target="_blank" rel="noopener">Wine &amp; Drinks</a>
-          <span>·</span>
-          <a href="https://terranovarestaurants.com/wp-content/uploads/2021/09/GDA_368_TerranovaItalian_Take-Away-Menu_March2026-web.pdf" target="_blank" rel="noopener">Take-Away Menu</a>
-          <span>·</span>
-          <a href="https://terranovarestaurants.com/allergens-information/" target="_blank" rel="noopener">Allergens Information</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="lakeside" id="story">
-      <div class="container split">
-        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=80" alt="Bright waterside dining atmosphere">
-        <div>
-          <span class="kicker">Our Setting</span>
-          <h2 style="font-family:'Libre Baskerville',serif;font-size:2rem;color:var(--lake-dark);margin-bottom:14px;line-height:1.25;">A Welwyn Garden City landmark since 1995.</h2>
-          <p style="color:var(--muted);margin-bottom:14px;">Set right on the south side of Stanborough Park, Terranova pairs peaceful lakeside views with classic Italian cooking — mains served with fresh potato and seasonal vegetables of the day.</p>
-          <p style="color:var(--muted);margin-bottom:22px;">Whether you’re planning an anniversary dinner, a business lunch, or a festive family get-together, we look forward to welcoming you.</p>
-          <a class="btn btn-lake" href="mailto:bookings@terranovarestaurants.com?subject=Celebration%20Booking%20%E2%80%94%20Terranova">Plan a Celebration</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="visit">
-      <div class="container">
-        <div class="sec-head">
-          <span class="kicker">Reservations</span>
-          <h2>Book Your Lakeside Table</h2>
-        </div>
-        <div class="visit">
-          <div class="card">
-            <h3>Contact &amp; Directions</h3>
-            <p style="color:var(--muted);margin-bottom:12px;">South side Stanborough Park, Stanborough Road, Welwyn Garden City, AL8 6DF</p>
-            <p style="margin-bottom:8px;"><strong>Telephone:</strong> <a href="tel:07768616207" style="color:var(--orange);font-weight:700;text-decoration:none;">07768 616 207</a></p>
-            <p style="margin-bottom:20px;"><strong>Email:</strong> <a href="mailto:bookings@terranovarestaurants.com" style="color:var(--lake);font-weight:600;text-decoration:none;">bookings@terranovarestaurants.com</a></p>
-            <div style="display:flex;flex-wrap:wrap;gap:10px;">
-              <a class="btn btn-orange" href="tel:07768616207">Call 07768 616 207</a>
-              <a class="btn btn-outline" href="https://goo.gl/maps/oEFMBi4caYqJ41it6" target="_blank" rel="noopener">Google Maps</a>
-            </div>
-          </div>
-          <div class="card">
-            <h3>Opening Hours</h3>
-            <p style="margin-bottom:10px;"><strong>Tuesday – Saturday</strong><br><span style="color:var(--muted);">Lunch: 12:00 noon – 3:00pm<br>Dinner: 6:00pm – 10:30pm</span></p>
-            <p style="margin-bottom:18px;"><strong>Sunday &amp; Monday</strong><br><span style="color:var(--muted);">Closed</span></p>
-            <a class="btn btn-lake" href="https://www.just-eat.co.uk/restaurants-terranovarestaurant-welwyngardencity/menu" target="_blank" rel="noopener">Order Takeaway via Just Eat</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="foot-top">
-      <div>
-        <div style="font-family:'Libre Baskerville',serif;font-size:1.3rem;color:#ffffff;font-weight:700;">Terranova Italian</div>
-        <div style="font-size:0.85rem;color:#a8c5c8;margin-top:4px;">Stanborough Park, Welwyn Garden City, AL8 6DF · 07768 616 207</div>
-      </div>
-      <div class="socials" aria-label="Social media">
-        <a href="https://www.facebook.com/terranovaitalian" target="_blank" rel="noopener" aria-label="Facebook">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.13 8.44 9.88v-6.99H7.9v-2.89h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.19 2.24.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.89h-2.34v6.99C18.34 21.13 22 16.99 22 12z"/></svg>
-        </a>
-      </div>
+<section class="section" id="visit">
+  <div class="wrap visit-grid">
+    <div class="card"><span class="eyebrow">Opening hours</span><h2>Tuesday to Saturday</h2><ul class="hours"><li><span>Tuesday – Saturday, lunch</span><span>12 noon – 3:00pm</span></li><li><span>Tuesday – Saturday, dinner</span><span>6:00pm – 10:30pm</span></li><li><span>Sunday &amp; Monday</span><span>Closed</span></li></ul></div>
+    <div class="card"><span class="eyebrow">Bookings &amp; directions</span><h2>Book by Email or Phone</h2>
+      <ul class="contact-list"><li>South side Stanborough Park, Stanborough Road, Welwyn Garden City, AL8 6DF</li><li>what3words: ///post.bands.rapid</li><li>Telephone: <a href="tel:07768616207">07768 616 207</a></li><li>Email: <a href="mailto:bookings@terranovarestaurants.com">bookings@terranovarestaurants.com</a></li><li><a href="https://goo.gl/maps/oEFMBi4caYqJ41it6" target="_blank" rel="noopener">Google Maps</a></li></ul>
+      <div class="socials"><a href="https://www.facebook.com/terranovaitalian" target="_blank" rel="noopener" aria-label="Terranova Italian on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a></div>
+      <div class="actions"><a class="btn btn-primary" href="mailto:bookings@terranovarestaurants.com?subject=Table%20Booking%20%E2%80%94%20Terranova%20Italian">Email a Booking</a></div>
     </div>
-    <div class="foot-legal">
-      <span>© 2026 Terranova Restaurants Limited · Welwyn Garden City</span>
-      <span>Design concept by Apex Agentics — not an official site</span>
-    </div>
-  </footer>
+  </div>
+</section>
 
-  <script>
-    document.querySelectorAll('.tab').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.tab').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
-        document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
-        btn.classList.add('active');
-        btn.setAttribute('aria-selected', 'true');
-        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div><div class="foot-brand">Terranova Italian</div><div class="foot-meta">South side Stanborough Park, Welwyn Garden City AL8 6DF · 07768 616 207</div></div>
+    <div class="socials"><a href="https://www.facebook.com/terranovaitalian" target="_blank" rel="noopener" aria-label="Terranova Italian on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© 2026 Terranova Restaurants Limited · Welwyn Garden City</span><span>Private design concept by Apex Agentics — not an official site</span></div>
+</footer>
+<script>
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
       });
     });
-  </script>
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+</script>
 </body>
 </html>

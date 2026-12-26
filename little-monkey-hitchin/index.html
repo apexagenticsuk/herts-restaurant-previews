@@ -2,250 +2,314 @@
 <html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Authentic Thai flavours, freshly prepared in Hitchin. Little Monkey Kitchen, 23 Bancroft.">
   <title>Little Monkey Kitchen — Fresh Thai Food Made With Soul in Hitchin</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%2366cccb%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2734%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%231f3b3a%27%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --white: #FFFFFF;
-      --sage: #E8F3F0;
-      --teal: #0F6B5E;
-      --teal-dark: #0A4E45;
-      --coral: #D95D39;
-      --ink: #172121;
-      --muted: #526361;
-      --line: #DCE7E4;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-      background: var(--white);
-      color: var(--ink);
-      line-height: 1.6;
-      overflow-x: hidden;
-      padding-bottom: 74px;
-    }
-    img { max-width: 100%; display: block; }
-    .concept-bar {
-      background: var(--teal-dark);
-      color: #D7ECE8;
-      text-align: center;
-      font-size: 0.78rem;
-      padding: 8px 16px;
-    }
-    header {
-      position: sticky; top: 0; z-index: 50;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--line);
-    }
-    .nav-wrap {
-      max-width: 1120px; margin: 0 auto; padding: 14px 20px;
-      display: flex; justify-content: space-between; align-items: center;
-    }
-    .brand {
-      font-family: 'Bricolage Grotesque', system-ui, sans-serif;
-      font-size: 1.35rem; font-weight: 700;
-      color: var(--teal); text-decoration: none;
-    }
-    .nav-links { display: none; gap: 22px; align-items: center; font-size: 0.92rem; font-weight: 600; }
-    .nav-links a { color: var(--muted); text-decoration: none; }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 12px 22px; border-radius: 999px;
-      font-weight: 600; font-size: 0.92rem;
-      text-decoration: none; border: 1.5px solid transparent; cursor: pointer;
-    }
-    .btn-teal { background: var(--teal); color: #fff; }
-    .btn-teal:hover { background: var(--teal-dark); }
-    .btn-coral { background: var(--coral); color: #fff; }
-    .btn-outline { border-color: var(--teal); color: var(--teal); background: transparent; }
-    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
-    .hero {
-      background: linear-gradient(180deg, var(--sage) 0%, #FFFFFF 100%);
-      padding: 40px 0 60px;
-    }
-    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: center; }
-    .badge {
-      display: inline-block; background: #fff; border: 1px solid var(--line);
-      color: var(--teal); font-weight: 700; font-size: 0.78rem;
-      padding: 6px 14px; border-radius: 999px; margin-bottom: 14px;
-    }
-    h1, h2, h3 { font-family: 'Bricolage Grotesque', system-ui, sans-serif; line-height: 1.12; margin: 0; }
-    .hero h1 { font-size: clamp(2.2rem, 6.5vw, 3.6rem); color: var(--ink); margin-bottom: 14px; }
-    .hero p { color: var(--muted); font-size: 1.04rem; margin: 0 0 24px; max-width: 52ch; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
-    .hero-img { border-radius: 24px; overflow: hidden; aspect-ratio: 4/3; box-shadow: 0 20px 44px rgba(15, 107, 94, 0.12); }
-    .hero-img img { width: 100%; height: 100%; object-fit: cover; }
-    section.pad { padding: 56px 0; }
-    .story-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
-    .story-card {
-      background: var(--sage); border-radius: 18px; padding: 26px;
-    }
-    .story-card h3 { font-size: 1.35rem; color: var(--teal-dark); margin-bottom: 8px; }
-    .story-card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
-    .photo-duo { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 28px; }
-    .photo-duo img { border-radius: 18px; aspect-ratio: 16/10; width: 100%; object-fit: cover; }
-    .newsletter {
-      background: var(--teal); color: #fff; border-radius: 22px; padding: 32px 26px;
-      display: grid; grid-template-columns: 1fr; gap: 20px; align-items: center;
-    }
-    .nl-form { display: flex; flex-wrap: wrap; gap: 10px; }
-    .nl-form input {
-      flex: 1 1 220px; padding: 12px 16px; border-radius: 999px;
-      border: none; font-family: inherit; font-size: 0.95rem;
-    }
-    .visit-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
-    .card { border: 1px solid var(--line); border-radius: 18px; padding: 26px; background: #fff; }
-    .hours-row { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 0.94rem; }
-    .hours-row:last-child { border-bottom: none; }
-    .socials { display: flex; gap: 12px; margin-top: 16px; }
-    .social-link {
-      width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line);
-      display: inline-flex; align-items: center; justify-content: center;
-      color: var(--teal); text-decoration: none;
-    }
-    .social-link:hover { background: var(--teal); color: #fff; }
-    footer { border-top: 1px solid var(--line); padding: 32px 0 40px; font-size: 0.86rem; color: var(--muted); }
-    .mobile-bar {
-      position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
-      background: #fff; border-top: 1px solid var(--line);
-      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
-    }
-    .mobile-bar .btn { width: 100%; padding: 11px; font-size: 0.86rem; }
-    @media (min-width: 768px) {
-      body { padding-bottom: 0; }
-      .nav-links { display: flex; }
-      .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 48px; }
-      .story-grid { grid-template-columns: repeat(3, 1fr); }
-      .photo-duo { grid-template-columns: 1fr 1fr; }
-      .newsletter { grid-template-columns: 1.1fr 0.9fr; padding: 40px; }
-      .visit-grid { grid-template-columns: 1fr 1fr; }
-      .mobile-bar { display: none; }
-    }
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
+}
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
+
+
+
+
+main a:not(.btn), footer a:not(.btn){display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.socials a{display:inline-flex}
+.menu-links{justify-content:center}
+.gallery3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.gallery3 figure{margin:0;position:relative;aspect-ratio:4/3}
+.gallery3 figcaption{position:absolute;left:12px;bottom:12px;background:var(--cap-bg,#fff);color:var(--cap-fg,#1b1b1b);font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:4px}
+@media (max-width:760px){.gallery3{grid-template-columns:1fr;gap:14px}.gallery3 figure{aspect-ratio:16/10}}
+.hero-split{padding:56px 0 64px}
+.hero-split .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-split .hero-photo{aspect-ratio:4/3;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+@media (max-width:860px){.hero-split{padding:32px 0 44px}.hero-split .hero-grid{grid-template-columns:1fr;gap:26px}}
+.hero-full{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-full .hero-shade{position:absolute;inset:0;z-index:-1}
+.hero-full .hero-in{padding:110px 0 96px}
+.hero-full h1{max-width:780px}
+.hero-full p{max-width:580px;font-size:1.14rem}
+@media (max-width:760px){.hero-full .hero-in{padding:64px 0 56px}}
+.features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.feature{padding:24px;border-radius:var(--card-radius,16px);background:var(--feature-bg,var(--surface,#fff));border:1px solid var(--feature-line,var(--line))}
+.feature h3{margin-bottom:6px}
+.feature p{margin:0;color:var(--muted);font-size:.96rem}
+@media (max-width:900px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.features{grid-template-columns:1fr}}
+.band{padding:56px 0}
+.offer{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:32px 36px;border-radius:var(--card-radius,16px)}
+.offer h2{margin:0 0 6px}
+.offer p{margin:0}
+.offer-big{font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1}
+@media (max-width:760px){.offer{grid-template-columns:1fr;gap:14px;padding:26px 22px}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duo .photo{aspect-ratio:4/3}
+@media (max-width:760px){.duo{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--chip-line,var(--line));border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.timeline li{padding:24px;border-top:4px solid var(--accent);background:var(--surface,#fff);border-radius:0 0 12px 12px}
+.timeline .yr{font-family:var(--serif);font-size:1.8rem;font-weight:700;color:var(--accent)}
+@media (max-width:760px){.timeline{grid-template-columns:1fr}}
+.price-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.price-card{padding:30px 26px;border-radius:var(--card-radius,16px);text-align:center}
+.price-card .amt{font-family:var(--serif);font-size:2.8rem;font-weight:700;line-height:1;margin:8px 0}
+@media (max-width:760px){.price-cards{grid-template-columns:1fr}}
+.announce{text-align:center;font-weight:700;padding:9px 14px;font-size:.92rem}
+
+
+:root{--bg:#ffffff;--surface:#f3fbfb;--accent:#1f7f7e;--ink:#23302f;--muted:#4d5f5e;--line:#d9eceb;--serif:'Nunito',sans-serif;--sans:'Nunito',-apple-system,sans-serif;--header-bg:rgba(255,255,255,.97);--brand:#1f8f8e;--brand-font:'Pacifico',cursive;--footer-bg:#1f3b3a;--concept-bg:#1f3b3a;--btn-bg:#b8401f;--btn-hover:#96331a;--btn-fg:#fff;--outline:#1f7f7e;--price:#b8401f;--tab-on-bg:#1f7f7e;--feature-bg:#fffbea;--feature-line:#f3e7a8;--hw:800;--btn-radius:999px}
+.brand-name{font-weight:400;font-size:2rem;color:#1f8f8e}
+.announce{background:#fed30d;color:#2b2a1a}
+h1,h2,h3{letter-spacing:-.01em}
+.hero-split{background:linear-gradient(180deg,#e6f8f7 0%,#ffffff 100%)}
+.hero-split h1{color:#1f6f6e}
+.hero-photo{border-radius:28px;border:6px solid #fff}
+.monkey{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid #66cccb;color:#1f6f6e;border-radius:999px;padding:6px 14px;font-weight:800;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
+.lunch{background:#fff7cf;border:2px dashed #e2b800;border-radius:22px;padding:28px 30px;margin-top:34px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center}
+.lunch .amt{font-size:2.6rem;font-weight:800;color:#b8401f;line-height:1}
+.lunch h3{margin:0 0 4px}
+.lunch p{margin:0;color:#4d4a33}
+@media (max-width:640px){.lunch{grid-template-columns:1fr;gap:10px}}
+.story{background:#1f7f7e;color:#fff}
+.story h2,.story p{color:#fff}
+.story .eyebrow{color:#fff}
+.story .feature h3{color:#1f6f6e}
+.story .feature p{color:#4d5f5e}
+.card .socials a{color:#1f6f6e;border-color:#bfe0df}
+@media (max-width:960px){.brand-name,.brand-sub{white-space:normal;overflow:visible;text-overflow:clip}.brand-name{line-height:1.05}}
+
+
   </style>
 </head>
-<body>
-  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
-
-  <header>
-    <div class="nav-wrap">
-      <a class="brand" href="#top">Little Monkey Kitchen</a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#about">Our Kitchen</a>
-        <a href="#visit">Hours &amp; Location</a>
-        <a class="btn btn-teal" href="https://littlemonkeykitchen.co.uk/reservations/" target="_blank" rel="noopener">Book a Table</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="badge">Hitchin · 4.8 ★ (130 reviews)</span>
-          <h1>Fresh Thai Food, Made With Soul.</h1>
-          <p>Find us in the heart of Hitchin on Bancroft — cooking vibrant, soulful Thai dishes from Tuesday to Saturday for lunch and evening dining.</p>
-          <div class="hero-actions">
-            <a class="btn btn-teal" href="https://littlemonkeykitchen.co.uk/reservations/" target="_blank" rel="noopener">Reserve a Table</a>
-            <a class="btn btn-outline" href="tel:+441462337710"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01462 337710</a>
-          </div>
-          <p style="font-size: 0.9rem; margin: 0;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> 23 Bancroft, Hitchin, Hertfordshire SG5 1JW</p>
-        </div>
-        <div class="hero-img">
-          <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=1600&q=80" alt="Fresh soulful Thai cuisine">
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="pad">
-      <div class="container">
-        <h2 style="font-size: clamp(1.8rem, 4.5vw, 2.5rem); margin-bottom: 22px;">Instant, welcoming &amp; easy to book</h2>
-        <div class="story-grid">
-          <div class="story-card">
-            <h3>Cooked Fresh to Order</h3>
-            <p>Vibrant Thai cooking rooted in family recipes — honest flavours prepared fresh for every service.</p>
-          </div>
-          <div class="story-card">
-            <h3>Lunch &amp; Dinner</h3>
-            <p>Open Tuesday to Saturday for midday lunch (12:30–14:30) and relaxed evening dining (17:30–21:00).</p>
-          </div>
-          <div class="story-card">
-            <h3>One Clear Booking Link</h3>
-            <p>Book your table straight online in seconds, or call our Hitchin team on 01462 337710.</p>
-          </div>
-        </div>
-        <div class="photo-duo">
-          <img src="https://images.unsplash.com/photo-1548943487-a2e4e43b4853?auto=format&fit=crop&w=1000&q=80" alt="Fresh herbs and Thai dishes">
-          <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=80" alt="Colourful Thai rice and noodle bowl">
-        </div>
-      </div>
-    </section>
-
-    <section class="pad" style="padding-top: 0;">
-      <div class="container">
-        <div class="newsletter">
-          <div>
-            <h2 style="font-size: 1.85rem; margin-bottom: 8px;">Get recent news &amp; seasonal updates</h2>
-            <p style="margin: 0; color: #D7ECE8;">Hear first about seasonal specials, new dishes and events at Little Monkey Kitchen in Hitchin.</p>
-          </div>
-          <div>
-            <form class="nl-form" id="nlForm">
-              <input type="email" placeholder="Your email address" aria-label="Email address" required>
-              <button type="submit" class="btn btn-coral">Join List</button>
-            </form>
-            <p id="nlMsg" style="margin: 10px 0 0; font-size: 0.86rem; color: #FDE68A; display: none;"></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="visit" class="pad" style="padding-top: 0;">
-      <div class="container visit-grid">
-        <div class="card">
-          <h2 style="font-size: 1.7rem; color: var(--teal); margin-bottom: 12px;">Opening Hours</h2>
-          <div class="hours-row"><span>Tuesday – Saturday (Lunch)</span><strong>12:30 – 14:30</strong></div>
-          <div class="hours-row"><span>Tuesday – Saturday (Dinner)</span><strong>17:30 – 21:00</strong></div>
-          <div class="hours-row"><span>Sunday &amp; Monday</span><strong style="color: var(--coral);">Closed</strong></div>
-        </div>
-        <div class="card">
-          <h2 style="font-size: 1.7rem; color: var(--teal); margin-bottom: 12px;">Find Us in Hitchin</h2>
-          <p style="color: var(--muted); margin: 0 0 10px;">Little Monkey Kitchen, 23 Bancroft, Hitchin, Hertfordshire SG5 1JW</p>
-          <p style="margin: 0 0 6px;"><strong>Phone:</strong> <a href="tel:+441462337710">+44 1462 337710</a></p>
-          <p style="margin: 0 0 12px;"><strong>Email:</strong> <a href="mailto:info@littlemonkeykitchen.co.uk">info@littlemonkeykitchen.co.uk</a></p>
-          <div class="socials" aria-label="Little Monkey Kitchen social media">
-            <a class="social-link" href="https://www.facebook.com/littlemonkeythai" target="_blank" rel="noopener" aria-label="Little Monkey Kitchen on Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07c0 4.99 3.64 9.13 8.4 9.93v-7.03H7.73v-2.9h2.53V9.85c0-2.5 1.49-3.88 3.77-3.88 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.77l-.44 2.9h-2.33V22c4.76-.8 8.4-4.94 8.4-9.93z"/></svg></a>
-            <a class="social-link" href="https://www.instagram.com/littlemonkeythai" target="_blank" rel="noopener" aria-label="Little Monkey Kitchen on Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.73 3.73 0 0 1-1.38-.9 3.73 3.73 0 0 1-.9-1.38c-.16-.43-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.12 1.38A5.87 5.87 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.12.66.66 1.33 1.08 2.12 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.87 5.87 0 0 0 2.12-1.38 5.87 5.87 0 0 0 1.38-2.12c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.87 5.87 0 0 0-1.38-2.12A5.87 5.87 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;">
-      <div>© 2026 Little Monkey &amp; Family Ltd · 23 Bancroft, Hitchin SG5 1JW</div>
-      <div>Private concept preview</div>
-    </div>
-  </footer>
-
-  <div class="mobile-bar" role="region" aria-label="Quick actions">
-    <a class="btn btn-outline" href="tel:+441462337710"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
-    <a class="btn btn-teal" href="https://littlemonkeykitchen.co.uk/reservations/" target="_blank" rel="noopener">Book Table</a>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
+<div class="announce">Open Tuesday to Saturday · Lunch 12:30–14:30 · Dinner 17:30–21:00 · 23 Bancroft, Hitchin</div>
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top"><span class="brand-name">Little Monkey</span><span class="brand-sub">Kitchen · Hitchin</span></a>
+    <nav class="nav-links" aria-label="Main"><a href="#menu">Menu</a><a href="#story">Our Kitchen</a><a href="#visit">Visit &amp; Hours</a></nav>
+    <a class="btn btn-primary btn-book" href="https://www.restaurantlogin.com/api/fb/_eo1o9" target="_blank" rel="noopener">Order Now</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile"><a href="#menu">Menu</a><a href="#story">Our Kitchen</a><a href="#visit">Visit &amp; Hours</a><a class="btn btn-primary" href="https://www.restaurantlogin.com/api/fb/_eo1o9" target="_blank" rel="noopener">Order Now</a></nav>
+</header>
+<main>
 
-  <script>
-    document.getElementById('nlForm').addEventListener('submit', e => {
-      e.preventDefault();
-      const m = document.getElementById('nlMsg');
-      m.style.display = 'block';
-      m.textContent = 'Preview confirmation — on the live site this connects straight to your mailing list.';
+<section class="hero-split">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="monkey">Hitchin · Thai Kitchen</span>
+      <h1>Fresh Thai Food Made With Soul</h1>
+      <p class="lead">Authentic Thai flavours, freshly prepared in Hitchin. Join us for lunch or dinner, Tuesday to Saturday, or order online for collection.</p>
+      <div class="actions"><a class="btn btn-primary" href="https://www.restaurantlogin.com/api/fb/_eo1o9" target="_blank" rel="noopener">Order Now</a><a class="btn btn-outline" href="https://littlemonkeykitchen.co.uk/reservations/" target="_blank" rel="noopener">Reserve a Table</a></div>
+    </div>
+    <div class="photo hero-photo"><img src="https://images.pexels.com/photos/12561891/pexels-photo-12561891.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Overhead Thai spread with pad Thai, lime, beansprouts and small bowls of peanuts and chilli flakes" style="object-position:50% 50%" fetchpriority="high" decoding="async"></div>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head center"><span class="eyebrow">Our menu</span><h2>Bold Thai Flavours, Fresh Ingredients</h2><p>From crispy small plates and warming curries to noodles, rice dishes and Little Monkey specials, for lunch, dinner, collection and delivery.</p></div>
+    <div class="tabs center" role="tablist" data-tabs><button class="tab" role="tab" id="lm-0-tab" aria-controls="lm-0" aria-selected="true" tabindex="0">Signature Specials</button><button class="tab" role="tab" id="lm-1-tab" aria-controls="lm-1" aria-selected="false" tabindex="-1">Lunch Menu · £12.95</button></div><div class="panel" role="tabpanel" id="lm-0" aria-labelledby="lm-0-tab"><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Spectacular Lamb Shank</h3><span class="price">£24.95</span></div><p>Super tender 12-hour sous vide Australian lamb shank in rich creamy Panang curry sauce with lime leaves and chilli. A limited number per day.</p></div><div class="dish"><div class="dish-top"><h3>Hide &amp;amp; Seek Peekaboo</h3><span class="price">£19.95</span></div><p>Aromatic crispy roast duck with mixed Thai herbs, fried shallot, fried garlic, onion, tomatoes, mint and chilli, with a homemade spicy Thai dressing.</p></div><div class="dish"><div class="dish-top"><h3>Thai Me Up!</h3><span class="price">£17.95</span></div><p>Thai and Japanese yakisoba-style stir-fried spicy thick egg noodles with chicken, prawns and vegetables in a salty, sweet and savoury sauce with holy basil.</p></div><div class="dish"><div class="dish-top"><h3>Kung Fu Fighting</h3><span class="price">£17.95</span></div><p>Stir-fried mince beef with garlic, chilli, green bean, onion, bell pepper and holy basil, served with jasmine rice and a fried egg on top.</p></div><div class="dish"><div class="dish-top"><h3>The 3 Musketeers</h3><span class="price">£20.95</span></div><p>Three popular curries served tapas style: Massaman beef brisket curry, green curry chicken and Panang curry prawns, with jasmine rice.</p></div><div class="dish"><div class="dish-top"><h3>Tom Kha Chicken Soup</h3><span class="price">£6.95</span></div><p>Silky coconut soup with fresh lemongrass, mushroom, lime leaves, galangal and fresh coriander.</p></div></div></div><div class="panel" role="tabpanel" id="lm-1" aria-labelledby="lm-1-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Choose a starter</h3></div><p>Tom Yum soup with prawns, vegetable spring rolls, chicken satay or salt &amp; pepper squid.</p></div><div class="dish"><div class="dish-top"><h3>Choose a main</h3></div><p>Green curry chicken, Massaman beef (+£0.55), red curry chicken, Panang curry with prawns, sweet &amp; sour chicken, spicy Thai holy basil with chicken, or aromatic ginger tofu &amp; vegetables (V).</p></div><div class="dish"><div class="dish-top"><h3>Choose a drink</h3></div><p>Coke, Coke Zero or still water.</p></div><div class="dish"><div class="dish-top"><h3>All for just £12.95</h3></div><p>Lunch is served Tuesday to Saturday, 12:30–14:30.</p></div></div></div>
+    <div class="lunch"><div class="amt">£12.95</div><div><h3>Lunch Menu</h3><p>A starter, a main and a drink, Tuesday to Saturday at lunchtime.</p></div></div>
+    <div class="gallery3"><figure class="photo"><img src="https://images.pexels.com/photos/28351167/pexels-photo-28351167.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Thai green papaya salad with shredded vegetables, lime and herbs on a plate" style="object-position:50% 50%"  decoding="async"><figcaption>Papaya salad</figcaption></figure><figure class="photo"><img src="https://images.pexels.com/photos/34540921/pexels-photo-34540921.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Close-up of a golden Thai curry with pieces of chicken or fish in a creamy sauce" style="object-position:50% 50%"  decoding="async"><figcaption>Thai curry</figcaption></figure><figure class="photo"><img src="https://images.pexels.com/photos/35063430/pexels-photo-35063430.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Plate of Thai stir-fried noodles with vegetables and herbs" style="object-position:50% 50%"  decoding="async"><figcaption>Stir-fried noodles</figcaption></figure></div>
+    <div class="menu-links"><a class="btn btn-outline" href="https://littlemonkeykitchen.co.uk/menu/" target="_blank" rel="noopener">See the Full Menu</a><a class="btn btn-primary" href="https://www.restaurantlogin.com/api/fb/_eo1o9" target="_blank" rel="noopener">Place an Order</a></div>
+  </div>
+</section>
+
+<section class="section story" id="story">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">Private dining &amp; group bookings</span>
+        <h2>Celebrate with Little Monkey Kitchen</h2>
+        <p>Bring family, friends or colleagues together and enjoy fresh Thai food in a friendly, relaxed setting. Whether it is a birthday, casual celebration, team meal or group get-together, we can help make your booking simple and comfortable.</p>
+        <div class="actions"><a class="btn btn-light" style="color:#1f6f6e" href="https://littlemonkeykitchen.co.uk/reservations/" target="_blank" rel="noopener">Reserve a Table</a></div>
+      </div>
+      <div class="features" style="grid-template-columns:1fr">
+        <div class="feature"><h3>Signature Thai specials</h3><p>House dishes such as our 12-hour sous vide lamb shank in Panang sauce.</p></div>
+        <div class="feature"><h3>Fresh curries and noodles</h3><p>Green, red, Massaman and Panang curries, noodles and rice dishes.</p></div>
+        <div class="feature"><h3>Small plates and sharing dishes</h3><p>Crispy starters and sharing plates for the table.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="visit">
+  <div class="wrap visit-grid">
+    <div class="card"><span class="eyebrow">Opening hours</span><h2>Tuesday to Saturday</h2><ul class="hours"><li><span>Tuesday – Saturday, lunch</span><span>12:30 – 14:30</span></li><li><span>Tuesday – Saturday, dinner</span><span>17:30 – 21:00</span></li><li><span>Sunday &amp; Monday</span><span>Closed</span></li></ul></div>
+    <div class="card"><span class="eyebrow">Find us</span><h2>Visit us in Hitchin</h2>
+      <ul class="contact-list"><li>Little Monkey Kitchen, 23 Bancroft, Hitchin, Hertfordshire SG5 1JW</li><li>Phone: <a href="tel:+441462337710">01462 337710</a></li><li>Email: <a href="mailto:info@littlemonkeykitchen.co.uk">info@littlemonkeykitchen.co.uk</a></li></ul>
+      <div class="socials"><a href="https://www.facebook.com/littlemonkeythai" target="_blank" rel="noopener" aria-label="Little Monkey Kitchen on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a><a href="https://www.instagram.com/littlemonkeythai" target="_blank" rel="noopener" aria-label="Little Monkey Kitchen on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div><div class="foot-brand">Little Monkey Kitchen</div><div class="foot-meta">23 Bancroft, Hitchin SG5 1JW · 01462 337710</div></div>
+    <div class="socials"><a href="https://www.facebook.com/littlemonkeythai" target="_blank" rel="noopener" aria-label="Little Monkey Kitchen on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a><a href="https://www.instagram.com/littlemonkeythai" target="_blank" rel="noopener" aria-label="Little Monkey Kitchen on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© 2026 Little Monkey &amp; Family Ltd · Hitchin</span><span>Private design concept by Apex Agentics — not an official site</span></div>
+</footer>
+<script>
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
+      });
     });
-  </script>
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+</script>
 </body>
 </html>
