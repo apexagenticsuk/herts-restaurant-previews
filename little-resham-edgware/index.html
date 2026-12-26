@@ -2,128 +2,311 @@
 <html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Private design concept for Little Resham, Edgware.">
-  <title>Little Resham — Indian Restaurant, Edgware</title>
+  <meta name="description" content="Little Resham, a vegetarian Indian restaurant serving the community of Edgware, with vegan options. 34 Station Road, Edgware.">
+  <title>Little Resham — Vegetarian Indian Restaurant in Edgware</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%231a1530%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2734%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23d9ad4a%27%3ER%3C%2Ftext%3E%3C%2Fsvg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@600;700&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
+
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;overflow-x:hidden;padding-bottom:76px}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
 img{max-width:100%;display:block}
-a{overflow-wrap:anywhere}
-.concept-bar{font-size:.74rem;letter-spacing:.02em;text-align:center;padding:7px 12px;line-height:1.35}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
 .socials{display:flex;gap:10px;flex-wrap:wrap}
-.soc{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;text-decoration:none}
-.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:90;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));}
-.mobile-bar a{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 10px;font-weight:700;text-decoration:none;font-size:.95rem;min-width:0}
-@media (min-width:900px){.mobile-bar{display:none}body{padding-bottom:0}}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
+}
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-:root{--cream:#fbf6ec;--paper:#fffdf8;--ink:#2e2419;--gold:#b8862b;--gold2:#8f6620;--sage:#5d6b45;--line:#eadfc9;--mut:#6f6253}
-body{background:var(--cream);color:var(--ink);font-family:'Karla',system-ui,sans-serif;line-height:1.65}
-.concept-bar{background:var(--ink);color:#d9ccb6}
-h1,h2,h3,.brand{font-family:'Fraunces',Georgia,serif;font-weight:600}
-.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
-header{background:var(--paper);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0}
-.brand{font-size:1.6rem;text-decoration:none;color:var(--ink);line-height:1}
-.brand small{display:block;font-family:'Karla',sans-serif;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);margin-top:5px}
-.navlinks{display:none;gap:24px}.navlinks a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:.95rem}
-.btn-gold{background:var(--gold);color:#fff}.btn-gold:hover{background:var(--gold2)}
-.btn-ghost{border-color:var(--ink);color:var(--ink)}
-.hero{padding:34px 0 48px}
-.hero-grid{display:grid;gap:26px;align-items:center}
-.tag{display:inline-block;background:#f1e4c6;color:var(--gold2);font-weight:700;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 14px;border-radius:999px}
-h1{font-size:clamp(2.3rem,7vw,4rem);line-height:1.06;margin:16px 0 14px}
-h1 span{color:var(--gold)}
-.hero p{color:var(--mut);max-width:50ch;margin:0 0 24px;font-size:1.05rem}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.hero-img{position:relative}
-.hero-img img{border-radius:220px 220px 24px 24px;aspect-ratio:4/5;object-fit:cover;width:100%;max-height:560px}
-.hero-img .badge{position:absolute;left:14px;bottom:18px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px 16px;font-weight:700;box-shadow:0 8px 24px rgba(46,36,25,.12)}
-.hero-img .badge small{display:block;font-weight:400;color:var(--mut)}
-.services{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px}
-.svc{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px;text-align:center}
-.svc b{display:block;font-family:'Fraunces',serif;font-size:1.1rem;color:var(--sage)}
-.svc span{font-size:.88rem;color:var(--mut)}
-section{padding:52px 0}
-h2{font-size:clamp(1.8rem,5vw,2.6rem);margin:0 0 6px}
-.kicker{color:var(--gold2);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.74rem}
-.cards{display:grid;gap:14px;margin-top:24px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;justify-content:space-between;gap:12px;align-items:center}
-.card .n{font-weight:700;font-size:1.02rem}
-.card .p{font-family:'Fraunces',serif;color:var(--gold2);font-size:1.25rem;white-space:nowrap}
-.note{color:var(--mut);font-size:.9rem;margin-top:14px}
-.visit{background:var(--ink);color:#f6efe2;border-radius:28px;padding:30px 24px;display:grid;gap:24px}
-.visit h2{color:#f6efe2}
-.visit h3{margin:0 0 6px;color:#e2bf74;font-size:1.05rem}
-.visit p{margin:0 0 16px}
-.visit a{color:#f6efe2}
-.visit .btn-gold{color:#fff}
-.soc{background:rgba(255,255,255,.08);color:#e2bf74;border:1px solid rgba(226,191,116,.4)}
-footer{padding:28px 0;color:var(--mut);font-size:.88rem;text-align:center}
-.mobile-bar{background:rgba(255,253,248,.97);border-top:1px solid var(--line)}
-.mobile-bar a{border-radius:999px}
-.mb-call{border:2px solid var(--ink);color:var(--ink)}
-.mb-book{background:var(--gold);color:#fff}
-@media(min-width:820px){.navlinks{display:flex}.hero-grid{grid-template-columns:1.05fr .95fr;gap:48px}.services{grid-template-columns:repeat(4,1fr)}.cards{grid-template-columns:repeat(3,1fr)}.visit{grid-template-columns:1.2fr 1fr 1fr;padding:44px}}
-</style>
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
+
+
+
+
+main a:not(.btn), footer a:not(.btn){display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.socials a{display:inline-flex}
+.menu-links{justify-content:center}
+.gallery3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.gallery3 figure{margin:0;position:relative;aspect-ratio:4/3}
+.gallery3 figcaption{position:absolute;left:12px;bottom:12px;background:var(--cap-bg,#fff);color:var(--cap-fg,#1b1b1b);font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:4px}
+@media (max-width:760px){.gallery3{grid-template-columns:1fr;gap:14px}.gallery3 figure{aspect-ratio:16/10}}
+.hero-split{padding:56px 0 64px}
+.hero-split .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-split .hero-photo{aspect-ratio:4/3;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+@media (max-width:860px){.hero-split{padding:32px 0 44px}.hero-split .hero-grid{grid-template-columns:1fr;gap:26px}}
+.hero-full{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-full .hero-shade{position:absolute;inset:0;z-index:-1}
+.hero-full .hero-in{padding:110px 0 96px}
+.hero-full h1{max-width:780px}
+.hero-full p{max-width:580px;font-size:1.14rem}
+@media (max-width:760px){.hero-full .hero-in{padding:64px 0 56px}}
+.features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.feature{padding:24px;border-radius:var(--card-radius,16px);background:var(--feature-bg,var(--surface,#fff));border:1px solid var(--feature-line,var(--line))}
+.feature h3{margin-bottom:6px}
+.feature p{margin:0;color:var(--muted);font-size:.96rem}
+@media (max-width:900px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.features{grid-template-columns:1fr}}
+.band{padding:56px 0}
+.offer{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:32px 36px;border-radius:var(--card-radius,16px)}
+.offer h2{margin:0 0 6px}
+.offer p{margin:0}
+.offer-big{font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1}
+@media (max-width:760px){.offer{grid-template-columns:1fr;gap:14px;padding:26px 22px}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duo .photo{aspect-ratio:4/3}
+@media (max-width:760px){.duo{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--chip-line,var(--line));border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.timeline li{padding:24px;border-top:4px solid var(--accent);background:var(--surface,#fff);border-radius:0 0 12px 12px}
+.timeline .yr{font-family:var(--serif);font-size:1.8rem;font-weight:700;color:var(--accent)}
+@media (max-width:760px){.timeline{grid-template-columns:1fr}}
+.price-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.price-card{padding:30px 26px;border-radius:var(--card-radius,16px);text-align:center}
+.price-card .amt{font-family:var(--serif);font-size:2.8rem;font-weight:700;line-height:1;margin:8px 0}
+@media (max-width:760px){.price-cards{grid-template-columns:1fr}}
+.announce{text-align:center;font-weight:700;padding:9px 14px;font-size:.92rem}
+
+
+:root{--bg:#141024;--surface:#1d1833;--accent:#d9ad4a;--ink:#f5efe2;--muted:#cfc6b4;--line:#342c52;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Karla',-apple-system,sans-serif;--header-bg:rgba(16,13,30,.97);--brand:#d9ad4a;--brand-font:'Great Vibes',cursive;--footer-bg:#0d0a1b;--concept-bg:#0d0a1b;--btn-bg:#d9ad4a;--btn-hover:#e8c26a;--btn-fg:#1a1530;--outline:#d9ad4a;--price:#d9ad4a;--tab-on-bg:#d9ad4a;--tab-on-fg:#1a1530;--tab-fg:#f5efe2;--feature-bg:#1d1833;--feature-line:#342c52;--btn-radius:999px}
+.brand-name{font-weight:400;font-size:2.3rem;line-height:1}
+@media (max-width:960px){.brand-name{font-size:1.9rem}}
+.hero-full{background:#0d0a1b}
+.hero-full .hero-shade{background:linear-gradient(90deg,rgba(13,10,27,.94),rgba(13,10,27,.86) 55%,rgba(13,10,27,.74))}
+.hero-full h1{font-family:'Great Vibes',cursive;font-weight:400;color:#e6bf62;font-size:clamp(3.2rem,8vw,5.6rem)}
+.hero-full .tag-line{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.2rem);color:#fff;margin-bottom:10px}
+.eyebrow.light{color:#e6bf62}
+.btn-outline:hover{background:rgba(217,173,74,.12)}
+.lunch-card{background:#1d1833;border:1px solid #d9ad4a;border-radius:18px;padding:30px;text-align:center}
+.lunch-card .amt{font-family:var(--serif);font-size:2.6rem;color:#d9ad4a;font-weight:700}
+.lunch-card ul{list-style:none;padding:0;margin:10px 0 0;color:#f5efe2}
+.lunch-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:760px){.lunch-grid{grid-template-columns:1fr}}
+.card{background:#1d1833}
+.gold{color:#d9ad4a}
+@media (max-width:960px){.brand-name,.brand-sub{white-space:normal;overflow:visible;text-overflow:clip}.brand-name{line-height:1.05}}
+
+
+  </style>
 </head>
-<body>
-  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
 
-<header><div class="wrap nav">
-  <a class="brand" href="#top">Little Resham<small>Indian restaurant · Edgware</small></a>
-  <nav class="navlinks"><a href="#menu">Menu</a><a href="#services">What we offer</a><a href="#visit">Visit</a></nav>
-  <a class="btn btn-gold" href="https://web.dojo.app/create_booking/vendor/a-i9QPx6CAQ7bjDI2cNp3fWJ72pmYgio9BtPw2obEME_restaurant" target="_blank" rel="noopener">Book a table</a>
-</div></header>
-<main id="top">
-  <div class="hero"><div class="wrap hero-grid">
-    <div>
-      <span class="tag">Station Road, Edgware</span>
-      <h1>Freshly cooked Indian food, <span>served daily</span></h1>
-      <p>A friendly neighbourhood Indian restaurant in Edgware. Dine in with us, order delivery or collection, or ask about functions and outdoor catering.</p>
-      <div class="btns">
-        <a class="btn btn-gold" href="https://web.dojo.app/create_booking/vendor/a-i9QPx6CAQ7bjDI2cNp3fWJ72pmYgio9BtPw2obEME_restaurant" target="_blank" rel="noopener">Book a table</a>
-        <a class="btn btn-ghost" href="tel:02081278878"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 020 8127 8878</a>
-      </div>
-    </div>
-    <div class="hero-img">
-      <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1100&q=75" alt="Creamy Indian curry in a bowl" width="1100" height="1375">
-      <div class="badge">Open Tuesday–Sunday<small>12:00 pm – 1 am · Monday closed</small></div>
-    </div>
-  </div></div>
-  <section id="services" style="padding-top:0"><div class="wrap">
-    <div class="services">
-      <div class="svc"><b>Dine in</b><span>Eat in at 34 Station Road</span></div>
-      <div class="svc"><b>Delivery &amp; collection</b><span>Via Deliveroo, Just Eat and Uber Eats</span></div>
-      <div class="svc"><b>Functions</b><span>Celebrate with us</span></div>
-      <div class="svc"><b>Outdoor catering</b><span>For your event</span></div>
-    </div>
-  </div></section>
-  <section id="menu"><div class="wrap">
-    <span class="kicker">From our menu</span>
-    <h2>Favourites from the kitchen</h2>
-    <div class="cards"><div class="card"><span class="n">Paneer Tikka Masala</span><span class="p">£9.99</span></div><div class="card"><span class="n">Cheese Butter Masala</span><span class="p">£11.99</span></div><div class="card"><span class="n">Saag Paneer</span><span class="p">£9.99</span></div><div class="card"><span class="n">Butter Chicken</span><span class="p">£10.99</span></div><div class="card"><span class="n">Lamb Keema</span><span class="p">£11.49</span></div><div class="card"><span class="n">King Prawn Curry</span><span class="p">£13.99</span></div></div>
-    <p class="note">A few highlights from our menu. Please call us for the full menu and any dietary questions.</p>
-  </div></section>
-  <section id="visit" style="padding-top:0"><div class="wrap">
-    <div class="visit">
-      <div><h2>Come and see us</h2><p style="margin-top:12px">Book online, or call us on <a href="tel:02081278878">020 8127 8878</a>.</p><a class="btn btn-gold" href="https://web.dojo.app/create_booking/vendor/a-i9QPx6CAQ7bjDI2cNp3fWJ72pmYgio9BtPw2obEME_restaurant" target="_blank" rel="noopener">Book a table</a><div style="margin-top:18px"><div class="socials" aria-label="Social media"><a class="soc" href="https://www.facebook.com/p/Little-Resham-100077307919332/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/></svg></a></div></div></div>
-      <div><h3>Address</h3><p>34 Station Road, Edgware HA8 7AB</p><h3>Email</h3><p><a href="mailto:info@littleresham.com">info@littleresham.com</a></p></div>
-      <div><h3>Opening hours</h3><p>Monday: closed<br>Tuesday–Sunday: 12:00 pm – 1 am</p></div>
-    </div>
-  </div></section>
-</main>
-<footer><div class="wrap">Little Resham · 34 Station Road, Edgware HA8 7AB · Private design concept by Apex Agentics (not an official site).</div></footer>
-<div class="mobile-bar">
-    <a class="mb-call" href="tel:02081278878"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
-    <a class="mb-book" href="https://web.dojo.app/create_booking/vendor/a-i9QPx6CAQ7bjDI2cNp3fWJ72pmYgio9BtPw2obEME_restaurant" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book</a>
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top"><span class="brand-name">Little Resham</span><span class="brand-sub">Vegetarian Indian · Edgware</span></a>
+    <nav class="nav-links" aria-label="Main"><a href="#menu">Menu</a><a href="#lunch">Lunch</a><a href="#visit">Visit &amp; Hours</a></nav>
+    <a class="btn btn-primary btn-book" href="https://web.dojo.app/create_booking/vendor/a-i9QPx6CAQ7bjDI2cNp3fWJ72pmYgio9BtPw2obEME_restaurant" target="_blank" rel="noopener">Book a Table</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile"><a href="#menu">Menu</a><a href="#lunch">Lunch</a><a href="#visit">Visit &amp; Hours</a><a class="btn btn-primary" href="https://web.dojo.app/create_booking/vendor/a-i9QPx6CAQ7bjDI2cNp3fWJ72pmYgio9BtPw2obEME_restaurant" target="_blank" rel="noopener">Book a Table</a></nav>
+</header>
+<main>
 
+<section class="hero-full">
+  <img class="hero-bg" src="https://images.pexels.com/photos/35008222/pexels-photo-35008222.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Vegetarian Indian thali with roti, dal, vegetable curry and yoghurt" style="object-position:50% 50%" fetchpriority="high" decoding="async">
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow light">34 Station Road · Edgware</span>
+    <h1>Little Resham</h1>
+    <p class="tag-line">Little Resham Gem Serving the Community of Edgware</p>
+    <p>A charming Indian restaurant known for vegetarian cuisine, with vegan options, in the heart of Edgware. Dine in, order delivery or collection, or ask about functions and outdoor catering.</p>
+    <div class="actions"><a class="btn btn-primary" href="https://web.dojo.app/create_booking/vendor/a-i9QPx6CAQ7bjDI2cNp3fWJ72pmYgio9BtPw2obEME_restaurant" target="_blank" rel="noopener">Book a Table</a><a class="btn btn-ghost-light" href="#menu">View Menu</a></div>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head center"><span class="eyebrow">Vegetarian menu</span><h2>Vegetarian Indian Favourites</h2><p>Paneer, dals, chaat, Indo-Chinese vegetarian dishes and biryani from our menu.</p></div>
+    <div class="tabs center" role="tablist" data-tabs><button class="tab" role="tab" id="lr-0-tab" aria-controls="lr-0" aria-selected="true" tabindex="0">Veg Starters &amp; Chaat</button><button class="tab" role="tab" id="lr-1-tab" aria-controls="lr-1" aria-selected="false" tabindex="-1">Veg Mains</button><button class="tab" role="tab" id="lr-2-tab" aria-controls="lr-2" aria-selected="false" tabindex="-1">Indo-Chinese &amp; Biryani</button><button class="tab" role="tab" id="lr-3-tab" aria-controls="lr-3" aria-selected="false" tabindex="-1">Breads, Sides &amp; Desserts</button></div><div class="panel" role="tabpanel" id="lr-0" aria-labelledby="lr-0-tab"><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Paneer Tikka Shashlik</h3><span class="price">£9.50</span></div><p>Cottage cheese, fenugreek, onion and yoghurt mixed with tandoori spices.</p></div><div class="dish"><div class="dish-top"><h3>Chilli Paneer</h3><span class="price">£8.50</span></div><p>Cottage cheese, onions, capsicum and green chillies cooked in Indo-Chinese sauce.</p></div><div class="dish"><div class="dish-top"><h3>Veg Momo’s <span class="tag">5pc</span></h3><span class="price">£6.99</span></div><p>Vegetable filled dumplings, steamed.</p></div><div class="dish"><div class="dish-top"><h3>Hara Bhara Kebab <span class="tag">3pc</span></h3><span class="price">£3.99</span></div><p>Banana, cottage cheese, cashew nuts and deep fried.</p></div><div class="dish"><div class="dish-top"><h3>Pani Puri <span class="tag">6pc</span></h3><span class="price">£5.99</span></div><p>Crispy fried water bombs mixed with hot and sweet water.</p></div><div class="dish"><div class="dish-top"><h3>Samosa Chaat</h3><span class="price">£6.99</span></div><p>Vegetable samosa served with sweet yogurt, chutneys and savouries.</p></div><div class="dish"><div class="dish-top"><h3>Manchurian Soup <span class="tag">Vegan</span></h3><span class="price">£5.95</span></div><p>Vegetable balls, garlic, ginger and green chillies cooked in Manchurian sauce.</p></div><div class="dish"><div class="dish-top"><h3>Cheese Masala Peanuts</h3><span class="price">£4.99</span></div><p>Nuts, crisps, onions, chillies and cheese tossed in spices.</p></div></div></div><div class="panel" role="tabpanel" id="lr-1" aria-labelledby="lr-1-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Paneer Tikka Masala</h3><span class="price">£9.99</span></div><p>Tandoori cottage cheese, capsicum and onions cooked in tomato and onion base curry.</p></div><div class="dish"><div class="dish-top"><h3>Saag Paneer</h3><span class="price">£9.99</span></div><p>Cottage cheese and fresh spinach cooked in herbs and spices.</p></div><div class="dish"><div class="dish-top"><h3>Paneer Butter Masala</h3><span class="price">£11.99</span></div><p>Cubes of cheese cooked in buttery curry sauce.</p></div><div class="dish"><div class="dish-top"><h3>Kaju Curry</h3><span class="price">£11.99</span></div><p>Cashew nuts, khoa and grated cottage cheese cooked in Indian curry sauce.</p></div><div class="dish"><div class="dish-top"><h3>Chana Masala <span class="tag">Vegan</span></h3><span class="price">£8.99</span></div><p>Chickpeas cooked in traditional Indian curry and spices.</p></div><div class="dish"><div class="dish-top"><h3>Dal Tadka</h3><span class="price">£8.99</span></div><p>Yellow lentils cooked with onions, ginger, green chillies, topped with butter.</p></div><div class="dish"><div class="dish-top"><h3>Baingan Bharta <span class="tag">Vegan</span></h3><span class="price">£8.99</span></div><p>Mashed grilled aubergine cooked in our homemade sauce.</p></div><div class="dish"><div class="dish-top"><h3>Bhindi-Do-Pyaza <span class="tag">Vegan</span></h3><span class="price">£9.99</span></div><p>Lady fingers tossed with fresh ground masala.</p></div></div></div><div class="panel" role="tabpanel" id="lr-2" aria-labelledby="lr-2-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Vegetable Manchurian – Gravy <span class="tag">Vegan</span></h3><span class="price">£9.99</span></div><p>Fresh vegetable balls, garlic and green chillies.</p></div><div class="dish"><div class="dish-top"><h3>Chilli Garlic Mushroom</h3><span class="price">£6.99</span></div><p>Deep fried mushroom tossed in Indo-Chinese sauce.</p></div><div class="dish"><div class="dish-top"><h3>Hakka Noodles <span class="tag">Vegan</span></h3><span class="price">£8.99</span></div><p>Boiled noodles, chopped vegetables, garlic, ginger and green chillies cooked in Chinese sauce.</p></div><div class="dish"><div class="dish-top"><h3>Schezwan Fried Rice <span class="tag">Vegan</span></h3><span class="price">£8.99</span></div><p>Rice and vegetables tossed in a wok with Schezwan sauce.</p></div><div class="dish"><div class="dish-top"><h3>Vegetable Biryani</h3><span class="price">£10.99</span></div><p>Mixed vegetables cooked with rice, grated cottage cheese, herbs and spices. Served with raita.</p></div><div class="dish"><div class="dish-top"><h3>Chilli Paneer Wrap</h3><span class="price">£6.99</span></div><p>Chilli paneer wrapped in a fresh naan with fresh salad.</p></div></div></div><div class="panel" role="tabpanel" id="lr-3" aria-labelledby="lr-3-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Garlic Naan / Chilli Naan</h3><span class="price">£3.99</span></div></div><div class="dish"><div class="dish-top"><h3>Peshwari Naan</h3><span class="price">£4.99</span></div></div><div class="dish"><div class="dish-top"><h3>Stuffed Paratha</h3><span class="price">£4.99</span></div><p>Mashed potatoes added with Indian spices.</p></div><div class="dish"><div class="dish-top"><h3>Jeera Rice</h3><span class="price">£4.50</span></div></div><div class="dish"><div class="dish-top"><h3>Gulabjamun</h3><span class="price">£3.99</span></div></div><div class="dish"><div class="dish-top"><h3>Kulfi</h3><span class="price">£4.49</span></div><p>Mango, malai or pistachio.</p></div><div class="dish"><div class="dish-top"><h3>Ras Malai</h3><span class="price">£4.49</span></div></div><div class="dish"><div class="dish-top"><h3>Gajar Halwa</h3><span class="price">£4.49</span></div></div></div></div>
+    <p class="menu-note">A discretionary 10% cover charge will be added to your bill. If you have a food allergy or a special dietary requirement, please inform a member of staff.</p>
+    <div class="gallery3"><figure class="photo"><img src="https://images.pexels.com/photos/31249589/pexels-photo-31249589.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Bowl of green palak paneer with cream and a carrot garnish" style="object-position:50% 50%"  decoding="async"><figcaption>Palak paneer</figcaption></figure><figure class="photo"><img src="https://images.pexels.com/photos/33430556/pexels-photo-33430556.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Paneer tikka skewers with peppers and onions, served with green chutney" style="object-position:50% 50%"  decoding="async"><figcaption>Paneer tikka</figcaption></figure><figure class="photo"><img src="https://images.pexels.com/photos/9287035/pexels-photo-9287035.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Bowl of yellow chana masala chickpea curry with herbs" style="object-position:50% 50%"  decoding="async"><figcaption>Chana masala</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="section" id="lunch" style="background:#1a1530">
+  <div class="wrap">
+    <div class="section-head center"><span class="eyebrow">Lunch menu</span><h2>Tuesday – Saturday, 12pm – 3pm</h2><p>Why not add a small draught soft drink or masala chai for £2 extra.</p></div>
+    <div class="lunch-grid">
+      <div class="lunch-card"><h3 class="gold">Set Menu Veg</h3><div class="amt">£8.99</div><ul><li>Popadum</li><li>Veg starter of the day</li><li>Veg curry of the day</li><li>Daal</li><li>Rice</li><li>Salad</li><li>1 naan</li></ul></div>
+      <div class="lunch-card"><h3 class="gold">Wrap Meals</h3><div class="amt">From £6.99</div><ul><li>All wraps served with small fries</li><li>Chilli paneer wrap – £6.99</li><li>Veg Manchurian wrap – £6.99</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="visit">
+  <div class="wrap" style="margin-bottom:36px">
+    <div class="features">
+      <div class="feature"><h3>Dine in</h3><p>Eat in at 34 Station Road, Edgware.</p></div>
+      <div class="feature"><h3>Delivery &amp; collection</h3><p>Find us on <a href="https://www.ubereats.com/gb/store/little-resham/FWHc3HLNVoSMuXAZQ9I85Q" target="_blank" rel="noopener">Uber Eats</a>, <a href="https://www.just-eat.co.uk/restaurants-little-resham-edgware/menu" target="_blank" rel="noopener">Just Eat</a> and <a href="https://deliveroo.co.uk/menu/london/edgware/little-resham" target="_blank" rel="noopener">Deliveroo</a>.</p></div>
+      <div class="feature"><h3>Functions</h3><p>In-house functions available. Contact us for an enquiry.</p></div>
+      <div class="feature"><h3>Outdoor catering</h3><p>Outdoor catering service available for your event.</p></div>
+    </div>
+  </div>
+  <div class="wrap visit-grid">
+    <div class="card"><span class="eyebrow">Opening hours</span><h2>Open Tuesday to Sunday</h2><ul class="hours"><li><span>Monday</span><span>Closed</span></li><li><span>Tuesday – Sunday</span><span>12:00pm – 1:00am</span></li></ul></div>
+    <div class="card"><span class="eyebrow">Find us</span><h2>Station Road, Edgware</h2>
+      <ul class="contact-list"><li>34 Station Road, Edgware HA8 7AB</li><li>Phone: <a href="tel:02081278878">020 8127 8878</a></li><li>Email: <a href="mailto:info@littleresham.com">info@littleresham.com</a></li></ul>
+      <div class="socials"><a href="https://www.facebook.com/p/Little-Resham-100077307919332/" target="_blank" rel="noopener" aria-label="Little Resham on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a></div>
+      <div class="actions"><a class="btn btn-primary" href="https://web.dojo.app/create_booking/vendor/a-i9QPx6CAQ7bjDI2cNp3fWJ72pmYgio9BtPw2obEME_restaurant" target="_blank" rel="noopener">Book a Table</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div><div class="foot-brand">Little Resham</div><div class="foot-meta">34 Station Road, Edgware HA8 7AB · 020 8127 8878</div></div>
+    <div class="socials"><a href="https://www.facebook.com/p/Little-Resham-100077307919332/" target="_blank" rel="noopener" aria-label="Little Resham on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© 2026 Little Resham Ltd · Edgware</span><span>Private design concept by Apex Agentics — not an official site</span></div>
+</footer>
+<script>
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
+      });
+    });
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+</script>
 </body>
 </html>
