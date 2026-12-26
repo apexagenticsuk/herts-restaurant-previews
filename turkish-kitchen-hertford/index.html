@@ -2,302 +2,284 @@
 <html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Turkish meze, charcoal grills and chef&#x27;s specials on Maidenhead Street, Hertford, for dining in or takeaway.">
   <title>Turkish Kitchen Hertford — Authentic Turkish Dining &amp; Takeaway</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238d4514'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23f7ecdf'%3ET%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --stone: #F5F1EB;
-      --white: #FFFFFF;
-      --charcoal: #1C1917;
-      --copper: #B45309;
-      --copper-dark: #92400E;
-      --spice: #991B1B;
-      --muted: #57534E;
-      --line: #E2DBD0;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: 'Source Sans 3', system-ui, sans-serif;
-      background: var(--stone);
-      color: var(--charcoal);
-      line-height: 1.6;
-      overflow-x: hidden;
-      padding-bottom: 74px;
-    }
-    img { max-width: 100%; display: block; }
-    .concept-bar {
-      background: var(--charcoal);
-      color: #DDD6CE;
-      text-align: center;
-      font-size: 0.78rem;
-      padding: 8px 16px;
-    }
-    header {
-      position: sticky; top: 0; z-index: 50;
-      background: rgba(245, 241, 235, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--line);
-    }
-    .nav-wrap {
-      max-width: 1120px; margin: 0 auto; padding: 14px 20px;
-      display: flex; justify-content: space-between; align-items: center;
-    }
-    .brand {
-      font-family: 'Fraunces', Georgia, serif;
-      font-size: 1.38rem; font-weight: 700;
-      color: var(--charcoal); text-decoration: none;
-    }
-    .brand span { color: var(--copper); }
-    .nav-links { display: none; gap: 22px; align-items: center; font-weight: 600; font-size: 0.94rem; }
-    .nav-links a { color: var(--muted); text-decoration: none; }
-    .nav-links a:hover { color: var(--copper); }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 12px 22px; border-radius: 8px;
-      font-weight: 700; font-size: 0.94rem;
-      text-decoration: none; border: 1.5px solid transparent; cursor: pointer;
-    }
-    .btn-copper { background: var(--copper); color: #fff; }
-    .btn-copper:hover { background: var(--copper-dark); }
-    .btn-dark { background: var(--charcoal); color: #fff; }
-    .btn-outline { border-color: var(--charcoal); color: var(--charcoal); background: transparent; }
-    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
-    .hero { padding: 36px 0 56px; }
-    .hero-card {
-      background: var(--white);
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      overflow: hidden;
-      display: grid;
-      grid-template-columns: 1fr;
-    }
-    .hero-copy { padding: 30px 24px; }
-    .eyebrow {
-      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em;
-      text-transform: uppercase; color: var(--copper); margin-bottom: 10px;
-    }
-    h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; line-height: 1.15; margin: 0; }
-    .hero h1 { font-size: clamp(2rem, 6vw, 3.2rem); margin-bottom: 14px; }
-    .hero p { color: var(--muted); font-size: 1.04rem; margin: 0 0 22px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
-    .hero-photo img { width: 100%; height: 100%; min-height: 260px; object-fit: cover; }
-    section.pad { padding: 52px 0; }
-    .mode-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; }
-    .mode-btn {
-      padding: 10px 18px; border-radius: 8px;
-      border: 1px solid var(--line); background: var(--white);
-      color: var(--muted); font-family: inherit; font-weight: 700; cursor: pointer;
-    }
-    .mode-btn.active { background: var(--charcoal); color: #fff; border-color: var(--charcoal); }
-    .mode-panel { display: none; }
-    .mode-panel.active {
-      display: grid; grid-template-columns: 1fr; gap: 22px; align-items: center;
-      background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 24px;
-    }
-    .mode-panel img { border-radius: 12px; aspect-ratio: 16/10; width: 100%; object-fit: cover; }
-    .booking-box {
-      background: var(--charcoal); color: #F5F1EB;
-      border-radius: 18px; padding: 28px;
-    }
-    .form-grid {
-      display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 18px;
-    }
-    .field label { display: block; font-size: 0.85rem; color: #D6CFC5; margin-bottom: 6px; font-weight: 600; }
-    .field input, .field select {
-      width: 100%; padding: 11px 12px; border-radius: 8px;
-      border: 1px solid #44403C; background: #292524; color: #fff;
-      font-family: inherit; font-size: 0.96rem;
-    }
-    .form-msg { margin-top: 14px; font-size: 0.92rem; color: #FCD34D; display: none; }
-    .visit-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
-    .card { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 26px; }
-    .hours-row { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--line); }
-    .hours-row:last-child { border-bottom: none; }
-    .socials { display: flex; gap: 12px; margin-top: 16px; }
-    .social-link {
-      width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line);
-      display: inline-flex; align-items: center; justify-content: center;
-      color: var(--charcoal); text-decoration: none;
-    }
-    .social-link:hover { background: var(--copper); color: #fff; border-color: var(--copper); }
-    footer { border-top: 1px solid var(--line); padding: 32px 0 40px; font-size: 0.88rem; color: var(--muted); }
-    .mobile-bar {
-      position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
-      background: #fff; border-top: 1px solid var(--line);
-      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
-    }
-    .mobile-bar .btn { width: 100%; padding: 11px; font-size: 0.88rem; }
-    @media (min-width: 768px) {
-      body { padding-bottom: 0; }
-      .nav-links { display: flex; }
-      .hero-card { grid-template-columns: 1.05fr 0.95fr; }
-      .hero-copy { padding: 48px 44px; }
-      .mode-panel.active { grid-template-columns: 1.1fr 0.9fr; }
-      .form-grid { grid-template-columns: repeat(3, 1fr); }
-      .visit-grid { grid-template-columns: 1fr 1fr; }
-      .mobile-bar { display: none; }
-    }
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
+}
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
+
+
+:root{--bg:#fbf6ee;--surface:#fffdf9;--accent:#b5621f;--ink:#2a1c12;--muted:#6e5a4a;--line:#eadccb;--serif:'Libre Baskerville',Georgia,serif;--sans:'Nunito Sans',-apple-system,sans-serif;--header-bg:rgba(251,246,238,.97);--brand:#8d4514;--footer-bg:#2a1a10;--concept-bg:#2a1a10;--btn-bg:#b5621f;--hw:700}
+.hero{position:relative;color:#fff;isolation:isolate;overflow:hidden;background:#2a1a10}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;object-position:50% 55%}
+.hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(32,18,10,.84),rgba(32,18,10,.5) 65%,rgba(32,18,10,.25))}
+.hero-in{padding:120px 0 100px}
+.hero h1{max-width:760px}
+.hero h1 em{font-style:italic;color:#f2c48a}
+.hero p{max-width:580px;font-size:1.12rem;color:#f7ecdf}
+.eyebrow.light{color:#f2c48a}
+.modes{background:#f6ecdf}
+.mode{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center}
+.mode .photo{aspect-ratio:16/10}
+.spread{padding:20px 0 70px}
+.spread-in{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.spread .photo{aspect-ratio:16/9}
+.lead a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:700}
+.card .socials a{color:#8d4514;border-color:#e0cdb8}
+@media (max-width:960px){.brand-name{font-size:1.05rem}}
+@media (max-width:860px){.mode,.spread-in{grid-template-columns:1fr;gap:22px}.hero-in{padding:64px 0 52px}.hero-shade{background:rgba(32,18,10,.68)}}
+
   </style>
 </head>
-<body>
-  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
-
-  <header>
-    <div class="nav-wrap">
-      <a class="brand" href="#top">Turkish Kitchen <span>Hertford</span></a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#dining">Dining &amp; Takeaway</a>
-        <a href="#book">Reserve</a>
-        <a href="#visit">Hours &amp; Visit</a>
-        <a class="btn btn-copper" href="#book">Book a Table</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="container">
-        <div class="hero-card">
-          <div class="hero-copy">
-            <div class="eyebrow">Maidenhead Street · Hertford</div>
-            <h1>Warm Turkish hospitality, served from midday.</h1>
-            <p>Clear, readable dining information with instant table reservations from 12:00 and straightforward takeaway ordering — no app download required to browse.</p>
-            <div class="hero-actions">
-              <a class="btn btn-copper" href="#book">Book a Table</a>
-              <a class="btn btn-outline" href="tel:01992558399"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01992 558399</a>
-            </div>
-            <p style="font-size: 0.9rem; margin: 0;"><strong>4.4 ★</strong> (154 reviews) · 15–17 Maidenhead Street, Hertford SG14 1DW</p>
-          </div>
-          <div class="hero-photo">
-            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1600&q=80" alt="Charcoal-grilled Turkish meat platter">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="dining" class="pad" style="padding-top: 12px;">
-      <div class="container">
-        <div class="eyebrow">Dine In or Takeaway</div>
-        <h2 style="font-size: clamp(1.8rem, 4.5vw, 2.5rem);">Everything in one clear place</h2>
-        <div class="mode-row" role="tablist">
-          <button class="mode-btn active" data-m="dinein" role="tab" aria-selected="true">Dine-In Restaurant</button>
-          <button class="mode-btn" data-m="takeaway" role="tab" aria-selected="false">Takeaway &amp; Collection</button>
-        </div>
-
-        <div class="mode-panel active" id="tk-dinein">
-          <div>
-            <h3 style="font-size: 1.5rem; margin-bottom: 10px;">Lunch &amp; Evening Dining in Hertford</h3>
-            <p style="color: var(--muted); margin: 0 0 18px;">Join us on Maidenhead Street from 12:00 for fresh Turkish kitchen classics, sharing meze and charcoal-grilled dishes.</p>
-            <a class="btn btn-copper" href="https://turkishkitchenhertford.co.uk/Menu.html" target="_blank" rel="noopener">View Full Menu on Live Site</a>
-          </div>
-          <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=1000&q=80" alt="Turkish grilled skewers and accompaniments">
-        </div>
-
-        <div class="mode-panel" id="tk-takeaway">
-          <div>
-            <h3 style="font-size: 1.5rem; margin-bottom: 10px;">Takeaway Made Simple</h3>
-            <p style="color: var(--muted); margin: 0 0 18px;">Order directly by phone on 01992 558399 or via our website and ordering apps whenever it suits you.</p>
-            <a class="btn btn-dark" href="tel:01992558399"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call to Order Takeaway</a>
-          </div>
-          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=80" alt="Freshly grilled Turkish dishes">
-        </div>
-      </div>
-    </section>
-
-    <section id="book" class="pad" style="padding-top: 12px;">
-      <div class="container">
-        <div class="booking-box">
-          <div class="eyebrow" style="color: #FCD34D;">Table Reservations · Slots From 12:00</div>
-          <h2 style="font-size: clamp(1.7rem, 4vw, 2.3rem); color: #fff;">Request a Table</h2>
-          <p style="color: #D6CFC5; margin: 8px 0 0;">Lunch slots open from 12:00 to match our real opening hours. Or book directly on <a href="https://turkishkitchenhertford.co.uk/reservation.html" target="_blank" rel="noopener" style="color: #FCD34D;">turkishkitchenhertford.co.uk</a>.</p>
-          <form id="tkForm" class="form-grid">
-            <div class="field">
-              <label for="tk-date">Date</label>
-              <input id="tk-date" type="date" required>
-            </div>
-            <div class="field">
-              <label for="tk-time">Time (from 12:00)</label>
-              <select id="tk-time">
-                <option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option>
-                <option>17:30</option><option>18:00</option><option>18:30</option><option>19:00</option>
-                <option>19:30</option><option>20:00</option><option>20:30</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="tk-guests">Guests</label>
-              <select id="tk-guests">
-                <option>2 Guests</option><option>3 Guests</option><option>4 Guests</option>
-                <option>5 Guests</option><option>6+ Guests</option>
-              </select>
-            </div>
-            <div style="grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
-              <button type="submit" class="btn btn-copper">Preview Booking Request</button>
-              <a class="btn" style="border-color: rgba(255,255,255,0.4); color: #fff;" href="tel:01992558399">Or Call 01992 558399</a>
-            </div>
-          </form>
-          <div class="form-msg" id="tkMsg"></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="visit" class="pad" style="padding-top: 12px;">
-      <div class="container visit-grid">
-        <div class="card">
-          <div class="eyebrow">Opening Hours</div>
-          <h2 style="font-size: 1.75rem; margin-bottom: 10px;">When We're Open</h2>
-          <div class="hours-row"><span>Monday – Thursday</span><strong>12:00 – 21:45</strong></div>
-          <div class="hours-row"><span>Friday – Saturday</span><strong>12:00 – 22:15</strong></div>
-          <div class="hours-row"><span>Sunday</span><strong>Please call to confirm</strong></div>
-        </div>
-        <div class="card">
-          <div class="eyebrow">Location &amp; Contact</div>
-          <h2 style="font-size: 1.75rem; margin-bottom: 10px;">Visit Us in Hertford</h2>
-          <p style="margin: 0 0 8px; color: var(--muted);">15–17 Maidenhead Street, Hertford SG14 1DW</p>
-          <p style="margin: 0 0 6px;"><strong>Phone:</strong> <a href="tel:01992558399">01992 558399</a></p>
-          <p style="margin: 0 0 12px;"><strong>Email:</strong> <a href="mailto:info@turkishkitchenhertford.co.uk">info@turkishkitchenhertford.co.uk</a></p>
-          <div class="socials" aria-label="Turkish Kitchen Hertford social media">
-            <a class="social-link" href="https://www.facebook.com/profile.php?id=61551868461423" target="_blank" rel="noopener" aria-label="Turkish Kitchen Hertford on Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07c0 4.99 3.64 9.13 8.4 9.93v-7.03H7.73v-2.9h2.53V9.85c0-2.5 1.49-3.88 3.77-3.88 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.77l-.44 2.9h-2.33V22c4.76-.8 8.4-4.94 8.4-9.93z"/></svg></a>
-            <a class="social-link" href="https://www.instagram.com/turkishkitchenhertford/" target="_blank" rel="noopener" aria-label="Turkish Kitchen Hertford on Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.73 3.73 0 0 1-1.38-.9 3.73 3.73 0 0 1-.9-1.38c-.16-.43-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.12 1.38A5.87 5.87 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.12.66.66 1.33 1.08 2.12 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.87 5.87 0 0 0 2.12-1.38 5.87 5.87 0 0 0 1.38-2.12c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.87 5.87 0 0 0-1.38-2.12A5.87 5.87 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;">
-      <div>© 2026 Turkish Kitchen Hertford · 15–17 Maidenhead Street, Hertford SG14 1DW</div>
-      <div>Private concept preview</div>
-    </div>
-  </footer>
-
-  <div class="mobile-bar" role="region" aria-label="Quick actions">
-    <a class="btn btn-outline" href="tel:01992558399"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
-    <a class="btn btn-copper" href="#book">Book Table</a>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
+<header class="site-header ">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top"><span class="brand-name">Turkish Kitchen</span><span class="brand-sub">Hertford · Turkish Dining</span><span class="brand-sub brand-sub-m">Hertford</span></a>
+    <nav class="nav-links" aria-label="Main"><a href="#menu">Menu</a><a href="#book">Reserve</a><a href="#visit">Hours &amp; Visit</a></nav>
+    
+    <a class="btn btn-primary btn-book" href="#book">Book a Table</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile"><a href="#menu">Menu</a><a href="#book">Reserve</a><a href="#visit">Hours &amp; Visit</a><a class="btn btn-primary" href="#book">Book a Table</a></nav>
+</header>
+<main>
+<section class="hero">
+  <img class="hero-bg" src="https://images.pexels.com/photos/12716039/pexels-photo-12716039.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Round charcoal barbecue with skewers of chicken, peppers and onions cooking on the grill" style="object-position:50% 50%" fetchpriority="high" decoding="async">
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow light">Maidenhead Street · Hertford</span>
+    <h1>Warm Turkish hospitality, <em>served from midday.</em></h1>
+    <p>Join us on Maidenhead Street from 12:00 for fresh Turkish kitchen classics, sharing meze and charcoal-grilled dishes — dine in with us, or order takeaway for collection or delivery.</p>
+    <div class="actions"><a class="btn btn-primary" href="#book">Book a Table</a><a class="btn btn-ghost-light" href="tel:01992558399">01992 558399</a></div>
+    <p class="hero-meta">4.4 ★ (154 reviews) · 15–17 Maidenhead Street, Hertford SG14 1DW</p>
+  </div>
+</section>
 
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head center"><span class="eyebrow">Our menu</span><h2>Meze, Charcoal Grills &amp; Chef’s Specials</h2><p>Cold and hot meze to share, grills from the charcoal, and slow-cooked chef’s specials.</p></div>
+    <div class="tabs center" role="tablist" data-tabs id="tk-tabs"><button class="tab" role="tab" id="k-cold-tab" aria-controls="k-cold" aria-selected="true" tabindex="0">Cold Meze</button><button class="tab" role="tab" id="k-hot-tab" aria-controls="k-hot" aria-selected="false" tabindex="-1">Hot Starters</button><button class="tab" role="tab" id="k-grill-tab" aria-controls="k-grill" aria-selected="false" tabindex="-1">Charcoal Grills</button><button class="tab" role="tab" id="k-chef-tab" aria-controls="k-chef" aria-selected="false" tabindex="-1">Chef’s Specials &amp; Vegetarian</button></div>
+    <div class="panel " role="tabpanel" id="k-cold" aria-labelledby="k-cold-tab"><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Assortment of Cold Meze for 2 People</h3><span class="price">£19.00 / £23.00</span></div><p>Humus, Cacik, Tarama, Patlican Soslu, Babagannush, Beetroot Tarator. Small / large.</p></div><div class="dish"><div class="dish-top"><h3>Humus</h3><span class="price">£5.50</span></div><p>A seasoned blend of pureed chickpeas with tahini, lemon juice and garlic.</p></div><div class="dish"><div class="dish-top"><h3>Cacik</h3><span class="price">£6.00</span></div><p>Finely chopped cucumber, fresh mint and a hint of garlic in a hang yoghurt.</p></div><div class="dish"><div class="dish-top"><h3>Babagannush</h3><span class="price">£6.00</span></div><p>A smoked aubergine puree with yoghurt, tahini, olive oil, lemon and garlic.</p></div><div class="dish"><div class="dish-top"><h3>Beetroot Tarator</h3><span class="price">£6.50</span></div><p>Roasted beetroot, hang yoghurt, garlic and olive oil.</p></div><div class="dish"><div class="dish-top"><h3>Ezme Salad</h3><span class="price">£5.50</span></div><p>Finely chopped tomato, onion, green peppers and parsley with olive oil.</p></div></div></div>
+    <div class="panel " role="tabpanel" id="k-hot" aria-labelledby="k-hot-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Spinach and Feta Borek</h3><span class="price">£7.00</span></div><p>Filo pastry filled with feta cheese and spinach, served with sweet chilli sauce.</p></div><div class="dish"><div class="dish-top"><h3>Grilled Halloumi Cheese</h3><span class="price">£7.00</span></div><p>Grilled Cypriot cheese.</p></div><div class="dish"><div class="dish-top"><h3>Lahmacun</h3><span class="price">£5.50</span></div><p>Homemade Turkish pizza.</p></div><div class="dish"><div class="dish-top"><h3>Creamy Garlic Mushroom</h3><span class="price">£7.50</span></div><p>Pan cooked button mushroom in a creamy garlic sauce.</p></div><div class="dish"><div class="dish-top"><h3>Calamari</h3><span class="price">£8.00</span></div><p>Marinated fresh squid, served with homemade tartar sauce.</p></div><div class="dish"><div class="dish-top"><h3>Garlic Prawns 4 Pcs</h3><span class="price">£15.00</span></div><p>King prawns cooked with garlic.</p></div><div class="dish"><div class="dish-top"><h3>Assortment of Hot Meze for 2 People</h3><span class="price">£20.00</span></div><p>Halloumi, Sucuk, Falafel, Spinach &amp; Feta Borek, Calamari.</p></div></div></div>
+    <div class="panel " role="tabpanel" id="k-grill" aria-labelledby="k-grill-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Lamb Shish Kebab</h3><span class="price">£23.00</span></div><p>Prime cut of lamb marinated and char-grilled. All grills served with rice and salad.</p></div><div class="dish"><div class="dish-top"><h3>Chicken Shish Kebab</h3><span class="price">£22.00</span></div><p>Marinated chicken breast, seasoned and char-grilled.</p></div><div class="dish"><div class="dish-top"><h3>Mix Grill</h3><span class="price">£25.50</span></div><p>Lamb shish, chicken shish, spicy minced skewer, chicken wings and lamb chops.</p></div><div class="dish"><div class="dish-top"><h3>Lamb Adana Kofte</h3><span class="price">£19.50</span></div><p>Spicy minced lamb kofte, seasoned and char-grilled.</p></div><div class="dish"><div class="dish-top"><h3>Lamb Chops 4 Pcs</h3><span class="price">£24.50</span></div><p>Prime cut of lamb cutlets, seasoned and char-grilled.</p></div><div class="dish"><div class="dish-top"><h3>Lamb Sarma Beyti</h3><span class="price">£21.00</span></div><p>Spicy minced lamb kofte wrapped in bread with yoghurt.</p></div></div></div>
+    <div class="panel " role="tabpanel" id="k-chef" aria-labelledby="k-chef-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Kleftiko</h3><span class="price">£20.00</span></div><p>Slow cooked lamb shank with onion, rosemary, garlic, potatoes and carrots in a special lemon sauce.</p></div><div class="dish"><div class="dish-top"><h3>Yogurtlu Lamb Kebab</h3><span class="price">£22.50</span></div><p>Lamb shish on a bed of diced bread topped with yoghurt, butter and special tomato sauce.</p></div><div class="dish"><div class="dish-top"><h3>Meat Moussaka</h3><span class="price">£18.50</span></div><p>Layers of minced lamb, aubergine, potatoes, mushrooms and courgettes.</p></div><div class="dish"><div class="dish-top"><h3>Imam Bayildi</h3><span class="price">£16.50</span></div><p>Oven baked aubergine filled with onion, mixed peppers and garlic in a tomato sauce, served with rice.</p></div><div class="dish"><div class="dish-top"><h3>Veg Mezze Platter</h3><span class="price">£17.00</span></div><p>Humus, Cacik, Beetroot Tarator, Halloumi and Falafel.</p></div><div class="dish"><div class="dish-top"><h3>Vegetarian Moussaka</h3><span class="price">£17.00</span></div><p>Aubergine, potato, peppers, carrots, chickpeas, onions, courgette and garlic.</p></div></div></div>
+    <p class="menu-note">Prices as shown on Turkish Kitchen Hertford’s current menu. All grills are served with rice and salad.</p>
+    <div class="menu-links center-links"><a class="btn btn-outline" href="https://turkishkitchenhertford.co.uk/Menu.html">View Full Menu</a></div>
+  </div>
+</section>
+
+<section class="section modes" id="dining">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">Dine in or takeaway</span><h2>Your table, or your table at home</h2></div>
+    <div class="tabs" role="tablist" data-tabs id="tk-modes"><button class="tab" role="tab" id="m-dine-tab" aria-controls="m-dine" aria-selected="true" tabindex="0">Dine-In Restaurant</button><button class="tab" role="tab" id="m-take-tab" aria-controls="m-take" aria-selected="false" tabindex="-1">Takeaway &amp; Collection</button></div>
+    <div class="panel " role="tabpanel" id="m-dine" aria-labelledby="m-dine-tab"><div class="mode"><div class="photo"><img src="https://images.pexels.com/photos/5639258/pexels-photo-5639258.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Turkish pide flatbread topped with cheese, olives and herbs on a dark board with tomatoes" style="object-position:50% 50%" loading="lazy" decoding="async"></div><div><h3>Lunch &amp; evening dining in Hertford</h3><p>Join us on Maidenhead Street from 12:00 for fresh Turkish kitchen classics, sharing meze and charcoal-grilled dishes.</p><a class="btn btn-outline" href="https://turkishkitchenhertford.co.uk/Menu.html">View Full Menu</a></div></div></div>
+    <div class="panel " role="tabpanel" id="m-take" aria-labelledby="m-take-tab" hidden><div class="mode"><div class="photo"><img src="https://images.pexels.com/photos/28732303/pexels-photo-28732303.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Long Turkish pide topped with melted cheese and vegetables, served with lemon and salad" style="object-position:50% 50%" loading="lazy" decoding="async"></div><div><h3>Takeaway &amp; collection</h3><p>Order directly by phone on 01992 558399 or through our website, for collection or delivery. Collection and delivery start from 12:00.</p><a class="btn btn-primary" href="tel:01992558399">Call to Order Takeaway</a></div></div></div>
+  </div>
+</section>
+
+<section class="spread">
+  <div class="wrap spread-in">
+    <div class="photo"><img src="https://images.pexels.com/photos/37206676/pexels-photo-37206676.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Overhead Turkish spread of small plates with eggs, olives, cheese, tomatoes, cucumbers and dips" style="object-position:50% 50%" loading="lazy" decoding="async"></div>
+    <div><span class="eyebrow">Start with meze</span><h2>Small plates to share</h2><p class="lead">Humus, cacik, smoked aubergine and beetroot tarator, warm borek and grilled halloumi — then the charcoal grill.</p></div>
+  </div>
+</section>
+
+<section class="section book" id="book">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Table reservations</span>
+      <h2>Request a Table</h2>
+      <p class="lead">Lunch starts from 12:00. You can also book directly on <a href="https://turkishkitchenhertford.co.uk/reservation.html">turkishkitchenhertford.co.uk</a> or call <a href="tel:01992558399">01992 558399</a>.</p>
+      <div class="actions"><a class="btn btn-outline" href="https://turkishkitchenhertford.co.uk/reservation.html">Book on Our Website</a></div>
+    </div>
+    <form class="form card" data-mailto="info@turkishkitchenhertford.co.uk" data-subject="Table request — Turkish Kitchen Hertford" data-phone="01992 558399">
+      <label for="tk-date">Date<input id="tk-date" name="date" type="date"></label>
+      <label for="tk-time">Time (from 12:00)<select id="tk-time" name="time"><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>17:30</option><option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option></select></label>
+      <label for="tk-size">Guests<select id="tk-size" name="guests"><option>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>5 Guests</option><option>6+ Guests</option></select></label>
+      <button class="btn btn-primary" type="submit">Request a Table</button>
+      <p class="form-status">We’ll confirm your table by phone or email.</p>
+    </form>
+  </div>
+</section>
+
+<section class="section" id="visit">
+  <div class="wrap visit-grid">
+    <div class="card"><span class="eyebrow">Opening hours</span><h2>When We're Open</h2><ul class="hours">
+      <li><span>Monday – Thursday</span><span>12:00 – 21:45</span></li>
+      <li><span>Friday – Saturday</span><span>12:00 – 22:15</span></li>
+      <li><span>Sunday</span><span>12:00 – 21:15</span></li>
+    </ul></div>
+    <div class="card"><span class="eyebrow">Location &amp; contact</span><h2>Visit Us in Hertford</h2>
+      <ul class="contact-list"><li>15–17 Maidenhead Street, Hertford SG14 1DW</li><li>Phone: <a href="tel:01992558399">01992 558399</a></li><li>Email: <a href="mailto:info@turkishkitchenhertford.co.uk">info@turkishkitchenhertford.co.uk</a></li></ul>
+      <div class="socials"><a href="https://www.facebook.com/profile.php?id=61551868461423" target="_blank" rel="noopener" aria-label="Turkish Kitchen Hertford on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a><a href="https://www.instagram.com/turkishkitchenhertford/" target="_blank" rel="noopener" aria-label="Turkish Kitchen Hertford on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div><div class="foot-brand">Turkish Kitchen Hertford</div><div class="foot-meta">15–17 Maidenhead Street, Hertford SG14 1DW · 01992 558399</div></div>
+    <div class="socials"><a href="https://www.facebook.com/profile.php?id=61551868461423" target="_blank" rel="noopener" aria-label="Turkish Kitchen Hertford on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a><a href="https://www.instagram.com/turkishkitchenhertford/" target="_blank" rel="noopener" aria-label="Turkish Kitchen Hertford on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© 2026 Turkish Kitchen Hertford</span><span>Private design concept by Apex Agentics — not an official site</span></div>
+</footer>
   <script>
-    const mBtns = document.querySelectorAll('.mode-btn');
-    const mPanels = document.querySelectorAll('.mode-panel');
-    mBtns.forEach(b => b.addEventListener('click', () => {
-      mBtns.forEach(x => { x.classList.remove('active'); x.setAttribute('aria-selected', 'false'); });
-      mPanels.forEach(p => p.classList.remove('active'));
-      b.classList.add('active');
-      b.setAttribute('aria-selected', 'true');
-      document.getElementById('tk-' + b.dataset.m).classList.add('active');
-    }));
-    document.getElementById('tkForm').addEventListener('submit', e => {
-      e.preventDefault();
-      const msg = document.getElementById('tkMsg');
-      msg.style.display = 'block';
-      msg.textContent = 'Concept preview only — to confirm a real booking, please call 01992 558399 or use turkishkitchenhertford.co.uk/reservation.html.';
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
+      });
     });
-  </script>
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+</script>
 </body>
 </html>
