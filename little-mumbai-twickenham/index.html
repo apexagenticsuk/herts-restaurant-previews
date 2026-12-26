@@ -2,160 +2,544 @@
 <html lang="en-GB">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Private design concept for Little Mumbai, Twickenham.">
+  <meta name="description" content="Little Mumbai Kitchen Bar &amp; Dining, Twickenham. Indian flavours with a nod to Mumbai street food, tandoor and curries. Order online or reserve a table.">
   <title>Little Mumbai — Kitchen Bar &amp; Dining, Twickenham</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23121212%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27cursive%27%20font-size%3D%2734%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23f08a3c%27%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Rozha+One&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
+
+
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;overflow-x:hidden;padding-bottom:80px;background:#1b1410;color:#f6ead6;font-family:'Hind',system-ui,sans-serif;line-height:1.65}
-img{max-width:100%;height:auto;display:block}
-a{overflow-wrap:anywhere}
-h1,h2,h3,p{overflow-wrap:break-word}
-.concept-bar{background:#0f0b09;color:#b9a485;font-size:.74rem;letter-spacing:.02em;text-align:center;padding:7px 12px;line-height:1.35}
-h1,h2,h3,.logo{font-family:'Rozha One',serif;font-weight:400}
-.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
-.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 20px;border-bottom:3px double #d9a441;flex-wrap:wrap}
-.logo{font-size:1.9rem;color:#d9a441;text-decoration:none;line-height:1}
-.logo small{display:block;font-family:'Hind',sans-serif;font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;color:#f6ead6;margin-top:4px}
-.top nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-.top nav a{color:#f6ead6;text-decoration:none;font-weight:500}
-.socials{display:flex;gap:8px}
-.soc{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:1px solid #d9a441;color:#d9a441}
-.hero{display:grid;gap:0}
-.hero-txt{padding:40px 20px 36px;background:radial-gradient(circle at 10% 0%,#3a2a1c,#1b1410 70%)}
-.tag{display:inline-block;background:#d9a441;color:#1b1410;font-weight:600;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;padding:4px 12px;border-radius:2px}
-h1{font-size:clamp(2.5rem,10vw,5rem);line-height:1.02;margin:16px 0 14px;color:#f6ead6}
-h1 em{font-style:normal;color:#d9a441}
-.hero-txt p{max-width:48ch;color:#e4d3b8;margin:0 0 24px;font-size:1.05rem}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;text-decoration:none;font-weight:600;border-radius:3px}
-.btn-gold{background:#d9a441;color:#1b1410}.btn-out{border:1.5px solid #f6ead6;color:#f6ead6}
-.hero-img img{width:100%;height:300px;object-fit:cover}
-.leaf{height:10px;background:repeating-linear-gradient(90deg,#d9a441 0 18px,#b5462f 18px 24px,#1b1410 24px 30px)}
-section{padding:60px 0}
-.kicker{color:#d9a441;font-weight:600;letter-spacing:.22em;text-transform:uppercase;font-size:.76rem}
-h2{font-size:clamp(2rem,7vw,3.2rem);margin:6px 0 10px;line-height:1.1}
-.menu-board{background:#f6ead6;color:#2a1d14;border:6px solid #d9a441;outline:2px solid #b5462f;outline-offset:-12px;padding:34px 22px 30px}
-.menu-board h2{color:#2a1d14;text-align:center}
-.menu-board .sub{text-align:center;color:#7a4a2a;margin:0 0 22px}
-.menu-cols{display:grid;gap:26px}
-.menu-cols h3{font-size:1.5rem;color:#b5462f;border-bottom:2px solid #d9a441;padding-bottom:6px;margin:0 0 10px;text-align:center}
-.dish{display:flex;align-items:baseline;gap:8px;padding:9px 0}
-.dish .nm{font-weight:600}
-.dish .dots{flex:1;border-bottom:2px dotted #b08a55;transform:translateY(-4px)}
-.dish .pr{font-weight:600;color:#7a4a2a;font-variant-numeric:tabular-nums}
-.note{text-align:center;font-size:.9rem;color:#7a4a2a;margin:20px 0 0}
-.story{display:grid;gap:26px;align-items:center}
-.story-imgs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.story-imgs img{width:100%;height:220px;object-fit:cover;border-radius:4px}
-.story-imgs img:first-child{grid-column:1 / -1;height:260px}
-.story p{color:#e4d3b8}
-.visit{background:#241a13}
-.cards{display:grid;gap:18px;margin-top:26px}
-.card{border:1px solid #4a3726;padding:22px;border-radius:4px;background:#1b1410}
-.card h3{margin:0 0 10px;color:#d9a441;font-size:1.5rem}
-.card a{color:#f6ead6}
-.hrs{list-style:none;margin:0;padding:0}
-.hrs li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed #4a3726;flex-wrap:wrap}
-footer{padding:28px 20px;text-align:center;color:#b9a485;font-size:.86rem;border-top:3px double #d9a441}
-.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:90;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0f0b09;border-top:2px solid #d9a441}
-.mobile-bar a{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 10px;font-weight:600;text-decoration:none;border-radius:3px;min-width:0}
-.mb-call{border:1.5px solid #d9a441;color:#d9a441}.mb-book{background:#d9a441;color:#1b1410}
-@media (min-width:900px){.mobile-bar{display:none}body{padding-bottom:0}}
-@media (min-width:820px){
- .hero{grid-template-columns:1.05fr .95fr;align-items:stretch}
- .hero-txt{padding:80px 60px;display:flex;flex-direction:column;justify-content:center}
- .hero-img img{height:100%;min-height:520px}
- .menu-cols{grid-template-columns:1fr 1fr;column-gap:60px}
- .story{grid-template-columns:1fr 1fr;gap:50px}
- .cards{grid-template-columns:1.2fr 1fr 1fr}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
 }
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
+
+
+
+
+main a:not(.btn), footer a:not(.btn){display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.socials a{display:inline-flex}
+.menu-links{justify-content:center}
+.gallery3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.gallery3 figure{margin:0;position:relative;aspect-ratio:4/3}
+.gallery3 figcaption{position:absolute;left:12px;bottom:12px;background:var(--cap-bg,#fff);color:var(--cap-fg,#1b1b1b);font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:4px}
+@media (max-width:760px){.gallery3{grid-template-columns:1fr;gap:14px}.gallery3 figure{aspect-ratio:16/10}}
+.hero-split{padding:56px 0 64px}
+.hero-split .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-split .hero-photo{aspect-ratio:4/3;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+@media (max-width:860px){.hero-split{padding:32px 0 44px}.hero-split .hero-grid{grid-template-columns:1fr;gap:26px}}
+.hero-full{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-full .hero-shade{position:absolute;inset:0;z-index:-1}
+.hero-full .hero-in{padding:110px 0 96px}
+.hero-full h1{max-width:780px}
+.hero-full p{max-width:580px;font-size:1.14rem}
+@media (max-width:760px){.hero-full .hero-in{padding:64px 0 56px}}
+.features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.feature{padding:24px;border-radius:var(--card-radius,16px);background:var(--feature-bg,var(--surface,#fff));border:1px solid var(--feature-line,var(--line))}
+.feature h3{margin-bottom:6px}
+.feature p{margin:0;color:var(--muted);font-size:.96rem}
+@media (max-width:900px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.features{grid-template-columns:1fr}}
+.band{padding:56px 0}
+.offer{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:32px 36px;border-radius:var(--card-radius,16px)}
+.offer h2{margin:0 0 6px}
+.offer p{margin:0}
+.offer-big{font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1}
+@media (max-width:760px){.offer{grid-template-columns:1fr;gap:14px;padding:26px 22px}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duo .photo{aspect-ratio:4/3}
+@media (max-width:760px){.duo{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--chip-line,var(--line));border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.timeline li{padding:24px;border-top:4px solid var(--accent);background:var(--surface,#fff);border-radius:0 0 12px 12px}
+.timeline .yr{font-family:var(--serif);font-size:1.8rem;font-weight:700;color:var(--accent)}
+@media (max-width:760px){.timeline{grid-template-columns:1fr}}
+.price-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.price-card{padding:30px 26px;border-radius:var(--card-radius,16px);text-align:center}
+.price-card .amt{font-family:var(--serif);font-size:2.8rem;font-weight:700;line-height:1;margin:8px 0}
+@media (max-width:760px){.price-cards{grid-template-columns:1fr}}
+.announce{text-align:center;font-weight:700;padding:9px 14px;font-size:.92rem}
+
+
+
+
+:root{--bg:#121212;--surface:#1b1b1b;--accent:#f08a3c;--ink:#f6f1ea;--muted:#cfc6bb;--line:#33302c;--serif:'Rozha One',Georgia,serif;--sans:'Hind',-apple-system,sans-serif;--header-bg:#121212;--brand:#f08a3c;--brand-sub:#f6f1ea;--nav-fg:#f6f1ea;--footer-bg:#0b0b0b;--concept-bg:#0b0b0b;--concept-fg:#cfc6bb;--btn-bg:#b8470a;--btn-hover:#9c3b06;--btn-fg:#ffffff;--outline:#f08a3c;--price:#f08a3c;--tab-on-bg:#b8470a;--tab-on-fg:#ffffff;--feature-bg:#1b1b1b;--btn-radius:4px;--tab-radius:4px;--img-radius:6px;--card-radius:6px;--hw:400}
+.site-header{border-bottom:3px solid #b8470a}
+.brand{flex-direction:row;align-items:center;gap:10px}
+.rickshaw{width:46px;height:34px;flex:none}
+.brand-name{font-family:'Yellowtail',cursive;font-weight:400;font-size:2.1rem;color:#f08a3c;letter-spacing:0}
+.brand-sub{letter-spacing:.26em;color:#f6f1ea}
+.burger{color:#f6f1ea;border-color:#6b5a4a}
+.drawer{background:#121212}
+.drawer a.btn{color:#fff}
+.lm-hero{background:#121212;padding:56px 0 64px}
+.lm-hero .hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
+.lm-hero h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.02}
+.lm-hero h1 em{font-style:normal;color:#f08a3c}
+.lm-hero .hero-photo{aspect-ratio:4/3;border:6px solid #1b1b1b;outline:1px solid #b8470a}
+@media (max-width:900px){.lm-hero{padding:28px 0 44px}.lm-hero .hero-grid{grid-template-columns:1fr;gap:26px}.lm-hero .hero-photo{order:-1;aspect-ratio:16/10}}
+.pale{background:#1b1b1b}
+.leafband{background:#b8470a;color:#fff;padding:22px 0}
+.leafband .wrap{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:center;font-weight:600;letter-spacing:.04em}
+.card{background:#1b1b1b;border-color:#33302c}
+.features3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:760px){.features3{grid-template-columns:1fr}}
+.socials a{color:#f6f1ea;border-color:#6b5a4a}
+.foot-brand{font-family:'Yellowtail',cursive;font-weight:400;color:#f08a3c;font-size:2rem}
+.story-imgs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.story-imgs .photo{aspect-ratio:1/1}
+.story-imgs .photo:first-child{grid-column:1/3;aspect-ratio:16/9}
+.btn-outline:hover{background:rgba(240,138,60,.12)}
+
   </style>
 </head>
-<body>
-  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
-  <header class="top">
-    <a class="logo" href="#top">Little Mumbai<small>Bombay Café · Twickenham</small></a>
-    <nav>
-      <a href="#menu">Menu</a><a href="#visit">Visit</a>
-      <div class="socials">
-        <a class="soc" href="https://www.instagram.com/littlemumbaitwickenham/" aria-label="Little Mumbai on Instagram" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-        <a class="soc" href="https://www.facebook.com/670530559716221" aria-label="Little Mumbai on Facebook" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
-      </div>
-    </nav>
-  </header>
-  <main id="top">
-    <div class="hero">
-      <div class="hero-txt">
-        <span class="tag">Kitchen Bar &amp; Dining</span>
-        <h1>Flavours of India,<br>with a <em>Mumbai</em> nod</h1>
-        <p>Our menu celebrates the flavours of India with a special nod to the street food vendors, family kitchens and café culture of Mumbai. Every dish is freshly prepared using aromatic spices, rich marinades and carefully balanced sauces.</p>
-        <div class="btns">
-          <a class="btn btn-gold" href="https://littlemumbai.co.uk/contact-us" rel="noopener">Reserve a table</a>
-          <a class="btn btn-out" href="tel:02088921100"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>020 8892 1100</a>
-        </div>
-      </div>
-      <div class="hero-img"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1400&q=75" alt="Indian curry dishes served with rice and bread" width="1400" height="933"></div>
-    </div>
-    <div class="leaf" aria-hidden="true"></div>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
 
-    <section id="menu"><div class="wrap">
-      <div class="menu-board">
-        <span class="kicker" style="display:block;text-align:center;color:#7a4a2a">From our menu</span>
-        <h2>Street food, tandoor &amp; curries</h2>
-        <p class="sub">A few favourites, shown right here on the page.</p>
-        <div class="menu-cols">
-          <div>
-            <h3>Bombay Street Food</h3>
-            <div class="dish"><span class="nm">Samosa Chaat</span><span class="dots"></span><span class="pr">£7.50</span></div>
-            <div class="dish"><span class="nm">Chicken Lollipops</span><span class="dots"></span><span class="pr">£9.95</span></div>
-            <div class="dish"><span class="nm">Paneer Butter Masala</span><span class="dots"></span><span class="pr">£12.95</span></div>
-          </div>
-          <div>
-            <h3>Curries</h3>
-            <div class="dish"><span class="nm">Chicken Tikka Masala</span><span class="dots"></span><span class="pr">£13.95</span></div>
-            <div class="dish"><span class="nm">Butter Chicken</span><span class="dots"></span><span class="pr">£13.95</span></div>
-            <div class="dish"><span class="nm">Lamb Rogan Josh</span><span class="dots"></span><span class="pr">£14.95</span></div>
-          </div>
-        </div>
-        <p class="note">Vegan and gluten-free options are available. Please tell us about allergies before ordering.</p>
-      </div>
-    </div></section>
-
-    <section style="padding-top:0"><div class="wrap story">
-      <div class="story-imgs">
-        <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1100&q=75" alt="Creamy Indian curry in a bowl" loading="lazy" width="1100" height="733">
-        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=75" alt="Golden samosas with chutney" loading="lazy" width="700" height="700">
-        <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=700&q=75" alt="Bowls of colourful spices" loading="lazy" width="700" height="700">
-      </div>
-      <div>
-        <span class="kicker">Our story</span>
-        <h2>Fresh ingredients and genuine passion</h2>
-        <p>Little Mumbai is a collaboration of Indian chefs who always wanted to serve authentic Indian recipes which reflect true Indian cuisine. Our selection of traditional Indian dishes use only fresh produce from local markets, high-quality spices and fresh British meats.</p>
-        <p>For lighter bites and sharing, try our Indian street food starters, crispy snacks, chutneys and freshly baked breads. Collection and delivery are available, and gift cards can be bought by calling us.</p>
-      </div>
-    </div></section>
-
-    <section id="visit" class="visit"><div class="wrap">
-      <span class="kicker">Visit us</span>
-      <h2>Hours, booking &amp; directions</h2>
-      <div class="cards">
-        <div class="card"><h3>Opening hours</h3>
-          <ul class="hrs"><li><span>Monday – Thursday</span><span>6:00pm – 10:30pm</span></li><li><span>Friday</span><span>5:30pm – 11:30pm</span></li><li><span>Saturday</span><span>11:30am – 11:30pm</span></li><li><span>Sunday</span><span>5:00pm – 11:00pm</span></li></ul></div>
-        <div class="card"><h3>Reserve a table</h3><p>Call <a href="tel:02088921100">020 8892 1100</a> or use our <a href="https://littlemumbai.co.uk/contact-us" rel="noopener">reservation form</a>.</p><p>Order online: <a href="tel:02088921100">020 8892 1100</a></p></div>
-        <div class="card"><h3>Find us</h3><p>98 Heath Road,<br>Twickenham<br>TW1 4BW</p></div>
-      </div>
-    </div></section>
-  </main>
-  <footer>Little Mumbai · 98 Heath Road, Twickenham TW1 4BW<br>Private design concept by Apex Agentics (not an official site).</footer>
-  <div class="mobile-bar">
-    <a class="mb-call" href="tel:02088921100"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a>
-    <a class="mb-book" href="https://littlemumbai.co.uk/contact-us" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Book</a>
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top">
+<svg class="rickshaw" viewBox="0 0 64 46" aria-hidden="true" fill="none" stroke="#f6f1ea" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 30V16c0-6 5-10 12-10h12c6 0 10 4 10 10v14"/><path d="M8 30h46l4-6"/><path d="M26 6v10M38 6v10"/><circle cx="16" cy="36" r="6"/><circle cx="48" cy="36" r="6"/><path d="M54 24l6-4"/></svg><span><span class="brand-name">Little Mumbai</span><span class="brand-sub" style="display:block">Kitchen Bar &amp; Dining</span></span>
+</a>
+    <nav class="nav-links" aria-label="Main">
+<a href="#menu">Menu</a>
+<a href="#story">Our story</a>
+<a href="#visit">Visit</a>
+</nav>
+    <a class="btn btn-primary btn-book" href="https://getcurry.co.uk/2/menu-little-mumbai" target="_blank" rel="noopener">Order Online</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile">
+<a href="#menu">Menu</a>
+<a href="#story">Our story</a>
+<a href="#visit">Visit</a>
+<a class="btn btn-primary" href="https://getcurry.co.uk/2/menu-little-mumbai" target="_blank" rel="noopener">Order Online</a>
+</nav>
+</header>
+<main>
+
+<section class="lm-hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Little Mumbai · Twickenham</span>
+      <h1>Flavours of India, with a <em>Mumbai</em> nod</h1>
+      <p class="lead">Our menu celebrates the flavours of India with a special nod to the street food vendors, family kitchens and café culture of Mumbai. Every dish is freshly prepared using aromatic spices, rich marinades and carefully balanced sauces.</p>
+      <div class="actions">
+<a class="btn btn-primary" href="https://getcurry.co.uk/2/menu-little-mumbai" target="_blank" rel="noopener">Order Online</a>
+<a class="btn btn-outline" href="https://littlemumbai.co.uk/contact-us" target="_blank" rel="noopener">Reserve a table</a>
+</div>
+    </div>
+    <div class="photo hero-photo"><img src="https://images.pexels.com/photos/9792458/pexels-photo-9792458.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Overhead Indian spread with curries, rice and a red tandoori chicken" style="object-position:50% 50%" loading="eager" decoding="async" fetchpriority="high"></div>
+  </div>
+</section>
+
+<div class="leafband"><div class="wrap"><span>Eat in</span><span>Collection &amp; deliveries</span><span>Vegan &amp; gluten-free options</span><span>Gift cards</span></div></div>
+
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head center">
+<span class="eyebrow">From our menu</span>
+<h2>Street Food, Tandoor &amp; Curries</h2>
+<p>Comforting classics, fragrant biryanis, sizzling tandoori grills and vibrant vegetarian options.</p>
+</div>
+<div class="tabs center" role="tablist" data-tabs>
+<button class="tab" role="tab" id="lm-0-tab" aria-controls="lm-0" aria-selected="true" tabindex="0">Bombay street food</button>
+<button class="tab" role="tab" id="lm-1-tab" aria-controls="lm-1" aria-selected="false" tabindex="-1">From the tandoor</button>
+<button class="tab" role="tab" id="lm-2-tab" aria-controls="lm-2" aria-selected="false" tabindex="-1">Curries &amp; vegetables</button>
+</div>
+<div class="panel" role="tabpanel" id="lm-0" aria-labelledby="lm-0-tab">
+<div class="menu-grid">
+<div class="dish">
+<div class="dish-top">
+<h3>Samosa Chaat</h3>
+<span class="price">£7.50</span>
+</div>
+<p>Chickpeas, yoghurt, chutneys and sev.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Onion &amp; Kale Bhajis</h3>
+<span class="price">£6.50</span>
+</div>
+<p>Mint chutney.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Palak Pakora Chaat</h3>
+<span class="price">£6.95</span>
+</div>
+<p>Spinach pakoras, yoghurt and chutneys.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Chicken Lollipops</h3>
+<span class="price">£9.95</span>
+</div>
+<p>Spiced chicken winglets, chilli garlic dip.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Prawn Koliwada</h3>
+<span class="price">£12.95</span>
+</div>
+<p>Coastal spiced prawns.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Assorted Chowpatty Platter (for two)</h3>
+<span class="price">£13.95</span>
+</div>
+<p>Platter consisting of 2 vegetable samosas, 2 onion bhajis, palak pakora chaat and 2 sev batata poori.</p>
+</div>
+</div>
+</div>
+<div class="panel" role="tabpanel" id="lm-1" aria-labelledby="lm-1-tab" hidden>
+<div class="menu-grid">
+<div class="dish">
+<div class="dish-top">
+<h3>Paneer Shashlik <span class="tag">V</span></h3>
+<span class="price">Starter £8.95 · Main £12.95</span>
+</div>
+<p>Paneer, peppers and onions in a spiced yoghurt marinade.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Chicken Tikka</h3>
+<span class="price">Starter £9.95 · Main £14.95</span>
+</div>
+<p>Boneless chicken marinated in yoghurt and warming spices.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Seekh Kabab</h3>
+<span class="price">Starter £9.95 · Main £14.95</span>
+</div>
+<p>Spiced minced lamb skewers with fresh herbs.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Lamb Chops</h3>
+<span class="price">Starter £12.95 · Main £18.95</span>
+</div>
+<p>Lamb chops marinated in yoghurt and aromatic spices.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Tandoori King Prawns</h3>
+<span class="price">Starter £12.95 · Main £18.95</span>
+</div>
+<p>Spiced yoghurt-marinated king prawns, tandoor roasted.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Tandoori Meat Platter (for two)</h3>
+<span class="price">£21.95</span>
+</div>
+<p>2 lamb chops, 2 chicken tikka, 2 meat samosas and seekh kabab, served with green chutney.</p>
+</div>
+</div>
+</div>
+<div class="panel" role="tabpanel" id="lm-2" aria-labelledby="lm-2-tab" hidden>
+<div class="menu-grid">
+<div class="dish">
+<div class="dish-top">
+<h3>Butter Chicken</h3>
+<span class="price">£13.95</span>
+</div>
+<p>Tomato and butter sauce.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Chicken Tikka Masala</h3>
+<span class="price">£13.95</span>
+</div>
+<p>Rich tomato sauce.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Lamb Rogan Josh</h3>
+<span class="price">£14.95</span>
+</div>
+<p>Kashmiri curry.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Chicken Jalfrezi</h3>
+<span class="price">£13.95</span>
+</div>
+<p>Chicken tikka stir fried with onion and peppers and served in a spicy gravy.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Saag Paneer <span class="tag">V</span></h3>
+<span class="price">£9.50 · Main £12.95</span>
+</div>
+<p>Spinach and cottage cheese.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Paneer Butter Masala</h3>
+<span class="price">£12.95</span>
+</div>
+<p>Paneer, tomato and butter.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Dal Makhani</h3>
+<span class="price">Side £7.50 · Main £10.95</span>
+</div>
+<p>Black lentils, creamy sauce.</p>
+</div>
+</div>
+</div>
+    <p class="menu-note">Please tell us about allergies before ordering. Vegan and gluten-free options are available.</p>
+    <div class="menu-links">
+<a class="btn btn-outline" href="https://littlemumbai.co.uk/menu" target="_blank" rel="noopener">See our menus</a>
+<a class="btn btn-primary" href="https://getcurry.co.uk/2/menu-little-mumbai" target="_blank" rel="noopener">Order Online</a>
+</div>
+  </div>
+</section>
+
+<section class="section pale" id="story">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Our story</span>
+      <h2>Fresh ingredients and genuine passion</h2>
+      <p>Little Mumbai is a collaboration of Indian chefs who always wanted to serve authentic Indian recipes which reflect true Indian cuisine. Our selection of traditional Indian dishes use only fresh produce from local markets, high-quality spices and fresh British meats.</p>
+      <p>For lighter bites and sharing, try our Indian street food starters, crispy snacks, chutneys and freshly baked breads. Whether you prefer mild, medium or spicy, our kitchen can help you find the perfect dish.</p>
+    </div>
+    <div class="story-imgs">
+      <div class="photo"><img src="https://images.pexels.com/photos/30748996/pexels-photo-30748996.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Indian thali with curries, rice and breads in small bowls" style="object-position:50% 50%" loading="eager" decoding="async"></div>
+      <div class="photo"><img src="https://images.pexels.com/photos/10676262/pexels-photo-10676262.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Indian curry with spices and accompaniments" style="object-position:50% 50%" loading="eager" decoding="async"></div>
+      <div class="photo"><img src="https://images.pexels.com/photos/31280796/pexels-photo-31280796.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Bowls of colourful Indian spices" style="object-position:50% 50%" loading="eager" decoding="async"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="more">
+  <div class="wrap">
+    <div class="features features3">
+      <div class="feature"><h3>Collection &amp; deliveries</h3><p>Order online for collection or delivery.</p><p><a href="https://getcurry.co.uk/2/menu-little-mumbai" target="_blank" rel="noopener">Order online</a></p></div>
+      <div class="feature"><h3>Gift cards</h3><p>Send a gift card to friends and family or buy it now for your future use. Please call us on <a href="tel:02088921100">020 8892 1100</a>.</p></div>
+      <div class="feature"><h3>Reserve a table</h3><p>Use our reservation form, or call <a href="tel:02088921100">020 8892 1100</a>.</p><p><a href="https://littlemumbai.co.uk/contact-us" target="_blank" rel="noopener">Reservation form</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section pale" id="visit">
+  <div class="wrap visit-grid">
+    <div class="card">
+<span class="eyebrow">Opening hours</span>
+<h2>Opening Hours</h2>
+<ul class="hours">
+<li>
+<span>Monday – Thursday</span>
+<span>6:00pm – 10:30pm</span>
+</li>
+<li>
+<span>Friday</span>
+<span>5:30pm – 11:30pm</span>
+</li>
+<li>
+<span>Saturday</span>
+<span>11:30am – 11:30pm</span>
+</li>
+<li>
+<span>Sunday</span>
+<span>5:00pm – 11:00pm</span>
+</li>
+</ul>
+</div>
+    <div class="card">
+<span class="eyebrow">Find us</span>
+<h2>Visit Little Mumbai</h2>
+      <ul class="contact-list">
+<li>98 Heath Road, Twickenham TW1 4BW</li>
+<li>Phone: <a href="tel:02088921100">020 8892 1100</a></li>
+<li>Email: <a href="mailto:info@littlemumbai.co.uk">info@littlemumbai.co.uk</a></li>
+</ul>
+      <div class="socials">
+<a href="https://www.facebook.com/670530559716221" target="_blank" rel="noopener" aria-label="Little Mumbai on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+<a href="https://www.instagram.com/littlemumbaitwickenham/" target="_blank" rel="noopener" aria-label="Little Mumbai on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+</div>
+      <div class="actions"><a class="btn btn-primary" href="https://getcurry.co.uk/2/menu-little-mumbai" target="_blank" rel="noopener">Order Online</a><a class="btn btn-outline" href="tel:02088921100">Call 020 8892 1100</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+<div class="foot-brand">Little Mumbai</div>
+<div class="foot-meta">98 Heath Road, Twickenham TW1 4BW · 020 8892 1100</div>
+</div>
+    <div class="socials">
+<a href="https://www.facebook.com/670530559716221" target="_blank" rel="noopener" aria-label="Little Mumbai on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+<a href="https://www.instagram.com/littlemumbaitwickenham/" target="_blank" rel="noopener" aria-label="Little Mumbai on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+</div>
+  </div>
+  <div class="wrap foot-bottom">
+<span>© 2026 Little Mumbai · Twickenham</span>
+<span>Private design concept by Apex Agentics — not an official site</span>
+</div>
+</footer>
+<script>
+
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
+      });
+    });
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+
+</script>
 </body>
 </html>

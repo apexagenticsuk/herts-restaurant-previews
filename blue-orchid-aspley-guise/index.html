@@ -1,128 +1,428 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Blue Orchid, The Square, Aspley Guise. Thai and Indian cuisine with set menus.">
-<meta name="theme-color" content="#0d0b10">
-<title>Blue Orchid Restaurant | Thai restaurant in Aspley Guise</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
-<style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Blue Orchid, an exclusive Thai restaurant in Aspley Guise, serving Thai and Indian cuisine with head chef&#x27;s set menus, a koi pond and garden dining.">
+  <title>Blue Orchid Restaurant — Thai restaurant in Aspley Guise</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%230a0a0c%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27cursive%27%20font-size%3D%2734%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23c9a24d%27%3Eb%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Italiana&family=Cormorant+Garamond:ital@1&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+
+
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;overflow-x:hidden}
-img{max-width:100%;height:auto;display:block}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
 a{color:inherit}
-.concept{font:500 12px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;padding:7px 12px;letter-spacing:.02em}
-.socials{display:flex;gap:12px;flex-wrap:wrap}
-.soc{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;text-decoration:none}
-.actionbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));}
-.actionbar a{flex:1;text-align:center;text-decoration:none;font-weight:700;padding:14px 10px;border-radius:10px;font-size:16px}
-@media (min-width:900px){.actionbar{display:none}}
-@media (max-width:899px){body{padding-bottom:84px}}
-
-
-:root{--black:#0d0b10;--panel:#17131d;--gold:#d4af57;--orchid:#8e5bb5;--text:#ece6da;--muted:#b8ae9e}
-body{background:var(--black);color:var(--text);font-family:"Karla",sans-serif}
-.concept{background:#241a2e;color:#d9cbe6}
-.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
-header.top{text-align:center;padding:26px 20px 18px;border-bottom:1px solid rgba(212,175,87,.3)}
-.brand{font-family:"Cinzel",serif;font-size:clamp(26px,6vw,38px);letter-spacing:.18em;color:var(--gold)}
-.brand small{display:block;font-family:"Karla",sans-serif;font-size:11px;letter-spacing:.4em;color:var(--orchid);margin-top:6px;text-transform:uppercase}
-.hero{padding:44px 0 30px;text-align:center}
-.hero .frame{border:1px solid var(--gold);padding:8px;max-width:900px;margin:0 auto;position:relative}
-.hero .frame img{width:100%;aspect-ratio:16/10;object-fit:cover}
-.hero h1{font-family:"Cinzel",serif;font-weight:500;font-size:clamp(30px,7vw,56px);margin:30px 0 12px;color:#fff;letter-spacing:.04em}
-.hero p{max-width:62ch;margin:0 auto;line-height:1.8;color:var(--muted);font-size:16px}
-.orn{color:var(--gold);letter-spacing:.6em;margin:22px 0 0;font-size:14px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
-.btn{display:inline-block;padding:14px 28px;text-decoration:none;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px}
-.btn.gold{background:var(--gold);color:#1a1408}
-.btn.out{border:1px solid var(--gold);color:var(--gold)}
-section{padding:54px 0}
-h2{font-family:"Cinzel",serif;font-weight:500;text-align:center;font-size:clamp(26px,5.5vw,40px);color:var(--gold);margin:0 0 8px;letter-spacing:.06em}
-.sub{text-align:center;color:var(--muted);margin:0 0 30px}
-.sets{display:grid;gap:16px}
-.set{background:var(--panel);border:1px solid rgba(212,175,87,.35);padding:26px 20px;text-align:center;position:relative}
-.set h3{font-family:"Cinzel",serif;font-weight:500;font-size:20px;margin:0 0 10px;color:#fff}
-.set .p{font-size:30px;color:var(--gold);font-family:"Cinzel",serif}
-.set small{display:block;color:var(--muted);margin-top:6px}
-.starters{display:grid;gap:16px;margin-top:16px}
-.st{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid rgba(212,175,87,.25);padding:14px 4px;font-size:17px}
-.st b{color:var(--gold);white-space:nowrap}
-.duo{display:grid;gap:16px}
-.duo img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid rgba(212,175,87,.35)}
-.hours{background:var(--panel);border-top:1px solid rgba(142,91,181,.5);border-bottom:1px solid rgba(142,91,181,.5)}
-.hours .grid{display:grid;gap:18px}
-.hc{padding:22px;border-left:3px solid var(--orchid);background:#120f17}
-.hc h3{font-family:"Cinzel",serif;font-weight:500;color:#fff;margin:0 0 8px;font-size:20px}
-.hc p{margin:0;line-height:1.7;color:var(--muted)}
-.contact{text-align:center}
-.contact p{line-height:1.9;color:var(--muted);font-size:17px}
-.contact a{color:var(--gold)}
-.contact .socials{justify-content:center;margin-top:18px}
-.soc{border:1px solid var(--gold);color:var(--gold)}
-footer{text-align:center;padding:24px 16px;color:#8d8478;font-size:13px;border-top:1px solid rgba(212,175,87,.2)}
-.actionbar{background:rgba(13,11,16,.97);border-top:1px solid rgba(212,175,87,.4)}
-.ab-call{border:1px solid var(--gold);color:var(--gold);border-radius:0!important}
-.ab-book{background:var(--gold);color:#1a1408;border-radius:0!important}
-@media (min-width:760px){
- .sets{grid-template-columns:repeat(4,1fr)}
- .starters{grid-template-columns:1fr 1fr;gap:30px}
- .duo{grid-template-columns:1fr 1fr}
- .hours .grid{grid-template-columns:1fr 1fr}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
 }
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-</style>
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
+
+
+
+
+main a:not(.btn), footer a:not(.btn){display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.socials a{display:inline-flex}
+.menu-links{justify-content:center}
+.gallery3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.gallery3 figure{margin:0;position:relative;aspect-ratio:4/3}
+.gallery3 figcaption{position:absolute;left:12px;bottom:12px;background:var(--cap-bg,#fff);color:var(--cap-fg,#1b1b1b);font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:4px}
+@media (max-width:760px){.gallery3{grid-template-columns:1fr;gap:14px}.gallery3 figure{aspect-ratio:16/10}}
+.hero-split{padding:56px 0 64px}
+.hero-split .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-split .hero-photo{aspect-ratio:4/3;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+@media (max-width:860px){.hero-split{padding:32px 0 44px}.hero-split .hero-grid{grid-template-columns:1fr;gap:26px}}
+.hero-full{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-full .hero-shade{position:absolute;inset:0;z-index:-1}
+.hero-full .hero-in{padding:110px 0 96px}
+.hero-full h1{max-width:780px}
+.hero-full p{max-width:580px;font-size:1.14rem}
+@media (max-width:760px){.hero-full .hero-in{padding:64px 0 56px}}
+.features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.feature{padding:24px;border-radius:var(--card-radius,16px);background:var(--feature-bg,var(--surface,#fff));border:1px solid var(--feature-line,var(--line))}
+.feature h3{margin-bottom:6px}
+.feature p{margin:0;color:var(--muted);font-size:.96rem}
+@media (max-width:900px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.features{grid-template-columns:1fr}}
+.band{padding:56px 0}
+.offer{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:32px 36px;border-radius:var(--card-radius,16px)}
+.offer h2{margin:0 0 6px}
+.offer p{margin:0}
+.offer-big{font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1}
+@media (max-width:760px){.offer{grid-template-columns:1fr;gap:14px;padding:26px 22px}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duo .photo{aspect-ratio:4/3}
+@media (max-width:760px){.duo{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--chip-line,var(--line));border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.timeline li{padding:24px;border-top:4px solid var(--accent);background:var(--surface,#fff);border-radius:0 0 12px 12px}
+.timeline .yr{font-family:var(--serif);font-size:1.8rem;font-weight:700;color:var(--accent)}
+@media (max-width:760px){.timeline{grid-template-columns:1fr}}
+.price-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.price-card{padding:30px 26px;border-radius:var(--card-radius,16px);text-align:center}
+.price-card .amt{font-family:var(--serif);font-size:2.8rem;font-weight:700;line-height:1;margin:8px 0}
+@media (max-width:760px){.price-cards{grid-template-columns:1fr}}
+.announce{text-align:center;font-weight:700;padding:9px 14px;font-size:.92rem}
+
+
+
+
+:root{--bg:#0a0a0c;--surface:#131318;--accent:#c9a24d;--ink:#f4efe4;--muted:#c9c2b2;--line:#2e2a22;--serif:'Italiana','Cormorant Garamond',Georgia,serif;--sans:'Karla',-apple-system,sans-serif;--header-bg:#0a0a0c;--brand:#ffffff;--brand-sub:#c9a24d;--nav-fg:#f4efe4;--footer-bg:#060607;--concept-bg:#060607;--concept-fg:#c9c2b2;--btn-bg:#c9a24d;--btn-hover:#dcba6a;--btn-fg:#14110a;--outline:#c9a24d;--price:#dcba6a;--tab-on-bg:#c9a24d;--tab-on-fg:#14110a;--feature-bg:#131318;--btn-radius:2px;--tab-radius:2px;--img-radius:2px;--card-radius:2px;--hw:400}
+.brand{flex-direction:row;align-items:center;gap:10px}
+.orchid{width:40px;height:40px;flex:none}
+.brand-name{font-family:'Parisienne',cursive;font-weight:400;font-size:2.1rem;color:#fff;letter-spacing:0}
+.brand-sub{letter-spacing:.24em}
+.burger{color:#f4efe4;border-color:#6e5a2c}
+.drawer{background:#0a0a0c}
+.drawer a.btn{color:#14110a}
+.bo-hero{position:relative;isolation:isolate;overflow:hidden;background:#0a0a0c}
+.bo-hero .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:72px 0}
+.bo-hero h1{font-family:'Italiana',serif;font-size:clamp(2.6rem,6vw,5rem);letter-spacing:.04em;text-transform:uppercase;line-height:1.02}
+.bo-hero h1 span{display:block;font-family:'Parisienne',cursive;text-transform:none;letter-spacing:0;color:#dcba6a;font-size:.8em;margin-top:6px}
+.bo-frame{position:relative;padding:14px;border:1px solid #c9a24d}
+.bo-frame::before,.bo-frame::after{content:"";position:absolute;width:26px;height:26px;border:1px solid #c9a24d}
+.bo-frame::before{left:-6px;top:-6px;border-right:0;border-bottom:0}
+.bo-frame::after{right:-6px;bottom:-6px;border-left:0;border-top:0}
+.bo-frame .photo{aspect-ratio:4/3}
+@media (max-width:900px){.bo-hero .hero-grid{grid-template-columns:1fr;gap:30px;padding:36px 0 44px}.bo-frame{margin:6px}}
+.pale{background:#10131a}
+.eyebrow.light{color:#dcba6a}
+.set-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.set{border:1px solid #2e2a22;background:#131318;padding:28px 26px;position:relative}
+.set-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid #2e2a22;padding-bottom:12px;margin-bottom:12px}
+.set h3{font-family:'Italiana',serif;font-size:1.8rem;letter-spacing:.06em;text-transform:uppercase;margin:0}
+.set .price{font-family:'Italiana',serif;font-size:1.8rem;color:#dcba6a;white-space:nowrap}
+.set .pp{color:#c9c2b2;font-size:.9rem;margin:0 0 10px}
+.set ul{margin:0;padding-left:18px;color:#e6e0d2}
+.set li{margin:3px 0}
+.set .lbl{font:700 .72rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#dcba6a;margin:12px 0 4px}
+@media (max-width:760px){.set-grid{grid-template-columns:1fr}}
+.endorse{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.endorse div{border:1px solid #c9a24d;padding:26px;text-align:center;font-family:'Italiana',serif;font-size:1.45rem;letter-spacing:.03em}
+@media (max-width:760px){.endorse{grid-template-columns:1fr}}
+.card{background:#131318;border-color:#2e2a22}
+.socials a{color:#f4efe4;border-color:#6e5a2c}
+.card .socials a{color:#f4efe4}
+.foot-brand{font-family:'Parisienne',cursive;font-weight:400;font-size:2rem}
+.duo .photo{aspect-ratio:4/3}
+.quote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.4rem;color:#e6e0d2}
+
+  </style>
 </head>
-<body>
-<div class="concept">Private design concept by Apex Agentics — not an official site</div>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
 
-<header class="top"><div class="brand">Blue Orchid<small>Aspley Guise · Thai restaurant</small></div></header>
-<div class="hero"><div class="wrap">
- <div class="frame"><img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?auto=format&fit=crop&w=1200&q=75" alt="Thai curry in a bowl" width="1200" height="750"></div>
- <div class="orn">✦ ✦ ✦</div>
- <h1>The Complete Thai Experience</h1>
- <p>Where authentic Thai flavours and warm hospitality come together. Our chefs bring you the true essence of Thai cuisine, with dishes that balance sweet, sour, salty and spicy flavours.</p>
- <div class="cta"><a class="btn gold" href="tel:01908282877">Book a table · 01908 282877</a><a class="btn out" href="#menus">View set menus</a></div>
-</div></div>
-<section id="menus"><div class="wrap">
- <h2>Head Chef's Set Menus</h2>
- <p class="sub">Chosen by the head chef for ease of choice and sheer enjoyment</p>
- <div class="sets">
-  <div class="set"><h3>Set Menu A</h3><div class="p">£22.95</div><small>per person · minimum 2 persons</small></div>
-  <div class="set"><h3>Second Set Menu</h3><div class="p">£24.95</div><small>per person</small></div>
-  <div class="set"><h3>Third Set Menu</h3><div class="p">£34.95</div><small>per person</small></div>
-  <div class="set"><h3>Vegetarian Set Menu</h3><div class="p">£18.95</div><small>per person</small></div>
- </div>
- <div class="starters">
-  <div class="st"><span>Ped Ron (aromatic crispy duck)</span><b>£8.95 pp</b></div>
-  <div class="st"><span>Satay Chicken</span><b>£7.50</b></div>
- </div>
-</div></section>
-<section style="padding-top:0"><div class="wrap duo">
- <img src="https://images.unsplash.com/photo-1562565652-a0d8f0c59eb4?auto=format&fit=crop&w=800&q=75" alt="Selection of Thai dishes" loading="lazy">
- <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=800&q=75" alt="Thai noodle dish" loading="lazy">
-</div></section>
-<section class="hours"><div class="wrap">
- <h2>Opening Hours</h2><p class="sub">Thai and Indian cuisine</p>
- <div class="grid">
-  <div class="hc"><h3>Monday</h3><p>Dinner 5.30 pm – 10.30 pm<br>Thai cuisine only</p></div>
-  <div class="hc"><h3>Tuesday – Sunday</h3><p>Lunch 12.00 noon – 2.30 pm<br>Dinner 5.30 pm – 10.30 pm<br>Thai &amp; Indian cuisine</p></div>
- </div>
-</div></section>
-<section class="contact"><div class="wrap">
- <h2>Reservations</h2>
- <p>The Square, Aspley Guise, Milton Keynes<br><a href="tel:01908282877">01908 282877</a> · <a href="mailto:info@blueorchidrestaurant.co.uk">info@blueorchidrestaurant.co.uk</a><br>Rated 4.3 from 141 reviews on Restaurantji</p>
- <div class="socials"><a class="soc" href="https://www.facebook.com/blueorchidaspleyguise" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></a><a class="soc" href="https://instagram.com/blueorchidaspleyguise" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 7.2A4.8 4.8 0 1 0 16.8 12 4.8 4.8 0 0 0 12 7.2zm0 7.9A3.1 3.1 0 1 1 15.1 12 3.1 3.1 0 0 1 12 15.1zM17.4 6.1a1.1 1.1 0 1 0 1.1 1.1 1.1 1.1 0 0 0-1.1-1.1z"/><path fill="currentColor" d="M16.8 3H7.2A4.2 4.2 0 0 0 3 7.2v9.6A4.2 4.2 0 0 0 7.2 21h9.6a4.2 4.2 0 0 0 4.2-4.2V7.2A4.2 4.2 0 0 0 16.8 3zm2.5 13.8a2.5 2.5 0 0 1-2.5 2.5H7.2a2.5 2.5 0 0 1-2.5-2.5V7.2a2.5 2.5 0 0 1 2.5-2.5h9.6a2.5 2.5 0 0 1 2.5 2.5z"/></svg></a></div>
-</div></section>
-<footer>Blue Orchid Restaurant · The Square, Aspley Guise · Sample design concept</footer>
-<div class="actionbar" role="navigation" aria-label="Quick actions">
-  <a class="ab-call" href="tel:01908282877">Call</a>
-  <a class="ab-book" href="tel:01908282877">Book</a>
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top">
+<svg class="orchid" viewBox="0 0 64 64" aria-hidden="true"><g fill="#c9a24d"><ellipse cx="32" cy="20" rx="7" ry="13"/><ellipse cx="20" cy="32" rx="13" ry="7" transform="rotate(-25 20 32)"/><ellipse cx="44" cy="32" rx="13" ry="7" transform="rotate(25 44 32)"/><ellipse cx="24" cy="45" rx="7" ry="12" transform="rotate(30 24 45)"/><ellipse cx="40" cy="45" rx="7" ry="12" transform="rotate(-30 40 45)"/></g><circle cx="32" cy="35" r="4.5" fill="#f4efe4"/></svg><span><span class="brand-name">blue orchid</span><span class="brand-sub" style="display:block">Aspley Guise</span></span>
+</a>
+    <nav class="nav-links" aria-label="Main">
+<a href="#menus">Set menus</a>
+<a href="#about">Our story</a>
+<a href="#indian">Thai &amp; Indian</a>
+<a href="#visit">Visit</a>
+</nav>
+    <a class="btn btn-primary btn-book" href="tel:01908282877">Book a table</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile">
+<a href="#menus">Set menus</a>
+<a href="#about">Our story</a>
+<a href="#indian">Thai &amp; Indian</a>
+<a href="#visit">Visit</a>
+<a class="btn btn-primary" href="tel:01908282877">Book a table</a>
+</nav>
+</header>
+<main>
+
+<section class="bo-hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow light">Exclusive Thai restaurant in Aspley Guise</span>
+      <h1>Welcome to the <span>blue orchid</span></h1>
+      <p class="lead">Where authentic Thai flavours and warm hospitality come together to create an unforgettable dining experience.</p>
+      <div class="actions">
+<a class="btn btn-primary" href="tel:01908282877">Book a table · 01908 282877</a>
+<a class="btn btn-outline" href="#menus">View set menus</a>
 </div>
+    </div>
+    <div class="bo-frame"><div class="photo"><img src="https://images.pexels.com/photos/18765531/pexels-photo-18765531.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Clay pot of Thai tom yum soup with prawns and lime" style="object-position:50% 50%" loading="eager" decoding="async" fetchpriority="high"></div></div>
+  </div>
+</section>
+
+<section class="section" id="menus">
+  <div class="wrap">
+    <div class="section-head center">
+<span class="eyebrow">Head chef's set menus</span>
+<h2>Set Menus</h2>
+<p>These set meals are chosen by the head chef for ease of choice and sheer enjoyment.</p>
+</div>
+    <div class="set-grid">
+      <div class="set"><div class="set-top"><h3>Set Menu A</h3><span class="price">£22.95</span></div><p class="pp">Per person · minimum 2 persons</p><div class="lbl">Starters</div><ul><li>Mixed starter</li></ul><div class="lbl">Main course</div><ul><li>Green chicken curry with bamboo shoots, cooked in coconut milk</li><li>Stir fried beef with mushroom and onion in oyster sauce</li><li>Stir fried mixed vegetables</li><li>Steamed Thai jasmine rice</li><li>Coffee or tea</li></ul></div>
+      <div class="set"><div class="set-top"><h3>Set Menu B</h3><span class="price">£24.95</span></div><p class="pp">Per person · minimum 2 persons</p><div class="lbl">Starters</div><ul><li>Mixed starter or Ped Ron (aromatic crispy duck with pancakes)</li></ul><div class="lbl">Main course</div><ul><li>Sweet and sour prawns</li><li>Red chicken curry with bamboo shoots, cooked in coconut milk</li><li>Stir fried beef with ginger soya bean paste</li><li>Stir fried mixed vegetables with oyster sauce</li><li>Steamed Thai jasmine rice</li><li>Coffee or tea</li></ul></div>
+      <div class="set"><div class="set-top"><h3>Set Menu C</h3><span class="price">£34.95</span></div><p class="pp">Per person · minimum 4 persons</p><div class="lbl">Starters</div><ul><li>Mixed starter or Ped Ron (aromatic crispy duck with pancakes)</li></ul><div class="lbl">Second course</div><ul><li>Thai spicy and sour soup with fresh herbs, lemon grass and tiger prawns</li></ul><div class="lbl">Main course</div><ul><li>Stir fried beef in black bean sauce</li><li>Duck garlic and pepper</li><li>Crispy seabass fillet with sweet chilli sauce (Thai style)</li><li>Panang curry chicken in coconut milk and kaffir lime leaves</li><li>Pad Thai noodles with tiger prawns</li><li>Thai jasmine rice</li></ul><div class="lbl">Dessert</div><ul><li>Banana fritter and ice cream</li><li>Coffee or tea</li></ul></div>
+      <div class="set"><div class="set-top"><h3>Set Menu D</h3><span class="price">£18.95</span></div><p class="pp">Vegetarian · per person · minimum 2 persons</p><div class="lbl">Starters</div><ul><li>Mixed vegetarian starters</li></ul><div class="lbl">Main course</div><ul><li>Green curry mixed vegetables and tofu, cooked in coconut milk</li><li>Kra Pow (Thai style basil leaves)</li><li>Stir fried mixed vegetables in soya sauce</li><li>Steamed Thai jasmine rice</li><li>Coffee or tea</li></ul></div>
+    </div>
+    <p class="menu-note">Choose medium spicy, fairly spicy or very spicy. If you have any dietary restrictions, e.g. nuts or dairy products, please inform us before ordering.</p>
+    <div class="menu-links">
+<a class="btn btn-outline" href="https://blueorchidrestaurant.co.uk/assets/menus/Dine-In-Menu.pdf" target="_blank" rel="noopener">Dine-in menu</a>
+<a class="btn btn-outline" href="https://blueorchidrestaurant.co.uk/assets/menus/Take-Away-Menu.pdf" target="_blank" rel="noopener">Takeaway menu</a>
+<a class="btn btn-outline" href="https://blueorchidrestaurant.co.uk/assets/menus/Indian-Dinein-Menu-03-2026.pdf" target="_blank" rel="noopener">Indian dine-in menu</a>
+<a class="btn btn-outline" href="https://blueorchidrestaurant.co.uk/assets/menus/blue_orchid_new_years_eve_menu_2026_hd.pdf" target="_blank" rel="noopener">New Year's Eve menu 2026</a>
+</div>
+    <div class="duo">
+<figure class="photo">
+<img src="https://images.pexels.com/photos/33914623/pexels-photo-33914623.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Bowl of creamy Thai soup garnished with coriander" style="object-position:50% 50%" loading="eager" decoding="async">
+<figcaption>Thai soup</figcaption>
+</figure>
+<figure class="photo">
+<img src="https://images.pexels.com/photos/12561888/pexels-photo-12561888.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Plate of Thai noodles with a purple orchid garnish" style="object-position:50% 50%" loading="eager" decoding="async">
+<figcaption>Thai noodles</figcaption>
+</figure>
+</div>
+  </div>
+</section>
+
+<section class="section pale" id="about">
+  <div class="wrap split">
+    <div class="photo" style="aspect-ratio:4/3"><img src="https://images.pexels.com/photos/27640564/pexels-photo-27640564.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Bowl of Thai noodle salad with vegetables" style="object-position:50% 50%" loading="eager" decoding="async"></div>
+    <div>
+      <span class="eyebrow">Our delicious story</span>
+      <h2>Tradition and excellence</h2>
+      <p>Dusky shimmering lights, reflections of gold, green, red, and the warmest of smiles from your hosts. We have installed some of Thailand's history, culture, and beliefs into creating an exquisitely authentic ambiance. Our ethos at the Blue Orchid is to provide sumptuous Thai cuisine embracing a passion for tradition and excellence.</p>
+      <p class="quote">“The restaurant reserved us the special table in the middle of the Koi pond which was very nice of them.”</p>
+      <ul class="chips">
+<li>Vegetarian friendly</li>
+<li>Vegan options</li>
+<li>Gluten free options</li>
+<li>Halal options</li>
+</ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="indian">
+  <div class="wrap">
+    <div class="section-head center">
+<span class="eyebrow">Thai &amp; Indian</span>
+<h2>Two cuisines, one restaurant</h2>
+<p>Monday dinner is Thai cuisine only. From Tuesday to Sunday we serve Thai and Indian cuisine, at lunch and dinner.</p>
+</div>
+    <div class="endorse">
+      <div>Official Endorsement of Thai Government for its Authenticity</div>
+      <div>TripAdvisor Certificate of Excellence for every year since 2012</div>
+    </div>
+    <p class="menu-note" style="text-align:center">Our outdoor garden is open every day (weather permitting). Takeaway is collection only; we do not provide a delivery service.</p>
+  </div>
+</section>
+
+<section class="section pale" id="visit">
+  <div class="wrap visit-grid">
+    <div class="card">
+<span class="eyebrow">Opening hours</span>
+<h2>Opening Hours</h2>
+<ul class="hours">
+<li>
+<span>Monday · Thai cuisine only</span>
+<span>Dinner 5.30pm – 10.30pm</span>
+</li>
+<li>
+<span>Tuesday – Sunday · Thai &amp; Indian</span>
+<span>Lunch 12.00 noon – 2.30pm<br>Dinner 5.30pm – 10.30pm</span>
+</li>
+</ul>
+<p class="menu-note">Please note: only guide dogs are permitted on the restaurant premises.</p>
+</div>
+    <div class="card">
+<span class="eyebrow">Reservations</span>
+<h2>Visit Blue Orchid</h2>
+      <ul class="contact-list">
+<li>The Square, Aspley Guise, Milton Keynes, MK17 8DF</li>
+<li>Phone: <a href="tel:01908282877">01908 282877</a></li>
+<li>Email: <a href="mailto:info@blueorchidrestaurant.co.uk">info@blueorchidrestaurant.co.uk</a></li>
+</ul>
+      <p class="menu-note">For bookings, call us on 01908 282877.</p>
+      <div class="socials">
+<a href="https://www.facebook.com/blueorchidaspleyguise" target="_blank" rel="noopener" aria-label="Blue Orchid on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+<a href="https://instagram.com/blueorchidaspleyguise" target="_blank" rel="noopener" aria-label="Blue Orchid on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+<a href="http://www.tripadvisor.co.uk/Restaurant_Review-g967106-d2194504-Reviews-Blue_Orchid-Aspley_Guise_Bedfordshire_England.html" target="_blank" rel="noopener" aria-label="Blue Orchid on TripAdvisor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="6.8" cy="13" r="3.6"/><circle cx="17.2" cy="13" r="3.6"/><circle cx="6.8" cy="13" r="1.1" fill="currentColor"/><circle cx="17.2" cy="13" r="1.1" fill="currentColor"/><path d="M3 9.5c2.4-2.6 5.6-3.6 9-3.6s6.6 1 9 3.6M10.4 13a1.6 1.6 0 0 1 3.2 0M12 16.6l-1.4 2.2h2.8z"/></svg></a>
+</div>
+      <div class="actions"><a class="btn btn-primary" href="tel:01908282877">Call to book</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+<div class="foot-brand">blue orchid</div>
+<div class="foot-meta">The Square, Aspley Guise, MK17 8DF · 01908 282877</div>
+</div>
+    <div class="socials">
+<a href="https://www.facebook.com/blueorchidaspleyguise" target="_blank" rel="noopener" aria-label="Blue Orchid on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+<a href="https://instagram.com/blueorchidaspleyguise" target="_blank" rel="noopener" aria-label="Blue Orchid on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+<a href="http://www.tripadvisor.co.uk/Restaurant_Review-g967106-d2194504-Reviews-Blue_Orchid-Aspley_Guise_Bedfordshire_England.html" target="_blank" rel="noopener" aria-label="Blue Orchid on TripAdvisor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="6.8" cy="13" r="3.6"/><circle cx="17.2" cy="13" r="3.6"/><circle cx="6.8" cy="13" r="1.1" fill="currentColor"/><circle cx="17.2" cy="13" r="1.1" fill="currentColor"/><path d="M3 9.5c2.4-2.6 5.6-3.6 9-3.6s6.6 1 9 3.6M10.4 13a1.6 1.6 0 0 1 3.2 0M12 16.6l-1.4 2.2h2.8z"/></svg></a>
+</div>
+  </div>
+  <div class="wrap foot-bottom">
+<span>© 2026 Blue Orchid · Aspley Guise</span>
+<span>Private design concept by Apex Agentics — not an official site</span>
+</div>
+</footer>
+<script>
+
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
+      });
+    });
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+
+</script>
 </body>
 </html>
