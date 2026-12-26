@@ -1,119 +1,270 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Luna Rossa, 24 Packhorse Road, Gerrards Cross. Authentic Italian pizzeria and kitchen.">
-<meta name="theme-color" content="#c1272d">
-<title>Luna Rossa | Italian pizzeria &amp; kitchen, Gerrards Cross</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Authentic Italian pizzeria and kitchen on Packhorse Road, Gerrards Cross.">
+  <title>Luna Rossa | Italian pizzeria &amp; kitchen, Gerrards Cross</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b4232c'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EL%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;overflow-x:hidden}
-img{max-width:100%;height:auto;display:block}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
 a{color:inherit}
-.concept{font:500 12px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;padding:7px 12px;letter-spacing:.02em}
-.socials{display:flex;gap:12px;flex-wrap:wrap}
-.soc{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;text-decoration:none}
-.actionbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));}
-.actionbar a{flex:1;text-align:center;text-decoration:none;font-weight:700;padding:14px 10px;border-radius:10px;font-size:16px}
-@media (min-width:900px){.actionbar{display:none}}
-@media (max-width:899px){body{padding-bottom:84px}}
-
-
-:root{--red:#c1272d;--darkred:#8e1b20;--char:#2e2e2e;--chalk:#2b3330;--cream:#fbf8f3;--ink:#262626}
-body{background:var(--cream);color:var(--ink);font-family:"Source Sans 3",sans-serif}
-.concept{background:#efe9df;color:#5b554c}
-.stripe{height:8px;background:repeating-linear-gradient(90deg,var(--red) 0 28px,#fff 28px 56px,#3c7a4a 56px 84px)}
-header.top{background:#fff;border-bottom:1px solid #e6dfd3}
-header.top .wrap{max-width:1120px;margin:0 auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{font-family:"Libre Baskerville",serif;font-style:italic;font-size:30px;color:var(--red);font-weight:700}
-.brand small{display:block;font-style:normal;font-family:"Source Sans 3",sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--char)}
-.top .bk{background:var(--red);color:#fff;text-decoration:none;padding:10px 18px;border-radius:4px;font-weight:700;white-space:nowrap}
-.hero{max-width:1120px;margin:0 auto;padding:36px 20px;display:grid;gap:28px}
-.hero h1{font-family:"Libre Baskerville",serif;font-size:clamp(32px,7vw,54px);line-height:1.15;margin:0 0 16px}
-.hero h1 span{color:var(--red);font-style:italic}
-.hero p{font-size:17px;line-height:1.75;color:#444;max-width:52ch}
-.tag{display:inline-block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--darkred);border-bottom:2px solid var(--red);padding-bottom:4px;margin-bottom:14px}
-.hero .pics{display:grid;grid-template-columns:1.2fr .8fr;gap:10px}
-.hero .pics img{width:100%;height:100%;object-fit:cover;border-radius:4px}
-.hero .pics img:first-child{grid-row:span 2;aspect-ratio:3/4}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.btn{display:inline-block;padding:13px 22px;border-radius:4px;text-decoration:none;font-weight:700}
-.btn.red{background:var(--red);color:#fff}
-.btn.dark{background:var(--char);color:#fff}
-.board{background:var(--chalk);color:#f1efe6;padding:54px 0}
-.board .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-h2{font-family:"Libre Baskerville",serif;font-size:clamp(28px,5.5vw,40px);margin:0 0 8px}
-.board h2{text-align:center;color:#fff}
-.board .sub{text-align:center;color:#bfc7c1;margin:0 0 28px}
-.tiles{display:grid;grid-template-columns:1fr;gap:14px}
-.tile{border:2px dashed rgba(241,239,230,.35);padding:18px 18px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
-.tile span:first-child{font-family:"Libre Baskerville",serif;font-size:18px}
-.tile span:last-child{color:#f2c14e;font-weight:700;white-space:nowrap;font-size:18px}
-.board .foot{text-align:center;color:#bfc7c1;font-size:13px;margin-top:18px}
-.info{padding:54px 0}
-.info .wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;gap:22px}
-.box{background:#fff;border-top:5px solid var(--red);padding:24px;box-shadow:0 4px 16px rgba(0,0,0,.05)}
-.box h3{font-family:"Libre Baskerville",serif;margin:0 0 10px;font-size:22px}
-.box p{margin:0;line-height:1.75}
-.box a{color:var(--red);font-weight:700}
-.socials{margin-top:12px}
-.soc,.box a.soc{background:var(--char);color:#fff}
-footer{background:var(--char);color:#cfcfcf;padding:26px 20px;text-align:center;font-size:14px}
-.actionbar{background:rgba(255,255,255,.97);border-top:1px solid #e6dfd3}
-.ab-call{background:var(--char);color:#fff;border-radius:4px!important}
-.ab-book{background:var(--red);color:#fff;border-radius:4px!important}
-@media (min-width:820px){
- .hero{grid-template-columns:1fr 1fr;align-items:center;padding:60px 20px}
- .tiles{grid-template-columns:1fr 1fr}
- .info .wrap{grid-template-columns:repeat(3,1fr)}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
 }
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-</style>
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
+
+
+:root{--bg:#fffdfb;--surface:#fff;--accent:#b4232c;--ink:#241c1a;--muted:#6a5c57;--line:#efe4de;--serif:'Playfair Display',Georgia,serif;--sans:'Karla',-apple-system,sans-serif;--header-bg:rgba(255,253,251,.97);--brand:#b4232c;--footer-bg:#2a2220;--concept-bg:#2a2220;--btn-radius:2px;--tab-radius:2px;--img-radius:2px;--card-radius:2px}
+.brand-name{font-style:italic}
+.flag{display:flex;width:54px;height:6px;margin-bottom:18px}
+.flag span{flex:1}
+.flag span:nth-child(1){background:#1f7a3a}.flag span:nth-child(2){background:#f4f1ea;outline:1px solid #e5ddd6}.flag span:nth-child(3){background:#b4232c}
+.hero{padding:52px 0 30px}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.pics{display:grid;grid-template-columns:1.1fr .9fr;grid-template-rows:1fr 1fr;gap:12px;min-height:460px}
+.pics .main{grid-row:1/3}
+.pics .photo{min-height:0}
+.story{background:#2a2220;color:#f7f1ec}
+.story h2{color:#fff}
+.story p{color:#eadfd8}
+.eyebrow.light{color:#f0b4b0}
+.story-photo{aspect-ratio:4/3}
+.card .socials{margin-top:16px}
+.card .socials a{color:#b4232c;border-color:#e4d2cc}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr;gap:28px}.pics{min-height:340px}.hero{padding:32px 0 10px}}
+
+  </style>
 </head>
-<body>
-<div class="concept">Private design concept by Apex Agentics — not an official site</div>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
+<header class="site-header ">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top"><span class="brand-name">Luna Rossa</span><span class="brand-sub">Pizzeria &amp; Kitchen · Gerrards Cross</span><span class="brand-sub brand-sub-m">Gerrards Cross</span></a>
+    <nav class="nav-links" aria-label="Main"><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#visit">Visit &amp; Hours</a></nav>
+    
+    <a class="btn btn-primary btn-book" href="https://www.luna-rossa.co.uk/book/">Book a Table</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile"><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#visit">Visit &amp; Hours</a><a class="btn btn-primary" href="https://www.luna-rossa.co.uk/book/">Book a Table</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="flag" aria-hidden="true"><span></span><span></span><span></span></div>
+      <span class="eyebrow">Authentic Italian · Packhorse Road</span>
+      <h1>An authentic Italian <em>pizzeria and kitchen</em></h1>
+      <p class="lead">Inspired by the local neighbourhood restaurants found all over Italy. Join us for antipasti, fresh pasta and pizza in Gerrards Cross.</p>
+      <div class="actions"><a class="btn btn-primary" href="https://www.luna-rossa.co.uk/book/">Book a Table</a><a class="btn btn-outline" href="tel:01753889197">Call 01753 889197</a></div>
+    </div>
+    <div class="pics">
+      <div class="photo main"><img src="https://images.pexels.com/photos/28059309/pexels-photo-28059309.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Candlelit fine-dining table laid with plates, glasses and candles under a chandelier" style="object-position:50% 50%" fetchpriority="high" decoding="async"></div>
+      <div class="photo"><img src="https://images.pexels.com/photos/14537683/pexels-photo-14537683.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Creamy risotto with herbs and asparagus tips in a patterned bowl" style="object-position:50% 50%" loading="lazy" decoding="async"></div>
+      <div class="photo"><img src="https://images.pexels.com/photos/31779531/pexels-photo-31779531.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Green pesto ravioli with cherry tomatoes and grated cheese on a black plate" style="object-position:50% 50%" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+</section>
 
-<div class="stripe"></div>
-<header class="top"><div class="wrap"><div class="brand">Luna Rossa<small>Pizzeria &amp; Kitchen · Gerrards Cross</small></div><a class="bk" href="http://www.luna-rossa.co.uk/book/" target="_blank" rel="noopener">Book a table</a></div></header>
-<div class="hero">
- <div>
-  <div class="tag">Authentic Italian · Packhorse Road</div>
-  <h1>An authentic Italian <span>pizzeria and kitchen</span></h1>
-  <p>Inspired by the local neighbourhood restaurants found all over Italy. Join us for antipasti, fresh pasta and pizza in Gerrards Cross.</p>
-  <div class="cta"><a class="btn red" href="http://www.luna-rossa.co.uk/book/" target="_blank" rel="noopener">Book a table</a><a class="btn dark" href="tel:01753889197">Call 01753 889197</a></div>
- </div>
- <div class="pics">
-  <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=75" alt="Italian pizza" width="900" height="1200">
-  <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=75" alt="Pasta dish" loading="lazy">
-  <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=75" alt="Restaurant interior" loading="lazy">
- </div>
-</div>
-<section class="board"><div class="wrap">
- <h2>From the menu</h2><p class="sub">A few favourites from our kitchen</p>
- <div class="tiles">
-  <div class="tile"><span>Bruschetta Classica</span><span>£7.90</span></div>
-  <div class="tile"><span>Burrata &amp; caponata siciliana</span><span>£12.80</span></div>
-  <div class="tile"><span>Pizza Bufala</span><span>£14.95</span></div>
-  <div class="tile"><span>Spaghetti Vongole Veraci</span><span>£19.65</span></div>
-  <div class="tile"><span>Pappardelle Wild Boar Ragu</span><span>£19.75</span></div>
-  <div class="tile"><span>Paccheri Fresh Lobster</span><span>£23.75</span></div>
- </div>
-</div></section>
-<section class="info"><div class="wrap">
- <div class="box"><h3>Opening hours</h3><p>Monday – Saturday<br>12.00 pm – 11.00 pm<br>Sunday<br>12.00 pm – 10.00 pm</p></div>
- <div class="box"><h3>Find us</h3><p>24 Packhorse Road,<br>Gerrards Cross,<br>Buckinghamshire, SL9 7DA</p></div>
- <div class="box"><h3>Contact</h3><p><a href="tel:01753889197">01753 889197</a><br><a href="mailto:info@luna-rossa.co.uk">info@luna-rossa.co.uk</a><br>Rated 4.3 from 127 reviews on Restaurantji</p><div class="socials"><a class="soc" href="https://www.facebook.com/pages/Luna-Rossa-Restaurant/236419679766118" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></a><a class="soc" href="https://twitter.com/lunarossa" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.6 3h3.1l-6.8 7.8L21.9 21h-6.3l-4.9-6.4L5.1 21H2l7.3-8.3L1.6 3h6.4l4.4 5.9L17.6 3zm-1.1 16.2h1.7L7.1 4.7H5.3l11.2 14.5z"/></svg></a></div></div>
-</div></section>
-<footer>Luna Rossa · 24 Packhorse Road, Gerrards Cross · Sample design concept</footer>
-<div class="actionbar" role="navigation" aria-label="Quick actions">
-  <a class="ab-call" href="tel:01753889197">Call</a>
-  <a class="ab-book" href="http://www.luna-rossa.co.uk/book/" target="_blank" rel="noopener">Book</a>
-</div>
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head center"><span class="eyebrow">From the menu</span><h2>A few favourites from our kitchen</h2><p>Antipasti, pizza, fresh pasta and dolci, made with traditional recipes and seasonal ingredients.</p></div>
+    <div class="tabs center" role="tablist" data-tabs id="lr-tabs"><button class="tab" role="tab" id="l-anti-tab" aria-controls="l-anti" aria-selected="true" tabindex="0">Antipasti</button><button class="tab" role="tab" id="l-pizza-tab" aria-controls="l-pizza" aria-selected="false" tabindex="-1">Pizza</button><button class="tab" role="tab" id="l-pasta-tab" aria-controls="l-pasta" aria-selected="false" tabindex="-1">Pasta &amp; Mains</button><button class="tab" role="tab" id="l-dolci-tab" aria-controls="l-dolci" aria-selected="false" tabindex="-1">Dolci &amp; Wine</button></div>
+    <div class="panel " role="tabpanel" id="l-anti" aria-labelledby="l-anti-tab"><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Bruschetta Classica</h3><span class="price">£7.90</span></div><p>Toasted bread with tomato, garlic and basil.</p></div><div class="dish"><div class="dish-top"><h3>Burrata &amp; caponata siciliana</h3><span class="price">£12.80</span></div><p>Creamy burrata with Sicilian caponata.</p></div><div class="dish"><div class="dish-top"><h3>Antipasto board</h3><span class="price">£12.90</span></div><p>A board to share.</p></div><div class="dish"><div class="dish-top"><h3>Truffle arancini</h3><span class="price">£9.85</span></div><p>Crisp arancini with truffle.</p></div><div class="dish"><div class="dish-top"><h3>Calamari e zucchini fritti</h3><span class="price">£9.90</span></div><p>Fried calamari and courgette.</p></div><div class="dish"><div class="dish-top"><h3>Buffalo mozzarella caprese</h3><span class="price">£9.95</span></div><p>Buffalo mozzarella, tomato and basil.</p></div></div></div>
+    <div class="panel " role="tabpanel" id="l-pizza" aria-labelledby="l-pizza-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Pizza Bufala</h3><span class="price">£14.95</span></div><p>Tomato, mozzarella, fresh basil.</p></div><div class="dish"><div class="dish-top"><h3>Prosciutto e funghi</h3><span class="price">£16.95</span></div><p>Tomato, mozzarella, ham &amp; mushrooms.</p></div><div class="dish"><div class="dish-top"><h3>Napoli</h3><span class="price">£17.45</span></div><p>Tomato, mozzarella, anchovy fillets, olives, capers &amp; basil.</p></div><div class="dish"><div class="dish-top"><h3>Quattro stagioni</h3><span class="price">£17.75</span></div><p>Tomato, mozzarella, roasted artichokes, mushrooms, ham &amp; olives.</p></div><div class="dish"><div class="dish-top"><h3>Vegetariana</h3><span class="price">£16.75</span></div><p>Tomato, mozzarella, mixed vegetables, onions, olives.</p></div><div class="dish"><div class="dish-top"><h3>Parma ham &amp; rocket</h3><span class="price">£18.75</span></div><p>Mozzarella, cherry tomatoes, rocket, Parma ham, Parmesan shavings.</p></div></div></div>
+    <div class="panel " role="tabpanel" id="l-pasta" aria-labelledby="l-pasta-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Spaghetti Vongole Veraci</h3><span class="price">£19.65</span></div><p>Wild clams, chilli, garlic, cherry tomatoes.</p></div><div class="dish"><div class="dish-top"><h3>Pappardelle Wild Boar Ragu</h3><span class="price">£19.75</span></div><p>Fresh pasta with wild boar ragù.</p></div><div class="dish"><div class="dish-top"><h3>Paccheri Fresh Lobster</h3><span class="price">£23.75</span></div><p>Half lobster pieces &amp; crayfish ragù, cherry tomatoes, chilli.</p></div><div class="dish"><div class="dish-top"><h3>Spaghetti Carbonara</h3><span class="price">£17.75</span></div><p>Smoked bacon, black pepper, egg, cream, parmesan.</p></div><div class="dish"><div class="dish-top"><h3>Risotto</h3></div><p>Creamy risotto from our kitchen.</p></div><div class="dish"><div class="dish-top"><h3>Tagliata di manzo</h3><span class="price">£27.90</span></div><p>Grilled sirloin steak, rocket, cherry tomatoes &amp; Parmesan shavings.</p></div></div></div>
+    <div class="panel " role="tabpanel" id="l-dolci" aria-labelledby="l-dolci-tab" hidden><div class="menu-grid"><div class="dish"><div class="dish-top"><h3>Tiramisu</h3><span class="price">£7.95</span></div><p>Classic Italian tiramisu.</p></div><div class="dish"><div class="dish-top"><h3>Panna cotta al grand marnier</h3><span class="price">£7.75</span></div><p>Panna cotta with Grand Marnier.</p></div><div class="dish"><div class="dish-top"><h3>Affogato al caffe</h3><span class="price">£7.25</span></div><p>Ice cream with espresso.</p></div><div class="dish"><div class="dish-top"><h3>Cassata siciliana</h3><span class="price">£8.60</span></div><p>Sicilian cassata.</p></div><div class="dish"><div class="dish-top"><h3>Espresso / Cappuccino</h3><span class="price">£3.50 / £4.20</span></div><p>Espresso, double £4.00, cappuccino £4.20.</p></div><div class="dish"><div class="dish-top"><h3>Take away</h3><span class="price">10% off</span></div><p>10% discount on take away.</p></div></div></div>
+    <p class="menu-note">Please inform us of any food allergies or restrictions.</p>
+  </div>
+</section>
+
+<section class="section story" id="story">
+  <div class="wrap split">
+    <div class="photo story-photo"><img src="https://images.pexels.com/photos/37968303/pexels-photo-37968303.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Candlelit restaurant table with wine glasses, cutlery and a menu in warm evening light" style="object-position:50% 50%" loading="lazy" decoding="async"></div>
+    <div>
+      <span class="eyebrow light">Our story</span>
+      <h2>Like the neighbourhood restaurants of Italy</h2>
+      <p>Luna Rossa is an authentic Italian pizzeria and kitchen, inspired by the local neighbourhood restaurants found all over Italy — natural, fresh, local and seasonal ingredients with friendly and efficient service.</p>
+      <p>We use traditional recipes that have stood the test of time and give you the true taste of classic Italian regional dishes. Whether you are dropping by for a coffee or something more substantial, everything is freshly made for you.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section book" id="visit">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">Visit &amp; book</span><h2>Join Us on Packhorse Road</h2></div>
+    <div class="visit-grid">
+      <div class="card"><h3>Opening Hours</h3><ul class="hours">
+        <li><span>Monday – Saturday</span><span>12.00 pm – 11.00 pm</span></li>
+        <li><span>Sunday</span><span>12.00 pm – 10.00 pm</span></li>
+      </ul></div>
+      <div class="card"><h3>Find &amp; Contact Us</h3>
+        <ul class="contact-list"><li>24 Packhorse Road, Gerrards Cross, Buckinghamshire, SL9 7DA</li><li>Telephone: <a href="tel:01753889197">01753 889197</a></li><li>Email: <a href="mailto:info@luna-rossa.co.uk">info@luna-rossa.co.uk</a></li><li>Rated 4.3 from 127 reviews on Restaurantji</li></ul>
+        <div class="actions"><a class="btn btn-primary" href="https://www.luna-rossa.co.uk/book/">Book a Table</a><a class="btn btn-outline" href="tel:01753889197">Call 01753 889197</a></div>
+        <div class="socials"><a href="https://www.facebook.com/pages/Luna-Rossa-Restaurant/236419679766118" target="_blank" rel="noopener" aria-label="Luna Rossa on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a><a href="https://twitter.com/lunarossa" target="_blank" rel="noopener" aria-label="Luna Rossa on X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.3 3h3.1l-6.8 7.8L21.6 21h-6.2l-4.9-6.3L4.9 21H1.8l7.3-8.3L1.6 3h6.4l4.4 5.8L17.3 3zm-1.1 16.2h1.7L7 4.7H5.2l11 14.5z"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div><div class="foot-brand">Luna Rossa</div><div class="foot-meta">24 Packhorse Road, Gerrards Cross · 01753 889197</div></div>
+    <div class="socials"><a href="https://www.facebook.com/pages/Luna-Rossa-Restaurant/236419679766118" target="_blank" rel="noopener" aria-label="Luna Rossa on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a><a href="https://twitter.com/lunarossa" target="_blank" rel="noopener" aria-label="Luna Rossa on X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.3 3h3.1l-6.8 7.8L21.6 21h-6.2l-4.9-6.3L4.9 21H1.8l7.3-8.3L1.6 3h6.4l4.4 5.8L17.3 3zm-1.1 16.2h1.7L7 4.7H5.2l11 14.5z"/></svg></a></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© 2026 Luna Rossa · Gerrards Cross</span><span>Private design concept by Apex Agentics — not an official site</span></div>
+</footer>
+  <script>
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
+      });
+    });
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+</script>
 </body>
 </html>
