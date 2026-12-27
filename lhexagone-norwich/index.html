@@ -4,127 +4,546 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Design concept for L&#x27;Hexagone Bistro Français, 22 Lower Goat Lane, Norwich.">
-  <title>L&#x27;Hexagone Bistro Français, Norwich — design concept</title>
+  <meta name="description" content="L&#x27;Hexagone Bistro Français, a small French bistro at 22 Lower Goat Lane, Norwich. Bookings by phone, email or social media, up to 6 guests.">
+  <title>L&#x27;Hexagone Bistro Français — French bistro, Norwich Lanes</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23000000%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27Cantarell%2Csans-serif%27%20font-size%3D%2734%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23d2b465%27%3EH%3C%2Ftext%3E%3C%2Fsvg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
-<style>*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;overflow-x:hidden}
-img{max-width:100%;height:auto;display:block}
+  <link href="https://fonts.googleapis.com/css2?family=Cantarell:wght@400;700&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <style>
+
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
 a{color:inherit}
-h1,h2,h3,p,li,span,dd,dt,a,address{overflow-wrap:break-word}
-h1,h2,h3,p,ul,ol,dl,dd{margin-top:0}
-.concept-bar{font:500 12px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;padding:6px 10px;letter-spacing:.02em}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
 .socials{display:flex;gap:10px;flex-wrap:wrap}
-.soc{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;text-decoration:none}
-.hrs,.menu{list-style:none;margin:0;padding:0}
-.menu li{display:flex;align-items:baseline;gap:8px;padding:11px 0}
-.menu .dots{flex:1;border-bottom:1px dotted currentColor;opacity:.4;min-width:14px}
-.menu .price{font-variant-numeric:tabular-nums;white-space:nowrap}
-.abar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
-.abar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;text-decoration:none;font-weight:600;border-radius:6px}
-@media(min-width:900px){.abar{display:none}body{padding-bottom:0!important}}
-
-
-:root{--navy:#1b2a4a;--cream:#f6f1e7;--burg:#8c2f39;--ink:#22262e;--rule:#c9bfae}
-body{background:var(--cream);color:var(--ink);font-family:'Montserrat',system-ui,sans-serif;font-weight:400;line-height:1.75;padding-bottom:78px}
-h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.08}
-.concept-bar{background:#e9e1d2;color:#6a6254}
-.top{text-align:center;padding:26px 20px 18px;border-bottom:1px solid var(--rule)}
-.top .tri{display:flex;justify-content:center;gap:4px;margin-bottom:8px}
-.top .tri i{display:block;width:26px;height:5px}
-.t1{background:#1b3f8b}.t2{background:#fff;border:1px solid #ddd}.t3{background:#c8372d}
-.brand{font-family:'Cormorant Garamond',serif;font-size:2.3rem;text-decoration:none;color:var(--navy);letter-spacing:.04em}
-.top small{display:block;letter-spacing:.34em;text-transform:uppercase;font-size:.66rem;color:var(--burg);margin-top:2px}
-.hero .in{max-width:1160px;margin:0 auto;padding:36px 20px 0;display:grid;gap:28px}
-.hero .k{letter-spacing:.26em;text-transform:uppercase;font-size:.7rem;color:var(--burg);margin-bottom:14px}
-.hero h1{font-size:clamp(2.6rem,9vw,5rem);color:var(--navy);font-style:italic;margin-bottom:16px}
-.hero p{max-width:30rem}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;text-decoration:none;font-weight:500;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase}
-.btn-n{background:var(--navy);color:#fff}
-.btn-o{border:1px solid var(--navy);color:var(--navy)}
-.hero figure{margin:0;position:relative}
-.hero figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.hero figure::after{content:"";position:absolute;inset:10px;border:1px solid rgba(255,255,255,.7);pointer-events:none}
-.menu-sec{max-width:820px;margin:64px auto 0;padding:0 18px}
-.carte{background:#fffdf8;border:1px solid var(--rule);padding:8px}
-.carte .inner{border:1px solid var(--rule);padding:34px 20px;text-align:center}
-.carte .k{letter-spacing:.34em;text-transform:uppercase;font-size:.68rem;color:var(--burg)}
-.carte h2{font-size:clamp(2.2rem,7vw,3.2rem);color:var(--navy);margin:6px 0 20px}
-.menu{text-align:left}
-.menu li{border-bottom:1px dotted var(--rule);font-size:1.05rem}
-.menu .dish{font-family:'Cormorant Garamond',serif;font-size:1.3rem}
-.menu .dots{display:none}
-.menu .price{margin-left:auto;color:var(--burg)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:1160px;margin:40px auto 0;padding:0 18px}
-.two img{width:100%;aspect-ratio:1/1;object-fit:cover}
-.visit{margin-top:64px;background:var(--navy);color:#ece6da}
-.visit .in{max-width:1160px;margin:0 auto;padding:54px 20px;display:grid;gap:34px}
-.visit h2{font-size:2.1rem;color:#fff;margin-bottom:12px}
-.hrs li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid rgba(201,191,174,.35)}
-.visit address{font-style:normal}
-.big{font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:#fff;text-decoration:none}
-.visit a.mail{color:#ece6da}
-.soc{border:1px solid rgba(236,230,218,.5);color:#ece6da;border-radius:50%}
-.foot{background:#121d35;color:#aab3c5;text-align:center;font-size:.8rem;padding:18px;letter-spacing:.04em}
-@media(min-width:880px){
- .hero .in{grid-template-columns:1fr 1fr;align-items:center;padding-top:56px}
- .carte .inner{padding:48px 56px}
- .two img{aspect-ratio:16/9}
- .visit .in{grid-template-columns:1.3fr 1fr 1fr}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
 }
-.abar{background:rgba(246,241,231,.97);border-top:1px solid #c9bfae}.ab-call{border:1px solid #1b2a4a;color:#1b2a4a;border-radius:0!important}.ab-book{background:#8c2f39;color:#fff;border-radius:0!important}
-</style>
-</head>
-<body>
-<div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-<header class="top">
-  <div class="tri" aria-hidden="true"><i class="t1"></i><i class="t2"></i><i class="t3"></i></div>
-  <a class="brand" href="#">L'Hexagone</a>
-  <small>Bistro Français · Norwich Lanes</small>
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
+
+
+
+
+main a:not(.btn), footer a:not(.btn){display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.socials a{display:inline-flex}
+.menu-links{justify-content:center}
+.gallery3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.gallery3 figure{margin:0;position:relative;aspect-ratio:4/3}
+.gallery3 figcaption{position:absolute;left:12px;bottom:12px;background:var(--cap-bg,#fff);color:var(--cap-fg,#1b1b1b);font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:4px}
+@media (max-width:760px){.gallery3{grid-template-columns:1fr;gap:14px}.gallery3 figure{aspect-ratio:16/10}}
+.hero-split{padding:56px 0 64px}
+.hero-split .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-split .hero-photo{aspect-ratio:4/3;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+@media (max-width:860px){.hero-split{padding:32px 0 44px}.hero-split .hero-grid{grid-template-columns:1fr;gap:26px}}
+.hero-full{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-full .hero-shade{position:absolute;inset:0;z-index:-1}
+.hero-full .hero-in{padding:110px 0 96px}
+.hero-full h1{max-width:780px}
+.hero-full p{max-width:580px;font-size:1.14rem}
+@media (max-width:760px){.hero-full .hero-in{padding:64px 0 56px}}
+.features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.feature{padding:24px;border-radius:var(--card-radius,16px);background:var(--feature-bg,var(--surface,#fff));border:1px solid var(--feature-line,var(--line))}
+.feature h3{margin-bottom:6px}
+.feature p{margin:0;color:var(--muted);font-size:.96rem}
+@media (max-width:900px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.features{grid-template-columns:1fr}}
+.band{padding:56px 0}
+.offer{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:32px 36px;border-radius:var(--card-radius,16px)}
+.offer h2{margin:0 0 6px}
+.offer p{margin:0}
+.offer-big{font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1}
+@media (max-width:760px){.offer{grid-template-columns:1fr;gap:14px;padding:26px 22px}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duo .photo{aspect-ratio:4/3}
+@media (max-width:760px){.duo{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--chip-line,var(--line));border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.timeline li{padding:24px;border-top:4px solid var(--accent);background:var(--surface,#fff);border-radius:0 0 12px 12px}
+.timeline .yr{font-family:var(--serif);font-size:1.8rem;font-weight:700;color:var(--accent)}
+@media (max-width:760px){.timeline{grid-template-columns:1fr}}
+.price-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.price-card{padding:30px 26px;border-radius:var(--card-radius,16px);text-align:center}
+.price-card .amt{font-family:var(--serif);font-size:2.8rem;font-weight:700;line-height:1;margin:8px 0}
+@media (max-width:760px){.price-cards{grid-template-columns:1fr}}
+.announce{text-align:center;font-weight:700;padding:9px 14px;font-size:.92rem}
+
+
+
+
+:root{--bg:#0d0d0d;--ink:#efe6cf;--muted:#cfc3a6;--line:#3a3426;--header-bg:#000000;--nav-fg:#efe6cf;
+--brand:#d2b465;--brand-sub:#cfc3a6;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Cantarell','Segoe UI',sans-serif;--hw:600;
+--btn-bg:#d2b465;--btn-fg:#14110a;--btn-hover:#e3c983;--btn-radius:0;--surface:#1a1a1a;--footer-bg:#000000;--footer-fg:#efe6cf;--footer-muted:#cfc3a6;
+--concept-bg:#000000;--concept-fg:#d2b465;--img-radius:0;--outline:#d2b465;--focus:#d2b465;--price:#d2b465;--accent:#d2b465;
+--tab-line:#6b5f3f;--tab-fg:#efe6cf;--tab-on-bg:#d2b465;--tab-on-fg:#14110a;--tab-radius:0;--cap-bg:#000000;--cap-fg:#d2b465}
+.concept{border-bottom:1px solid #3a3426}
+.brand-name{letter-spacing:.22em;text-transform:uppercase;font-family:'Cantarell',sans-serif;font-weight:400;font-size:1.35rem}
+.brand-sub{letter-spacing:.3em}
+@media (max-width:960px){.brand-name{letter-spacing:.08em;font-size:1.2rem}.brand-sub{letter-spacing:.16em}}
+.hero-full .btn-outline{background:rgba(0,0,0,.72);border-color:#d2b465;color:#e8cf8c}
+.hero-full .hero-shade{background:linear-gradient(90deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.78) 55%,rgba(0,0,0,.55) 100%)}
+.hero-full h1{color:#d2b465;font-style:italic;font-size:clamp(3rem,7vw,5.2rem)}
+.hero-full p{color:#f3ead6}
+.hero-full .eyebrow{color:#e8cf8c}
+@media (max-width:860px){.hero-full .hero-shade{background:rgba(0,0,0,.82)}}
+.btn-outline{color:#d2b465}
+.btn-outline:hover{background:rgba(210,180,101,.12)}
+h2{color:#d2b465}
+.dish{border-bottom-color:#3a3426}
+.dish p{color:#cfc3a6}
+.card{background:#161616;border-color:#3a3426}
+.hours li span:last-child{color:#cfc3a6}
+.quote{font-family:var(--serif);font-style:italic;font-size:clamp(1.8rem,4vw,2.8rem);color:#d2b465;text-align:center;margin:0}
+.dark2{background:#161616}
+.merci{border:1px solid #6b5f3f;padding:26px 28px;margin-top:28px}
+.merci strong{color:#d2b465;letter-spacing:.12em}
+
+  </style>
+</head>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
+
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top">
+<span class="brand-name">L'Hexagone</span>
+<span class="brand-sub brand-sub-m">Bistro Français</span><span class="brand-sub">Bistro Français · Norwich</span>
+</a>
+    <nav class="nav-links" aria-label="Main">
+<a href="#about">Bonjour</a>
+<a href="#menu">Menu</a>
+<a href="#bookings">Bookings</a>
+<a href="#visit">Hours</a>
+</nav>
+    <a class="btn btn-primary btn-book" href="#bookings">Book a table</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile">
+<a href="#about">Bonjour</a>
+<a href="#menu">Menu</a>
+<a href="#bookings">Bookings</a>
+<a href="#visit">Hours</a>
+<a class="btn btn-primary" href="#bookings">Book a table</a>
+</nav>
 </header>
 <main>
-<section class="hero"><div class="in">
-  <div>
-    <p class="k">Bonjour · 22 Lower Goat Lane</p>
-    <h1>A small French bistro in the Norwich Lanes</h1>
-    <p>L'Hexagone Bistro Français is a small husband-and-wife French bistro, opened in 2020. Bookings are welcomed for up to 6 guests.</p>
-    <div class="cta">
-      <a class="btn btn-n" href="tel:01603926886">Book by phone</a>
-      <a class="btn btn-o" href="https://lhexagone.vouchable.co.uk/" target="_blank" rel="noopener">Gift vouchers</a>
+
+<section class="hero-full">
+  <img class="hero-bg" src="https://images.pexels.com/photos/19252769/pexels-photo-19252769.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Roast chicken served at a bistro table with wine and salad" style="object-position:50% 50%" loading="eager" decoding="async">
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow">Norwich Lanes · 22 Lower Goat Lane</span>
+    <h1>Bonjour</h1>
+    <p>L'Hexagone Bistro Français, a small French bistro in the heart of the Norwich Lanes, run by husband and wife Thomas Aubrit and Gemma Aubrit-Layfield.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#bookings">Book a table</a>
+      <a class="btn btn-outline" href="https://lhexagone.vouchable.co.uk/" target="_blank" rel="noopener">Gift vouchers</a>
     </div>
   </div>
-  <figure><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=80" alt="Restaurant table laid with plates, glasses and a plated dish" width="1100" height="825"></figure>
-</div></section>
-<section class="menu-sec" id="menu"><div class="carte"><div class="inner">
-  <p class="k">La carte</p>
-  <h2>From the menu</h2>
-  <ul class="menu"><li><span class="dish">Croque Monsieur</span><span class="dots" aria-hidden="true"></span><span class="price">£10</span></li><li><span class="dish">Soupe a L&#x27;Oignon</span><span class="dots" aria-hidden="true"></span><span class="price">£12</span></li><li><span class="dish">Steak Frites Bavette</span><span class="dots" aria-hidden="true"></span><span class="price">£30</span></li><li><span class="dish">Filet de Bar</span><span class="dots" aria-hidden="true"></span><span class="price">£36</span></li></ul>
-</div></div></section>
-<div class="two">
-  <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80" alt="Sliced steak with a pink centre" loading="lazy">
-  <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80" alt="Glasses of red wine raised in a toast" loading="lazy">
-</div>
-<section class="visit" id="visit"><div class="in">
-  <div><h2>Opening hours</h2><ul class="hrs">
-    <li><span>Lundi (Monday)</span><span>Closed</span></li>
-    <li><span>Mardi – Jeudi (Tuesday – Thursday)</span><span>12 – 2</span></li>
-    <li><span>Vendredi – Samedi (Friday – Saturday)</span><span>12 – 2 and 6 – 9</span></li>
-    <li><span>Dimanche (Sunday)</span><span>Closed</span></li>
-  </ul></div>
-  <div><h2>Find us</h2><address>L'Hexagone Bistro Français<br>22 Lower Goat Lane<br>Norwich, Norfolk NR2 1EL</address>
-    <p style="margin:10px 0 4px"><a class="big" href="tel:01603926886">01603 926886</a></p>
-    <p><a class="mail" href="mailto:info@hexagonebistrofrancais.com">info@hexagonebistrofrancais.com</a></p>
-    <p style="font-size:.92rem">Bookings welcomed by phone, email or social media direct messages.</p></div>
-  <div><h2>Follow us</h2><div class="socials"><a class="soc" href="https://www.facebook.com/hexagonebistrofrancais/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.2H8v3h2.5V21h3z"/></svg></a><a class="soc" href="https://www.instagram.com/lhexa_gone/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></div></div>
-</div></section>
-</main>
-<footer class="foot">L'Hexagone Bistro Français · Norwich</footer>
-<nav class="abar" aria-label="Quick actions"><a class="ab-call" href="tel:01603926886"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call</a><a class="ab-book" href="tel:01603926886"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Book by phone</a></nav>
+</section>
 
+<section class="section" id="about">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Our bistro</span>
+      <h2>Simple French food, from family recipes</h2>
+      <p>Opened at the start of 2020, the pair have fulfilled a lifelong dream of owning their own bistro and are thrilled to be a part of the wonderful Lanes community.</p>
+      <p>Serving simple, French food, Thomas focuses on authentic family recipes he grew up enjoying. Cooking runs in the family for Thomas, as his mother was a cook and his uncle a butcher, and that family history has influenced his menu.</p>
+      <p>‘It's what I love, it's in my blood. I remember being with my grandmother and her cooking the onion soup, and the smell and taste of that is a memory I cherish.’</p>
+      <div class="merci"><strong>OH MON DIEU!</strong><p style="margin:8px 0 0">The biggest, most heartfelt MERCI BEAUCOUP to Jay Rayner, you rocked up, ate well and completely understood L'Hexagone.</p></div>
+    </div>
+    <figure class="photo" style="aspect-ratio:4/3"><img src="https://images.pexels.com/photos/34583386/pexels-photo-34583386.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="French onion soup topped with cheese in a black bowl" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+  </div>
+</section>
+
+<section class="band dark2">
+  <div class="wrap"><p class="quote">‘Simple things done very well’...</p></div>
+</section>
+
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">La carte</span>
+      <h2>Simple, French food</h2>
+      <p>All menus are subject to change and seasonality.</p>
+    </div>
+    <div class="tabs center" role="tablist" data-tabs>
+<button class="tab" role="tab" id="hx-0-tab" aria-controls="hx-0" aria-selected="true" tabindex="0">Déjeuner</button>
+<button class="tab" role="tab" id="hx-1-tab" aria-controls="hx-1" aria-selected="false" tabindex="-1">Dîner</button>
+<button class="tab" role="tab" id="hx-2-tab" aria-controls="hx-2" aria-selected="false" tabindex="-1">Desserts</button>
+</div>
+<div class="panel" role="tabpanel" id="hx-0" aria-labelledby="hx-0-tab">
+<div class="menu-grid">
+<div class="dish">
+<div class="dish-top">
+<h3>Oeuf Mayo | Oignons Frits</h3>
+<span class="price">£2.50</span>
+</div>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Celeri Remoulade</h3>
+<span class="price">£7</span>
+</div>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Croque Monsieur</h3>
+<span class="price">£10</span>
+</div>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Croque Madame</h3>
+<span class="price">£12</span>
+</div>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Soupe a L&#x27;Oignon | Toast Gratiné</h3>
+<span class="price">£12</span>
+</div>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Pate de Maquereau Fumé</h3>
+<span class="price">£12</span>
+</div>
+<p>Pain grillé, cornichons</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Tartine Chèvre Frais | Poivrons</h3>
+<span class="price">£14</span>
+</div>
+<p>Radis, concombre</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Salade D&#x27;Asperges | Serrano</h3>
+<span class="price">£18</span>
+</div>
+<p>Oeuf molet</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Casserole de Poulet</h3>
+<span class="price">£30</span>
+</div>
+<p>Pommes de terre nouvelles, tomates séchées, cœur d'artichaut, câpres</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Bavette | Frites Maison</h3>
+<span class="price">£30</span>
+</div>
+<p>Echalotes ou sauce verte</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Entrecôte | Frites Maison</h3>
+<span class="price">£38</span>
+</div>
+</div>
+</div>
+</div>
+<div class="panel" role="tabpanel" id="hx-1" aria-labelledby="hx-1-tab" hidden>
+<div class="menu-grid">
+<div class="dish">
+<div class="dish-top">
+<h3>Soupe a L&#x27;Oignon | Toast Gratiné</h3>
+<span class="price">£12</span>
+</div>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Asperges | Sauce Mousseline</h3>
+<span class="price">£14</span>
+</div>
+<p>Craquant de serrano</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Brochette de Crevettes au Pastis</h3>
+<span class="price">£16</span>
+</div>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Steak Frites</h3>
+</div>
+<p>Bavette £30 · Entrecôte £38 · Filet £54</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Casserole de Poulet</h3>
+<span class="price">£30</span>
+</div>
+<p>Pommes de terre nouvelles, tomates séchées, cœur d'artichaut, câpres</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Filet de Bar</h3>
+<span class="price">£36</span>
+</div>
+<p>Pommes de terre grenaille, sauce beurre blanc, salicorne</p>
+</div>
+</div>
+</div>
+<div class="panel" role="tabpanel" id="hx-2" aria-labelledby="hx-2-tab" hidden>
+<div class="menu-grid">
+<div class="dish">
+<div class="dish-top">
+<h3>Crème Brûlée</h3>
+<span class="price">£10</span>
+</div>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Mousse au Chocolat</h3>
+<span class="price">£9</span>
+</div>
+<p>Contains raw egg</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Panna Cotta Vanille | Purée de Fruits</h3>
+<span class="price">£9</span>
+</div>
+<p>Contains gelatine</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Assiette de Fromages</h3>
+<span class="price">£15</span>
+</div>
+</div>
+</div>
+</div>
+    <p class="menu-note" style="text-align:center">*Ask your server for allergen advice.</p>
+  </div>
+</section>
+
+<section class="section dark2" id="bookings">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Bookings</span>
+      <h2>By phone, email or social media</h2>
+      <p>Bookings welcomed by phone, email or social media direct messages.</p>
+      <p>Please note, we are a two-person team and try our best to answer our phone during service, but it is not always possible. Emails will be answered as swiftly as possible, but outside of service hours.</p>
+      <p>Please also note, due to our very small set up, we only accept bookings up to a maximum of 6 guests.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="tel:01603926886">Call 01603 926886</a>
+        <a class="btn btn-outline" href="mailto:info@hexagonebistrofrancais.com">Email us</a>
+      </div>
+    </div>
+    <div class="duo">
+      <figure class="photo"><img src="https://images.pexels.com/photos/19606038/pexels-photo-19606038.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Steak in a rich sauce with potatoes and vegetables" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+      <figure class="photo"><img src="https://images.pexels.com/photos/33967668/pexels-photo-33967668.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Grilled steak with fries and mixed vegetables" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="visit">
+  <div class="wrap visit-grid">
+    <div class="card">
+      <h3>Horaire d'Ouverture</h3>
+      <ul class="hours">
+<li>
+<span>Lundi (Monday)</span>
+<span>Fermé</span>
+</li>
+<li>
+<span>Mardi – Jeudi (Tuesday – Thursday)</span>
+<span>12 – 2</span>
+</li>
+<li>
+<span>Vendredi – Samedi (Friday – Saturday)</span>
+<span>12 – 2 and 6 – 9</span>
+</li>
+<li>
+<span>Dimanche (Sunday)</span>
+<span>Fermé</span>
+</li>
+</ul>
+    </div>
+    <div class="card">
+      <h3>Find us</h3>
+      <ul class="contact-list">
+        <li>L'Hexagone Bistro Français<br>22 Lower Goat Lane<br>Norwich, Norfolk NR2 1EL</li>
+        <li><a href="tel:01603926886">01603 926886</a></li>
+        <li><a href="mailto:info@hexagonebistrofrancais.com">info@hexagonebistrofrancais.com</a></li>
+      </ul>
+      <a class="btn btn-outline" href="https://lhexagone.vouchable.co.uk/" target="_blank" rel="noopener">Purchase a voucher</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+<div class="foot-brand">L'Hexagone Bistro Français</div>
+<div class="foot-meta">22 Lower Goat Lane, Norwich NR2 1EL · 01603 926886</div>
+</div>
+    <div class="socials">
+<a href="https://www.facebook.com/hexagonebistrofrancais/" target="_blank" rel="noopener" aria-label="L&#x27;Hexagone Bistro Français on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+<a href="https://www.instagram.com/lhexa_gone/" target="_blank" rel="noopener" aria-label="L&#x27;Hexagone Bistro Français on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+</div>
+  </div>
+  <div class="wrap foot-bottom">
+<span>L'Hexagone Bistro Français, Norwich</span>
+<span>Private design concept by Apex Agentics — not an official site</span>
+</div>
+</footer>
+<script>
+
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
+      });
+    });
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+
+</script>
 </body>
 </html>
