@@ -194,8 +194,8 @@ main a:not(.btn), footer a:not(.btn){display:inline-flex;align-items:center;min-
 .blue .offer h2{color:#215e8f}
 .blue .btn-light{background:#f5f3ed;color:#215e8f}
 .btn-light{color:#111111}
-.offers2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-@media (max-width:760px){.offers2{grid-template-columns:1fr}}
+.offers2{display:grid;grid-template-columns:minmax(0,560px);justify-content:center;gap:20px}
+.offers2 .offer-card{text-align:center}
 .offer-card{background:#fff;border:1px solid #dcd8cc;border-radius:18px;padding:30px}
 .offer-card .big{font-family:var(--serif);font-size:2.4rem;color:#215e8f;line-height:1.1;margin:6px 0 10px}
 .roots-photo{aspect-ratio:3/4;max-height:640px;border-radius:220px 220px 18px 18px}
@@ -258,11 +258,6 @@ main a:not(.btn), footer a:not(.btn){display:inline-flex;align-items:center;min-
         <span class="eyebrow">Midweek only · 12pm to 3:30pm</span>
         <div class="big">3 Mezedakia for £18.95</div>
         <p>Smaller plates for sharing. Enjoy 3 mezedakia for £18.95 midweek, 12pm to 3:30pm.</p>
-      </div>
-      <div class="offer-card">
-        <span class="eyebrow">Midweek set menu</span>
-        <div class="big">2 courses £26.95 · 3 courses £29.95</div>
-        <p>Our midweek set menu, two courses or three.</p>
       </div>
     </div>
   </div>
