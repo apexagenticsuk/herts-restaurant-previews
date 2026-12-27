@@ -1,281 +1,446 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="The Magic Mushroom Restaurant at Barleylands, Billericay: contemporary British dining, afternoon tea and private dining. Book online.">
   <title>The Magic Mushroom Restaurant — Contemporary British Dining in Billericay</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%231a2024%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27%27Great%20Vibes%27%2Ccursive%27%20font-size%3D%2734%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%237ebec5%27%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --charcoal: #141A1D;
-      --slate: #1F282C;
-      --linen: #F8F7F4;
-      --paper: #FFFFFF;
-      --gold: #C5A467;
-      --gold-dark: #9B7B3E;
-      --sage: #3B4C44;
-      --muted: #5A6266;
-      --line: #E3E0D8;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: 'Source Sans 3', system-ui, sans-serif;
-      background: var(--linen);
-      color: var(--charcoal);
-      line-height: 1.65;
-      padding-bottom: 72px;
-      overflow-x: hidden;
-    }
-    .concept-bar {
-      background: #0D1113;
-      color: #C7CFD2;
-      font-size: 0.78rem;
-      text-align: center;
-      padding: 8px 16px;
-    }
-    .concept-bar strong { color: var(--gold); }
-    header {
-      position: sticky; top: 0; z-index: 40;
-      background: rgba(20, 26, 29, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid rgba(197, 164, 103, 0.25);
-    }
-    .nav-wrap {
-      max-width: 1140px; margin: 0 auto; padding: 14px 20px;
-      display: flex; align-items: center; justify-content: space-between; gap: 16px;
-    }
-    .brand { text-decoration: none; color: #FFF; }
-    .brand-main { font-family: 'Cinzel', serif; font-size: 1.15rem; font-weight: 600; letter-spacing: 0.08em; display: block; line-height: 1.15; }
-    .brand-sub { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--gold); }
-    nav { display: none; gap: 26px; }
-    nav a { text-decoration: none; color: #E4E8EA; font-size: 0.9rem; font-weight: 500; }
-    nav a:hover { color: var(--gold); }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 12px 22px; border-radius: 4px; font-weight: 600; font-size: 0.9rem;
-      text-decoration: none; border: 1.5px solid transparent; cursor: pointer;
-    }
-    .btn-gold { background: var(--gold); color: var(--charcoal); }
-    .btn-gold:hover { background: #D4B77E; }
-    .btn-light { border-color: rgba(255,255,255,0.45); color: #FFF; background: transparent; }
 
-    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
-    .hero {
-      position: relative;
-      background: var(--charcoal);
-      color: #FFF;
-      overflow: hidden;
-    }
-    .hero-img {
-      position: absolute; inset: 0; width: 100%; height: 100%;
-      object-fit: cover; opacity: 0.36;
-    }
-    .hero-inner {
-      position: relative; z-index: 2;
-      max-width: 1140px; margin: 0 auto;
-      padding: 68px 20px 76px;
-    }
-    .badge {
-      display: inline-flex; align-items: center; gap: 6px;
-      border: 1px solid rgba(197, 164, 103, 0.55);
-      color: var(--gold); padding: 6px 14px; border-radius: 999px;
-      font-size: 0.8rem; font-weight: 600; margin-bottom: 18px;
-    }
-    h1, h2, h3 { font-family: 'Cinzel', serif; margin: 0; line-height: 1.18; }
-    h1 { font-size: clamp(2.1rem, 6.5vw, 3.6rem); max-width: 20ch; }
-    .hero-inner p { color: #D7DEE1; font-size: 1.06rem; max-width: 52ch; margin: 18px 0 28px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
-    section { padding: 56px 0; }
-    .kicker { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.18em; color: var(--gold-dark); font-weight: 700; display: block; margin-bottom: 8px; }
-    h2 { font-size: clamp(1.8rem, 4.8vw, 2.5rem); }
-    .lead { color: var(--muted); max-width: 58ch; margin: 10px 0 28px; }
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
+}
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-    .exp-grid { display: grid; gap: 20px; grid-template-columns: 1fr; }
-    .exp-card {
-      background: var(--paper); border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
-    }
-    .exp-card img { width: 100%; height: 210px; object-fit: cover; display: block; }
-    .exp-card div { padding: 22px; }
-    .exp-card h3 { font-size: 1.25rem; margin-bottom: 8px; }
-    .exp-card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
 
-    .menu-wrap {
-      background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 30px 22px;
-    }
-    .menu-grid { display: grid; gap: 18px; grid-template-columns: 1fr; margin-top: 22px; }
-    .dish {
-      display: flex; justify-content: space-between; align-items: baseline; gap: 14px;
-      padding-bottom: 14px; border-bottom: 1px solid var(--line);
-    }
-    .dish h3 { font-family: 'Source Sans 3', sans-serif; font-size: 1.05rem; font-weight: 600; }
-    .dish span { font-weight: 700; color: var(--gold-dark); white-space: nowrap; }
 
-    .book-grid { display: grid; gap: 24px; grid-template-columns: 1fr; }
-    .card { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 26px 22px; }
-    .policy {
-      background: #F4F1E8; border-left: 3px solid var(--gold-dark);
-      padding: 12px 14px; font-size: 0.88rem; color: #4A4335; margin: 14px 0 0;
-    }
-    .field { margin-bottom: 12px; }
-    label { display: block; font-size: 0.82rem; font-weight: 600; margin-bottom: 4px; }
-    input, select { width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--linen); font-family: inherit; }
-    .confirm { display: none; margin-top: 12px; padding: 12px; border-radius: 6px; background: #E9F2EC; color: #1F3C29; font-size: 0.88rem; }
-    .socials { display: flex; gap: 10px; margin-top: 16px; }
-    .socials a {
-      width: 38px; height: 38px; border-radius: 50%; background: var(--charcoal); color: var(--gold);
-      display: grid; place-items: center; text-decoration: none;
-    }
 
-    footer { background: var(--charcoal); color: #A9B3B8; padding: 36px 0; font-size: 0.85rem; }
-    .mobile-bar {
-      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
-      background: var(--charcoal); border-top: 1px solid rgba(197,164,103,0.3);
-      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
-    }
-    .mobile-bar .btn { padding: 11px 12px; font-size: 0.88rem; }
 
-    @media (min-width: 768px) {
-      body { padding-bottom: 0; }
-      nav { display: flex; }
-      .exp-grid { grid-template-columns: repeat(2, 1fr); }
-      .menu-grid { grid-template-columns: repeat(2, 1fr); column-gap: 36px; }
-      .book-grid { grid-template-columns: 1fr 1fr; }
-      .mobile-bar { display: none; }
-    }
+main a:not(.btn), footer a:not(.btn){display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.socials a{display:inline-flex}
+.menu-links{justify-content:center}
+.gallery3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.gallery3 figure{margin:0;position:relative;aspect-ratio:4/3}
+.gallery3 figcaption{position:absolute;left:12px;bottom:12px;background:var(--cap-bg,#fff);color:var(--cap-fg,#1b1b1b);font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:4px}
+@media (max-width:760px){.gallery3{grid-template-columns:1fr;gap:14px}.gallery3 figure{aspect-ratio:16/10}}
+.hero-split{padding:56px 0 64px}
+.hero-split .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-split .hero-photo{aspect-ratio:4/3;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+@media (max-width:860px){.hero-split{padding:32px 0 44px}.hero-split .hero-grid{grid-template-columns:1fr;gap:26px}}
+.hero-full{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-full .hero-shade{position:absolute;inset:0;z-index:-1}
+.hero-full .hero-in{padding:110px 0 96px}
+.hero-full h1{max-width:780px}
+.hero-full p{max-width:580px;font-size:1.14rem}
+@media (max-width:760px){.hero-full .hero-in{padding:64px 0 56px}}
+.features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.feature{padding:24px;border-radius:var(--card-radius,16px);background:var(--feature-bg,var(--surface,#fff));border:1px solid var(--feature-line,var(--line))}
+.feature h3{margin-bottom:6px}
+.feature p{margin:0;color:var(--muted);font-size:.96rem}
+@media (max-width:900px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.features{grid-template-columns:1fr}}
+.band{padding:56px 0}
+.offer{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:32px 36px;border-radius:var(--card-radius,16px)}
+.offer h2{margin:0 0 6px}
+.offer p{margin:0}
+.offer-big{font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1}
+@media (max-width:760px){.offer{grid-template-columns:1fr;gap:14px;padding:26px 22px}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duo .photo{aspect-ratio:4/3}
+@media (max-width:760px){.duo{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--chip-line,var(--line));border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.timeline li{padding:24px;border-top:4px solid var(--accent);background:var(--surface,#fff);border-radius:0 0 12px 12px}
+.timeline .yr{font-family:var(--serif);font-size:1.8rem;font-weight:700;color:var(--accent)}
+@media (max-width:760px){.timeline{grid-template-columns:1fr}}
+.price-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.price-card{padding:30px 26px;border-radius:var(--card-radius,16px);text-align:center}
+.price-card .amt{font-family:var(--serif);font-size:2.8rem;font-weight:700;line-height:1;margin:8px 0}
+@media (max-width:760px){.price-cards{grid-template-columns:1fr}}
+.announce{text-align:center;font-weight:700;padding:9px 14px;font-size:.92rem}
+
+
+
+
+:root{--bg:#ffffff;--ink:#1f262a;--muted:#4a555b;--accent:#2f6f78;--line:#d9e8ea;--header-bg:#1a2024;--nav-fg:#ffffff;
+--brand:#ffffff;--brand-sub:#7ebec5;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Source Sans 3',Arial,sans-serif;--hw:500;
+--btn-bg:#1a2024;--btn-fg:#ffffff;--btn-hover:#2f3a40;--btn-radius:0px;--surface:#eef6f7;--footer-bg:#1a2024;--footer-fg:#ffffff;--footer-muted:#cfe3e5;
+--concept-bg:#7ebec5;--concept-fg:#14282b;--img-radius:0px;--outline:#1a2024;--focus:#2f6f78;--price:#2f6f78;--card-radius:0px}
+.brand-name{font-family:'Great Vibes',cursive;font-weight:400;font-size:2.1rem;color:#ffffff}
+@media (max-width:960px){.brand-name{font-size:1.45rem}}
+.script{font-family:'Great Vibes',cursive;font-weight:400;color:#2f6f78}
+.hero-mm{padding:64px 0 72px;background:#ffffff}
+.hero-mm .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:52px;align-items:center}
+.hero-mm h1{font-size:clamp(2.8rem,6vw,4.6rem)}
+.hero-mm h1 .script{display:block;font-size:1.25em;line-height:1}
+.hero-mm .photo{aspect-ratio:4/3;border:10px solid #eef6f7}
+@media (max-width:860px){.hero-mm{padding:32px 0 44px}.hero-mm .grid{grid-template-columns:1fr;gap:26px}}
+.teal{background:#7ebec5;color:#14282b}
+.teal .eyebrow,.teal .muted,.teal p{color:#14282b}
+.teal .card{background:#ffffff;border-color:#b9dadd}
+.teal h2,.teal h3{color:#14282b}
+.features3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media (max-width:760px){.features3{grid-template-columns:1fr}}
+.notice{border:1px solid #b9dadd;background:#eef6f7;padding:22px 24px;margin-top:26px}
+.notice p:last-child{margin:0}
+.mm-duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}.mm-duo .photo{aspect-ratio:4/5}
+
   </style>
 </head>
-<body>
-  <div class="concept-bar">Private design concept by <strong>Apex Agentics</strong> — not an official site</div>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
 
-  <header>
-    <div class="nav-wrap">
-      <a class="brand" href="#top">
-        <span class="brand-main">THE MAGIC MUSHROOM</span>
-        <span class="brand-sub">Barleylands · Billericay</span>
-      </a>
-      <nav aria-label="Primary">
-        <a href="#experiences">Dining &amp; Events</a>
-        <a href="#menu">À La Carte</a>
-        <a href="#book">Reservations</a>
-      </nav>
-      <a class="btn btn-gold" style="padding:9px 18px;font-size:0.84rem;" href="#book">Book Now</a>
-    </div>
-  </header>
-
-  <main id="top">
-    <div class="hero">
-      <img class="hero-img" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80" alt="Contemporary British fine dining dish" loading="eager" />
-      <div class="hero-inner">
-        <span class="badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.6 Rated in Billericay · 224 Reviews</span>
-        <h1>Contemporary British dining in the Essex countryside.</h1>
-        <p>Seasonal à la carte plates, traditional afternoon tea and an elegant private dining room for weddings, wakes and special occasions on Barleylands Road.</p>
-        <div class="hero-actions">
-          <a class="btn btn-gold" href="#book"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book a Table</a>
-          <a class="btn btn-light" href="tel:01268289963"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01268 289963</a>
-        </div>
-      </div>
-    </div>
-
-    <section id="experiences">
-      <div class="container">
-        <span class="kicker">Hospitality at Barleylands</span>
-        <h2>Dining, Afternoon Tea &amp; Private Occasions</h2>
-        <p class="lead">Everything you need at a glance — no long walls of text to scroll through before finding a table.</p>
-        <div class="exp-grid">
-          <div class="exp-card">
-            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=80" alt="Fine dining table setting" loading="lazy" />
-            <div>
-              <h3>À La Carte &amp; Seasonal Menus</h3>
-              <p>Enjoy modern British cooking Wednesday to Sunday, alongside festive Christmas and New Year's Eve celebrations.</p>
-            </div>
-          </div>
-          <div class="exp-card">
-            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=1200&q=80" alt="Afternoon tea and patisserie" loading="lazy" />
-            <div>
-              <h3>Afternoon Tea &amp; Private Dining</h3>
-              <p>Dedicated private dining space for weddings, wakes, family milestones and afternoon tea gatherings in Essex.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="menu" style="padding-top:0;">
-      <div class="container">
-        <div class="menu-wrap">
-          <span class="kicker">Restaurant À La Carte</span>
-          <h2>Selected Dishes</h2>
-          <p class="lead" style="margin-bottom:0;">Current verified highlights from our Restaurant À La Carte menu, clearly priced in pounds.</p>
-          <div class="menu-grid">
-            <div class="dish"><h3>Burrata, Roast Squash, Pumpkin Jam</h3><span>£10.00</span></div>
-            <div class="dish"><h3>Korean Fried Chicken, Garlic Buttermilk, Kimchi Slaw</h3><span>£12.00</span></div>
-            <div class="dish"><h3>Prawn Cocktail, King Prawn, Avocado</h3><span>£14.50</span></div>
-            <div class="dish"><h3>Baked Scallops, Café de Paris Butter, Pickled Samphire</h3><span>£18.00</span></div>
-            <div class="dish"><h3>Caesar Risotto, Parmesan Crisp, Truffle Oil</h3><span>£22.00</span></div>
-            <div class="dish"><h3>Sticky Toffee Pudding, Caramel Sauce</h3><span>£9.00</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="book" style="padding-top:0;">
-      <div class="container">
-        <div class="book-grid">
-          <div class="card">
-            <span class="kicker">Opening Hours &amp; Location</span>
-            <h2>Visit Us</h2>
-            <p style="margin:12px 0 8px;"><strong>Address:</strong> Barleylands Road, Billericay, Essex, CM11 2UD</p>
-            <p style="margin:0 0 8px;"><strong>Restaurant Hours:</strong><br />Wednesday – Saturday: 12:00pm – 12:00am<br />Sunday: 12:00pm – 7:00pm</p>
-            <p style="margin:0 0 8px;"><strong>Telephone:</strong> <a href="tel:01268289963" style="color:var(--gold-dark);font-weight:700;text-decoration:none;">01268 289963</a></p>
-            <div class="policy">
-              <strong>Booking notice:</strong> Please note our deposit policy — deposits are non-refundable if cancelled less than 24 hours before your booking.
-            </div>
-            <div class="socials" aria-label="Social media">
-              <a href="https://www.facebook.com/themagicmushroomrestaurant" target="_blank" rel="noopener" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94z"/></svg></a>
-              <a href="https://www.instagram.com/themagicmushroomrestaurant/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23a3.7 3.7 0 0 1-.9 1.38 3.7 3.7 0 0 1-1.38.9c-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.43-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.86 5.86 0 0 0-2.13 1.38A5.86 5.86 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.8.72 1.47 1.38 2.13a5.86 5.86 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.86 5.86 0 0 0 2.13-1.38 5.86 5.86 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.86 5.86 0 0 0-1.38-2.13A5.86 5.86 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zm0 10.16A4 4 0 1 1 16 12a4 4 0 0 1-4 4zm6.41-11.85a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44z"/></svg></a>
-              <a href="https://twitter.com/MMRestaurant" target="_blank" rel="noopener" aria-label="X"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
-            </div>
-          </div>
-
-          <div class="card">
-            <span class="kicker">Reservations</span>
-            <h2>Book a Table</h2>
-            <form id="mmForm" style="margin-top:14px;">
-              <div class="field"><label for="mmd">Date</label><input id="mmd" type="date" required /></div>
-              <div class="field"><label for="mmt">Time</label><select id="mmt"><option>12:30 (Lunch)</option><option>14:30 (Afternoon Tea)</option><option selected>19:00 (Dinner)</option><option>20:00 (Dinner)</option></select></div>
-              <div class="field"><label for="mmg">Party Size</label><select id="mmg"><option>2 Guests</option><option>4 Guests</option><option>6 Guests</option><option>Private Dining Enquiry</option></select></div>
-              <div class="field"><label for="mmn">Name</label><input id="mmn" type="text" placeholder="Your name" required /></div>
-              <button type="submit" class="btn btn-gold" style="width:100%;">Request Reservation</button>
-              <div class="confirm" id="mmConf">Demo preview: on the live site this connects directly to The Magic Mushroom's reservation desk.</div>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">
-      <p style="margin:0;">© 2026 The Magic Mushroom Restaurant · Barleylands Road, Billericay, CM11 2UD · Registered in England &amp; Wales no. 04431132 · Private design concept by Apex Agentics (not an official site).</p>
-    </div>
-  </footer>
-
-  <div class="mobile-bar">
-    <a class="btn btn-light" href="tel:01268289963"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
-    <a class="btn btn-gold" href="#book"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book Now</a>
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top">
+<span class="brand-name">The Magic Mushroom</span>
+<span class="brand-sub">Barleylands · Billericay</span>
+</a>
+    <nav class="nav-links" aria-label="Main">
+<a href="#dining">Dining</a>
+<a href="#menu">À La Carte</a>
+<a href="#private">Private Dining</a>
+<a href="#visit">Visit</a>
+</nav>
+    <a class="btn btn-primary btn-book" href="https://magicmushroomrestaurant.co.uk/reservation" target="_blank" rel="noopener">Book Now</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile">
+<a href="#dining">Dining</a>
+<a href="#menu">À La Carte</a>
+<a href="#private">Private Dining</a>
+<a href="#visit">Visit</a>
+<a class="btn btn-primary" href="https://magicmushroomrestaurant.co.uk/reservation" target="_blank" rel="noopener">Book Now</a>
+</nav>
+</header>
+<main>
 
-  <script>
-    document.getElementById('mmForm').addEventListener('submit', e => {
-      e.preventDefault();
-      document.getElementById('mmConf').style.display = 'block';
+<section class="hero-mm">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Contemporary British · Billericay</span>
+      <h1><span class="script">The Magic Mushroom</span>Restaurant</h1>
+      <p class="lead">Freshly cooked food from contemporary menus with a traditional influence, for lunch, dinner and afternoon tea at Barleylands.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://magicmushroomrestaurant.co.uk/reservation" target="_blank" rel="noopener">Book Now</a>
+        <a class="btn btn-outline" href="tel:01268289963">01268 289963</a>
+      </div>
+    </div>
+    <figure class="photo"><img src="https://images.pexels.com/photos/36246375/pexels-photo-36246375.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Afternoon tea stand with cakes and pastries" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+  </div>
+</section>
+
+<section class="section teal" id="dining">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Lunch, dinner &amp; afternoon tea</span>
+      <h2>Dining at Barleylands</h2>
+      <p>The restaurant is open for diners Wednesday to Sunday.</p>
+    </div>
+    <div class="features3">
+      <div class="card"><h3>À la carte</h3><p>Contemporary menus with a traditional influence, for lunch and dinner.</p></div>
+      <div class="card"><h3>Afternoon tea</h3><p>Available to dine in and for collection, Wednesday to Saturday.</p></div>
+      <div class="card"><h3>Collection menu</h3><p>Our collection menu is available Wednesday to Sunday.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Restaurant à la carte</span>
+      <h2>Starters</h2>
+      <p>Vegan, gluten-free, dairy-free and other dietary requirements available on request.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="dish">
+<div class="dish-top">
+<h3>Baked Scallops</h3>
+<span class="price">£18</span>
+</div>
+<p>Café de Paris butter, pickled samphire, sourdough croutons</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Burrata</h3>
+<span class="price">£10</span>
+</div>
+<p>Roast squash, pumpkin jam, hazelnut dressing, chicory</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Prawn Cocktail</h3>
+<span class="price">£14.50</span>
+</div>
+<p>King prawn, avocado, tomato pearls, oatmeal bread</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Korean Fried Chicken</h3>
+<span class="price">£12</span>
+</div>
+<p>Garlic buttermilk, kimchi slaw, coriander</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Shallot Tarte Tatin</h3>
+<span class="price">£12.50</span>
+</div>
+<p>Whipped ricotta, pickled walnut, land cress</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Braised Beef</h3>
+<span class="price">£14</span>
+</div>
+<p>Hashed brown, shallot, horseradish cream, watercress salad</p>
+</div>
+    </div>
+    <div class="menu-links" style="justify-content:flex-start">
+      <a class="btn btn-outline" href="https://magicmushroomrestaurant.co.uk/menus/restaurant-a-la-carte-menu/" target="_blank" rel="noopener">See the à la carte menu</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:#eef6f7" id="private">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Weddings, wakes &amp; special occasions</span>
+      <h2>Private dining room</h2>
+      <p>Our private dining room is open Wednesday to Sunday for weddings, wakes and special occasions. On Monday and Tuesday a minimum spend applies.</p>
+      <p>The restaurant also hosts Christmas and New Year's Eve celebrations.</p>
+      <div class="notice">
+        <p><strong>Booking notes.</strong> For parties of 6 or more, a £10 deposit per person is required, and parties larger than 5 should call the restaurant on <a href="tel:01268289963">01268 289963</a>. For afternoon tea bookings of 6 or more, please call the restaurant. All afternoon teas must be paid in full on booking.</p>
+      </div>
+    </div>
+    <figure class="photo" style="aspect-ratio:4/3"><img src="https://images.pexels.com/photos/30875354/pexels-photo-30875354.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Afternoon tea stand with sandwiches and pastries beside white flowers" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="wrap split">
+    <div class="mm-duo">
+      <figure class="photo"><img src="https://images.pexels.com/photos/38347543/pexels-photo-38347543.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Elegant afternoon tea setting with sandwiches, pastries and tea" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+      <figure class="photo"><img src="https://images.pexels.com/photos/30469700/pexels-photo-30469700.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Gourmet plated fine dining dishes on a dark table" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+    </div>
+    <div>
+      <span class="eyebrow">Good to know</span>
+      <h2>Families and dogs</h2>
+      <p>Children under 8 years are welcome to dine in the restaurant for lunch, and between 5.00pm and 7.00pm for dinner. Highchairs are available.</p>
+      <p>We do not allow dogs in the restaurant, apart from guide dogs.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section teal" id="visit">
+  <div class="wrap visit-grid">
+    <div class="card">
+      <h3>Opening times</h3>
+      <ul class="hours">
+<li>
+<span>Wednesday – Saturday</span>
+<span>12.00pm – 12.00am</span>
+</li>
+<li>
+<span>Sunday</span>
+<span>12.00pm – 7.00pm</span>
+</li>
+</ul>
+      <h3 style="margin-top:22px">Collection times</h3>
+      <ul class="hours">
+<li>
+<span>Wednesday – Saturday</span>
+<span>12.00pm – 9.00pm</span>
+</li>
+<li>
+<span>Sunday</span>
+<span>12.00pm – 7.00pm</span>
+</li>
+</ul>
+    </div>
+    <div class="card">
+      <h3>Find us</h3>
+      <ul class="contact-list">
+        <li>The Magic Mushroom Restaurant<br>Barleylands Road<br>Billericay, Essex CM11 2UD</li>
+        <li><a href="tel:01268289963">01268 289963</a></li>
+        <li><a href="mailto:info@magicmushroomrestaurant.co.uk">info@magicmushroomrestaurant.co.uk</a></li>
+      </ul>
+      <a class="btn btn-primary" href="https://magicmushroomrestaurant.co.uk/reservation" target="_blank" rel="noopener">Book Now</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+<div class="foot-brand"><span style="font-family:'Great Vibes',cursive;font-weight:400;font-size:2.2rem">The Magic Mushroom</span></div>
+<div class="foot-meta">Barleylands Road, Billericay CM11 2UD · 01268 289963</div>
+</div>
+    <div class="socials">
+<a href="https://www.facebook.com/themagicmushroomrestaurant" target="_blank" rel="noopener" aria-label="The Magic Mushroom Restaurant on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+<a href="https://www.instagram.com/themagicmushroomrestaurant/" target="_blank" rel="noopener" aria-label="The Magic Mushroom Restaurant on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+<a href="https://twitter.com/MMRestaurant" target="_blank" rel="noopener" aria-label="The Magic Mushroom Restaurant on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 3h3.1l-6.8 7.8L21.9 21h-6.3l-4.9-6.4L5.1 21H2l7.3-8.3L2.1 3h6.4l4.4 5.9L17.6 3zm-1.1 16.2h1.7L7.6 4.7H5.8l10.7 14.5z"/></svg></a>
+<a href="https://www.tripadvisor.co.uk/Restaurant_Review-g1022655-d1023476-Reviews-Magic_Mushroom-Billericay_Essex_England.html" target="_blank" rel="noopener" aria-label="The Magic Mushroom Restaurant on TripAdvisor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="6.8" cy="13" r="3.6"/><circle cx="17.2" cy="13" r="3.6"/><circle cx="6.8" cy="13" r="1.1" fill="currentColor"/><circle cx="17.2" cy="13" r="1.1" fill="currentColor"/><path d="M3 9.5c2.4-2.6 5.6-3.6 9-3.6s6.6 1 9 3.6M10.4 13a1.6 1.6 0 0 1 3.2 0M12 16.6l-1.4 2.2h2.8z"/></svg></a>
+</div>
+  </div>
+  <div class="wrap foot-bottom">
+<span>The Magic Mushroom Restaurant, Billericay</span>
+<span>Private design concept by Apex Agentics — not an official site</span>
+</div>
+</footer>
+<script>
+
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
+      });
     });
-  </script>
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+
+</script>
 </body>
 </html>
