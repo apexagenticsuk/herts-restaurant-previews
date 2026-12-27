@@ -1,120 +1,435 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Private design concept for Merchant Spice, Braintree.">
-<title>Merchant Spice — Indian restaurant &amp; takeaway, Braintree</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Merchant Spice, an award winning Indian restaurant and takeaway at 9 Fairfield Road, Braintree. Reserve a table or order online.">
+  <title>Merchant Spice — Indian restaurant &amp; takeaway, Braintree</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%231d4a33%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2734%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23e3c27a%27%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+
+
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;overflow-x:hidden;padding-bottom:84px}
-img{max-width:100%;height:auto;display:block}
-a{overflow-wrap:anywhere}
-h1,h2,h3,p,li,dd,dt,address{overflow-wrap:break-word}
-address{font-style:normal}
-ul{margin:0;padding:0;list-style:none}
-.concept-bar{font-size:.74rem;letter-spacing:.03em;text-align:center;padding:7px 12px;line-height:1.35}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
 .socials{display:flex;gap:10px;flex-wrap:wrap}
-.soc{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;text-decoration:none;flex:none}
-.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:90;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
-.mobile-bar a{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 10px;font-weight:700;text-decoration:none;font-size:.95rem;min-width:0}
-@media (min-width:900px){.mobile-bar{display:none}body{padding-bottom:0}}
-
-
-:root{--saffron:#f2a93b;--saff2:#ffd98a;--teal:#0f4c4c;--teal2:#0a3636;--chilli:#c8402a;--cream:#fff8ea;--ink:#1d2422}
-body{background:var(--cream);color:var(--ink);font-family:'Mukta',system-ui,sans-serif;line-height:1.65}
-.concept-bar{background:var(--teal2);color:#f3dfb6}
-h1,h2,h3,.brand{font-family:'Rozha One',serif;font-weight:400}
-.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
-.top{background:var(--teal);color:var(--cream)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
-.brand{font-size:1.7rem;color:var(--saffron)}
-.top .r{display:flex;align-items:center;gap:14px}
-.top .r a.t{color:var(--cream);text-decoration:none;font-weight:700}
-.soc{border:1px solid rgba(255,255,255,.35);border-radius:50%;color:var(--cream)}
-.hero{background:var(--saffron);position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(15,76,76,.18) 2px,transparent 2.5px);background-size:26px 26px}
-.hgrid{position:relative;display:grid;gap:26px;padding-top:40px;padding-bottom:44px;align-items:center}
-.tag{display:inline-block;background:var(--chilli);color:#fff;padding:5px 14px;border-radius:4px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}
-h1{font-size:clamp(2.8rem,11vw,5.4rem);line-height:.98;margin:14px 0 14px;color:var(--teal2)}
-h1 span{color:var(--cream);-webkit-text-stroke:1.5px var(--teal2)}
-.hero p{font-size:1.15rem;max-width:40ch;color:var(--teal2)}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
-.btn{padding:12px 24px;text-decoration:none;font-weight:700;border-radius:4px}
-.b1{background:var(--teal);color:#fff}.b2{background:var(--cream);color:var(--teal)}
-.hero figure{margin:0;position:relative}
-.hero img{width:100%;height:300px;object-fit:cover;border-radius:50% 50% 18px 18px;border:8px solid var(--cream)}
-section{padding:58px 0}
-.hd{text-align:center;margin-bottom:28px}
-.hd h2{font-size:clamp(2rem,6.5vw,3.2rem);margin:0;color:var(--teal)}
-.hd p{margin:6px 0 0;color:#4c5653}
-.biry{display:grid;gap:16px}
-.bcard{background:#fff;border-radius:14px;overflow:hidden;border-top:6px solid var(--chilli);padding:22px 20px;text-align:center;box-shadow:0 8px 20px rgba(15,76,76,.08)}
-.bcard:nth-child(2){border-color:var(--saffron)}.bcard:nth-child(3){border-color:var(--teal)}
-.bcard .n{font-size:.75rem;letter-spacing:.2em;color:var(--chilli);font-weight:700}
-.bcard h3{font-size:1.6rem;margin:4px 0 0;color:var(--teal2)}
-.bcard small{color:#5b6562}
-.strip{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin-top:30px}
-.strip img{width:100%;height:200px;object-fit:cover;border-radius:12px}
-.info{background:var(--teal);color:var(--cream)}
-.info .hd h2{color:var(--saffron)}
-.igrid{display:grid;gap:18px}
-.ibox{background:rgba(255,255,255,.06);border:1px solid rgba(242,169,59,.4);border-radius:12px;padding:22px 20px}
-.ibox h3{margin:0 0 8px;color:var(--saffron);font-size:1.4rem}
-.ibox a{color:var(--cream)}
-footer{background:var(--teal2);color:#f3dfb6;padding:26px 20px;text-align:center}
-footer .socials{justify-content:center;margin-bottom:12px}
-.mobile-bar{background:#fff;box-shadow:0 -4px 14px rgba(0,0,0,.1)}
-.mb-call{background:var(--teal);color:#fff;border-radius:4px}.mb-book{background:var(--chilli);color:#fff;border-radius:4px}
-@media(min-width:860px){
- .hgrid{grid-template-columns:1.1fr 1fr;padding-top:64px;padding-bottom:70px}
- .hero img{height:440px}
- .biry{grid-template-columns:repeat(3,1fr)}
- .igrid{grid-template-columns:repeat(3,1fr)}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
 }
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-</style>
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
+
+
+
+
+main a:not(.btn), footer a:not(.btn){display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.socials a{display:inline-flex}
+.menu-links{justify-content:center}
+.gallery3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.gallery3 figure{margin:0;position:relative;aspect-ratio:4/3}
+.gallery3 figcaption{position:absolute;left:12px;bottom:12px;background:var(--cap-bg,#fff);color:var(--cap-fg,#1b1b1b);font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:4px}
+@media (max-width:760px){.gallery3{grid-template-columns:1fr;gap:14px}.gallery3 figure{aspect-ratio:16/10}}
+.hero-split{padding:56px 0 64px}
+.hero-split .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-split .hero-photo{aspect-ratio:4/3;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+@media (max-width:860px){.hero-split{padding:32px 0 44px}.hero-split .hero-grid{grid-template-columns:1fr;gap:26px}}
+.hero-full{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-full .hero-shade{position:absolute;inset:0;z-index:-1}
+.hero-full .hero-in{padding:110px 0 96px}
+.hero-full h1{max-width:780px}
+.hero-full p{max-width:580px;font-size:1.14rem}
+@media (max-width:760px){.hero-full .hero-in{padding:64px 0 56px}}
+.features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.feature{padding:24px;border-radius:var(--card-radius,16px);background:var(--feature-bg,var(--surface,#fff));border:1px solid var(--feature-line,var(--line))}
+.feature h3{margin-bottom:6px}
+.feature p{margin:0;color:var(--muted);font-size:.96rem}
+@media (max-width:900px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.features{grid-template-columns:1fr}}
+.band{padding:56px 0}
+.offer{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:32px 36px;border-radius:var(--card-radius,16px)}
+.offer h2{margin:0 0 6px}
+.offer p{margin:0}
+.offer-big{font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1}
+@media (max-width:760px){.offer{grid-template-columns:1fr;gap:14px;padding:26px 22px}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duo .photo{aspect-ratio:4/3}
+@media (max-width:760px){.duo{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--chip-line,var(--line));border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.timeline li{padding:24px;border-top:4px solid var(--accent);background:var(--surface,#fff);border-radius:0 0 12px 12px}
+.timeline .yr{font-family:var(--serif);font-size:1.8rem;font-weight:700;color:var(--accent)}
+@media (max-width:760px){.timeline{grid-template-columns:1fr}}
+.price-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.price-card{padding:30px 26px;border-radius:var(--card-radius,16px);text-align:center}
+.price-card .amt{font-family:var(--serif);font-size:2.8rem;font-weight:700;line-height:1;margin:8px 0}
+@media (max-width:760px){.price-cards{grid-template-columns:1fr}}
+.announce{text-align:center;font-weight:700;padding:9px 14px;font-size:.92rem}
+
+
+
+
+:root{--bg:#ffffff;--ink:#1e2420;--muted:#46504a;--line:#dfe6e0;--header-bg:#ffffff;--nav-fg:#1d4a33;
+--brand:#1d4a33;--brand-sub:#7a5a16;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Poppins',Arial,sans-serif;--hw:600;
+--btn-bg:#1d4a33;--btn-fg:#ffffff;--btn-hover:#143625;--btn-radius:999px;--surface:#f4f7f4;--footer-bg:#14301f;--footer-fg:#ffffff;--footer-muted:#d9e4dc;
+--concept-bg:#14301f;--concept-fg:#e3c27a;--img-radius:18px;--outline:#1d4a33;--focus:#1d4a33;--price:#1d4a33;--accent:#1d4a33}
+.brand-name{font-family:'Italianno',cursive;font-weight:400;font-size:2.6rem;color:#8a6516}
+.brand-sub{color:#1d4a33}
+@media (max-width:960px){.brand-name{font-size:2.3rem}}
+.site-header{border-bottom:3px solid #1d4a33}
+h1{font-size:clamp(2.6rem,6vw,4.4rem)}
+.hero-m{background:#f4f7f4;padding:56px 0 64px}
+.hero-m .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-m .photo{aspect-ratio:4/3;border-radius:220px 220px 18px 18px}
+.hero-m .script{font-family:'Italianno',cursive;font-size:2.4rem;color:#8a6516;display:block;line-height:1}
+@media (max-width:860px){.hero-m{padding:30px 0 42px}.hero-m .grid{grid-template-columns:1fr;gap:26px}}
+.green{background:#1d4a33;color:#ffffff}
+.green h2,.green h3{color:#ffffff}
+.green p,.green li,.green .menu-note{color:#e6efe9}
+.green .eyebrow{color:#e3c27a}
+.green .dish{border-bottom-color:#3c6a50}
+.green .dish p{color:#e6efe9}
+.green .price{color:#e3c27a}
+.green .tag{color:#e6efe9;border-color:#6f9a80}
+.green .btn-primary{background:#e3c27a;color:#14301f}
+.green .btn-primary:hover{background:#f0d79c}
+.green .card{background:#ffffff;color:#1e2420}
+.green .card h3{color:#1d4a33}
+.green .card p,.green .card li,.green .card .menu-note{color:#1e2420}
+.green .card .hours li span:last-child{color:#46504a}
+.sigs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sig{background:#ffffff;border-radius:18px;padding:24px;border-top:5px solid #c9a24e}
+.sig h3{color:#1d4a33}
+.sig p{margin:0;color:#46504a}
+@media (max-width:760px){.sigs{grid-template-columns:1fr}}
+.offer-m{background:#f4f7f4}
+.offer-m .offer{background:#ffffff;border:2px solid #c9a24e}
+.offer-m .offer-big{color:#1d4a33}
+
+  </style>
 </head>
-<body>
-<div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
 
-<header class="top"><div class="wrap"><div class="brand">Merchant Spice</div><div class="r"><a class="t" href="tel:+441376346300">01376 346300</a><div class="socials"><a class="soc" href="https://www.facebook.com/MerchantSpiceRestaurant" aria-label="Facebook" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5H16.6V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.1H7.6v3h2.6V21h3.3z"/></svg></a><a class="soc" href="https://www.instagram.com/merchant.spice.official/" aria-label="Instagram" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></div></div></div></header>
-<main>
-<section class="hero"><div class="wrap hgrid">
-<div><span class="tag">Indian restaurant &amp; takeaway · Braintree</span>
-<h1>Merchant <span>Spice</span></h1>
-<p>Indian cooking at 9 Fairfield Road, Braintree, with biryani as a house signature.</p>
-<div class="btns"><a class="btn b1" href="tel:+441376346300">Call to reserve</a><a class="btn b2" href="#signatures">Signature dishes</a></div></div>
-<figure><img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=1100&q=75" alt="Biryani rice dish" class="" loading="lazy" decoding="async" loading="eager"></figure>
-</div></section>
-<section id="signatures"><div class="wrap">
-<div class="hd"><h2>Signature biryanis</h2><p>Please call 01376 346300 for current prices.</p></div>
-<div class="biry">
-<div class="bcard"><div class="n">SIGNATURE</div><h3>Lamb Biryani</h3></div>
-<div class="bcard"><div class="n">SIGNATURE</div><h3>Chicken Tikka Biryani</h3></div>
-<div class="bcard"><div class="n">SIGNATURE</div><h3>King Prawn Biryani</h3></div>
-</div>
-<div class="strip"><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=75" alt="Indian spices in small bowls" class="" loading="lazy" decoding="async" ><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=75" alt="Indian curry in a bowl" class="" loading="lazy" decoding="async" ></div>
-</div></section>
-<section class="info" id="visit"><div class="wrap">
-<div class="hd"><h2>Visit us</h2></div>
-<div class="igrid">
-<div class="ibox"><h3>Address</h3><address>9 Fairfield Road,<br>Braintree CM7 3HA</address></div>
-<div class="ibox"><h3>Opening hours</h3><p>Monday – Thursday: 17:00 – 22:00<br>Friday – Saturday: 17:00 – 23:00<br>Sunday: 17:00 – 22:00</p></div>
-<div class="ibox"><h3>Reservations</h3><p>Call <a href="tel:+441376346300">01376 346300</a></p></div>
-</div>
-</div></section>
-</main>
-<footer><div class="socials"><a class="soc" href="https://www.facebook.com/MerchantSpiceRestaurant" aria-label="Facebook" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5H16.6V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.1H7.6v3h2.6V21h3.3z"/></svg></a><a class="soc" href="https://www.instagram.com/merchant.spice.official/" aria-label="Instagram" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></div>Merchant Spice · 9 Fairfield Road, Braintree CM7 3HA · 01376 346300</footer>
-
-<nav class="mobile-bar " aria-label="Quick actions">
-<a class="mb-call" href="tel:+441376346300"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M6.6 2.8 9 3.3c.5.1.8.5.8 1l.3 2.6c0 .4-.1.8-.4 1l-1.5 1.3a14 14 0 0 0 6.6 6.6l1.3-1.5c.3-.3.6-.4 1-.4l2.6.3c.5.1.9.4 1 .9l.5 2.4c.1.6-.3 1.2-.9 1.3-1 .2-2 .3-2.6.2C10.6 18.2 5.8 13.4 4.2 6.3c-.1-.6 0-1.6.2-2.6.1-.6.7-1 1.3-.9h.9z"/></svg><span>Call</span></a>
-<a class="mb-book" href="tel:+441376346300"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Book by phone</span></a>
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top">
+<span class="brand-name">Merchant Spice</span>
+<span class="brand-sub brand-sub-m">Braintree</span><span class="brand-sub">Indian Restaurant &amp; Takeaway</span>
+</a>
+    <nav class="nav-links" aria-label="Main">
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#offers">Offers</a>
+<a href="#visit">Visit</a>
 </nav>
+    <a class="btn btn-primary btn-book" href="https://www.chefonline.co.uk/merchant-spice-fairfield-road-braintree-cm7/reservations" target="_blank" rel="noopener">Reservation</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile">
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#offers">Offers</a>
+<a href="#visit">Visit</a>
+<a class="btn btn-primary" href="https://www.chefonline.co.uk/merchant-spice-fairfield-road-braintree-cm7/reservations" target="_blank" rel="noopener">Reservation</a>
+</nav>
+</header>
+<main>
+
+<section class="hero-m">
+  <div class="wrap grid">
+    <div>
+      <span class="script">Welcome to</span>
+      <h1>Merchant Spice, Braintree</h1>
+      <p class="lead">An award winning Indian restaurant and takeaway at 9 Fairfield Road, Braintree. Reserve a table or order online.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://www.chefonline.co.uk/merchant-spice-fairfield-road-braintree-cm7/reservations" target="_blank" rel="noopener">Reservation</a>
+        <a class="btn btn-outline" href="https://www.chefonline.co.uk/merchant-spice-fairfield-road-braintree-cm7/menu" target="_blank" rel="noopener">Order Online</a>
+      </div>
+    </div>
+    <figure class="photo"><img src="https://images.pexels.com/photos/30749027/pexels-photo-30749027.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Tandoori chicken with green chutney and lime in a skillet" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Our restaurant</span>
+      <h2>Contemporary Indian cooking in Braintree</h2>
+      <p>Our aim is to serve the very highest quality of Indian food, made with the freshest and best ingredients and the finest blends of herbs and spices. We introduce dishes from almost every part of the sub-continent, with a wide variety of dishes on our menu.</p>
+      <p>Our chefs have worked in many top class restaurants in London, India and Bangladesh, with over 20 years of experience.</p>
+      <ul class="chips">
+        <li>Halal food</li>
+        <li>Vegetarian options</li>
+        <li>Dine in or takeaway</li>
+        <li>Home delivery</li>
+      </ul>
+    </div>
+    <figure class="photo" style="aspect-ratio:4/3"><img src="https://images.pexels.com/photos/29173111/pexels-photo-29173111.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Grilled tandoori chicken with mint chutney on a dark plate" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+  </div>
+</section>
+
+<section class="section green" id="menu">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">From our menu</span>
+      <h2>Signature dishes</h2>
+      <p>Our Chicken Tikka Biryani and Lamb Biryani are two of our most popular dishes.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="dish">
+<div class="dish-top">
+<h3>Tandoori Chicken</h3>
+</div>
+<p>Tender pieces of chicken marinated in spices and grilled to perfection.</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Chicken Tikka Biryani</h3>
+</div>
+<p>A biryani made with chicken tikka, fragrant basmati rice and aromatic spices.</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Lamb Biryani</h3>
+</div>
+<p>A rich and aromatic lamb biryani.</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>King Prawn Biryani</h3>
+</div>
+<p>A fragrant, flavourful dish with king prawns and basmati rice.</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Butter Chicken</h3>
+</div>
+<p>A creamy and rich curry made with tender chicken and aromatic spices.</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Saag Aloo <span class="tag">V</span></h3>
+</div>
+<p>A vegetarian favourite made with spinach and potatoes, cooked with aromatic spices.</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Jalfrezi</h3>
+</div>
+<p>A spicy, tangy curry made with fresh vegetables and your choice of meat.</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Dansak</h3>
+</div>
+<p>A traditional Parsi dish with a rich, sweet and sour sauce.</p>
+</div>
+    </div>
+    <div class="menu-links"><a class="btn btn-primary" href="https://www.chefonline.co.uk/merchant-spice-fairfield-road-braintree-cm7/menu" target="_blank" rel="noopener">View Menu</a></div>
+    <div class="duo" style="margin-top:40px">
+      <figure class="photo"><img src="https://images.pexels.com/photos/38400477/pexels-photo-38400477.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Indian chicken curry with coriander in a white bowl" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+      <figure class="photo"><img src="https://images.pexels.com/photos/30203311/pexels-photo-30203311.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Slices of garlic naan bread on a dark surface" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band offer-m" id="offers">
+  <div class="wrap offer">
+    <div class="offer-big">10%</div>
+    <div>
+      <h2>Off orders over £30</h2>
+      <p>On collection and delivery orders.</p>
+    </div>
+    <a class="btn btn-primary" href="https://www.chefonline.co.uk/merchant-spice-fairfield-road-braintree-cm7/menu" target="_blank" rel="noopener">Order Online</a>
+  </div>
+</section>
+
+<section class="section green" id="visit">
+  <div class="wrap visit-grid">
+    <div class="card">
+      <h3>Delivery and collection</h3>
+      <p>Home delivery is available. Minimum order £15.00. A £1.00 delivery charge applies for orders within 5 miles; orders over 5 miles incur more charges.</p>
+      <p>Please inform us of any allergy or intolerance you may have when placing your order. All our meat dishes are prepared using Halal ingredients.</p>
+      <p class="menu-note">Please call <a href="tel:01376346300">01376 346300</a> for opening hours.</p>
+    </div>
+    <div class="card">
+      <h3>Find us</h3>
+      <ul class="contact-list">
+        <li>Merchant Spice<br>9 Fairfield Road<br>Braintree CM7 3HA</li>
+        <li><a href="tel:01376346300">01376 346300</a></li>
+        <li><a href="mailto:info@merchant-spice.com">info@merchant-spice.com</a></li>
+      </ul>
+      <div class="actions" style="margin-top:0">
+        <a class="btn btn-primary" href="https://www.chefonline.co.uk/merchant-spice-fairfield-road-braintree-cm7/reservations" target="_blank" rel="noopener">Reservation</a>
+        <a class="btn btn-outline" href="https://www.chefonline.co.uk/merchant-spice-fairfield-road-braintree-cm7/menu" target="_blank" rel="noopener">Order Online</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+<div class="foot-brand">Merchant Spice</div>
+<div class="foot-meta">9 Fairfield Road, Braintree CM7 3HA · 01376 346300</div>
+</div>
+    <div class="socials">
+<a href="https://www.facebook.com/MerchantSpiceRestaurant" target="_blank" rel="noopener" aria-label="Merchant Spice on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+<a href="https://www.instagram.com/merchant.spice.official/" target="_blank" rel="noopener" aria-label="Merchant Spice on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+<a href="https://x.com/MerchantSpiceUK" target="_blank" rel="noopener" aria-label="Merchant Spice on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 3h3.1l-6.8 7.8L21.9 21h-6.3l-4.9-6.4L5.1 21H2l7.3-8.3L2.1 3h6.4l4.4 5.9L17.6 3zm-1.1 16.2h1.7L7.6 4.7H5.8l10.7 14.5z"/></svg></a>
+<a href="https://www.tripadvisor.co.uk/Restaurant_Review-g503772-d1509845-Reviews-Merchant_Spice-Braintree_Essex_England.html" target="_blank" rel="noopener" aria-label="Merchant Spice on TripAdvisor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="6.8" cy="13" r="3.6"/><circle cx="17.2" cy="13" r="3.6"/><circle cx="6.8" cy="13" r="1.1" fill="currentColor"/><circle cx="17.2" cy="13" r="1.1" fill="currentColor"/><path d="M3 9.5c2.4-2.6 5.6-3.6 9-3.6s6.6 1 9 3.6M10.4 13a1.6 1.6 0 0 1 3.2 0M12 16.6l-1.4 2.2h2.8z"/></svg></a>
+</div>
+  </div>
+  <div class="wrap foot-bottom">
+<span>Merchant Spice, Braintree</span>
+<span>Private design concept by Apex Agentics — not an official site</span>
+</div>
+</footer>
+<script>
+
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
+      });
+    });
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+
+</script>
 </body>
 </html>

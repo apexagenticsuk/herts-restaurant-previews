@@ -1,569 +1,465 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Thai House Restaurant — Authentic Thai Cuisine in Billericay</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <meta name="description" content="Thai House Restaurant, authentic Thai cuisine at 21B High Street, Billericay. Book a table online or call 01277 632424.">
+  <title>Thai House Restaurant — authentic Thai cuisine, Billericay</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23d50294%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2734%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ffffff%27%3ET%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --silk: #FAF6F0;
-      --paper: #FFFFFF;
-      --lotus: #8B1E3F;
-      --lotus-dark: #68132D;
-      --saffron: #C98A1C;
-      --ink: #23151B;
-      --muted: #66555C;
-      --border: #E8DDD3;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-      background: var(--silk);
-      color: var(--ink);
-      line-height: 1.6;
-      padding-bottom: 72px;
-      overflow-x: hidden;
-    }
-    .concept-bar {
-      background: var(--ink);
-      color: #F4E9DF;
-      text-align: center;
-      font-size: 0.78rem;
-      padding: 8px 16px;
-      letter-spacing: 0.02em;
-    }
-    .concept-bar strong { color: #F2C97D; font-weight: 600; }
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: rgba(250, 246, 240, 0.96);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav-wrap {
-      max-width: 1160px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--ink);
-    }
-    .brand-mark {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: var(--lotus);
-      color: #FFF;
-      display: grid;
-      place-items: center;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.35rem;
-      font-weight: 700;
-      flex-shrink: 0;
-    }
-    .brand-text {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.45rem;
-      font-weight: 700;
-      line-height: 1.05;
-    }
-    .brand-sub {
-      display: block;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--lotus);
-      font-weight: 600;
-    }
-    nav { display: none; gap: 28px; align-items: center; }
-    nav a {
-      text-decoration: none;
-      color: var(--ink);
-      font-size: 0.92rem;
-      font-weight: 500;
-    }
-    nav a:hover { color: var(--lotus); }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 12px 22px;
-      border-radius: 999px;
-      font-weight: 600;
-      font-size: 0.92rem;
-      text-decoration: none;
-      border: 1.5px solid transparent;
-      cursor: pointer;
-      transition: transform 0.15s ease, background 0.15s ease;
-    }
-    .btn:active { transform: scale(0.98); }
-    .btn-primary { background: var(--lotus); color: #FFF; }
-    .btn-primary:hover { background: var(--lotus-dark); }
-    .btn-outline { border-color: var(--lotus); color: var(--lotus); background: transparent; }
-    .btn-outline:hover { background: rgba(139, 30, 63, 0.06); }
-    .header-cta { padding: 9px 18px; font-size: 0.85rem; }
 
-    .container { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
-    .hero {
-      padding: 36px 0 48px;
-      display: grid;
-      gap: 32px;
-      align-items: center;
-    }
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: #FFF;
-      border: 1px solid var(--border);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--lotus);
-      margin-bottom: 16px;
-    }
-    .eyebrow svg { color: var(--saffron); }
-    h1, h2, h3 { font-family: 'Cormorant Garamond', serif; margin: 0; line-height: 1.1; }
-    h1 { font-size: clamp(2.4rem, 7vw, 4.1rem); font-weight: 700; color: var(--ink); }
-    .hero p { font-size: 1.03rem; color: var(--muted); margin: 18px 0 26px; max-width: 52ch; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .hero-media {
-      position: relative;
-      border-radius: 24px;
-      overflow: hidden;
-      aspect-ratio: 4 / 3;
-      box-shadow: 0 24px 50px rgba(35, 21, 27, 0.14);
-    }
-    .hero-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .hero-badge {
-      position: absolute;
-      bottom: 16px;
-      left: 16px;
-      background: rgba(35, 21, 27, 0.88);
-      color: #FFF;
-      padding: 10px 16px;
-      border-radius: 14px;
-      font-size: 0.82rem;
-      backdrop-filter: blur(6px);
-    }
-    .hero-badge strong { color: #F2C97D; display: block; font-size: 0.9rem; }
 
-    .info-strip {
-      background: var(--paper);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      padding: 20px 0;
-    }
-    .info-grid {
-      display: grid;
-      gap: 16px;
-      grid-template-columns: 1fr;
-    }
-    .info-item { display: flex; align-items: flex-start; gap: 12px; }
-    .info-icon {
-      width: 38px; height: 38px; border-radius: 10px;
-      background: #F7ECEF; color: var(--lotus);
-      display: grid; place-items: center; flex-shrink: 0;
-    }
-    .info-item strong { display: block; font-size: 0.9rem; }
-    .info-item span { font-size: 0.84rem; color: var(--muted); }
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
+}
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-    section { padding: 60px 0; }
-    .section-head { margin-bottom: 28px; }
-    .section-kicker {
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.16em;
-      color: var(--lotus);
-      font-weight: 700;
-      margin-bottom: 8px;
-      display: block;
-    }
-    .section-head h2 { font-size: clamp(2rem, 5vw, 3rem); }
-    .section-head p { color: var(--muted); max-width: 58ch; margin: 10px 0 0; }
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
 
-    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
-    .tab-btn {
-      padding: 9px 18px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--paper);
-      color: var(--ink);
-      font-family: inherit;
-      font-size: 0.86rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .tab-btn.active { background: var(--lotus); color: #FFF; border-color: var(--lotus); }
 
-    .menu-grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
-    .dish-card {
-      background: var(--paper);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
-    }
-    .dish-card h3 { font-size: 1.35rem; margin-bottom: 4px; }
-    .dish-tag {
-      display: inline-block;
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--saffron);
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
-    .dish-desc { font-size: 0.88rem; color: var(--muted); margin: 0; }
-    .dish-price {
-      font-weight: 700;
-      font-size: 1.05rem;
-      color: var(--lotus);
-      white-space: nowrap;
-    }
 
-    .gallery-pair { display: grid; gap: 20px; grid-template-columns: 1fr; margin-top: 32px; }
-    .feature-card {
-      background: var(--paper);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-    .feature-card img { width: 100%; height: 220px; object-fit: cover; display: block; }
-    .feature-body { padding: 24px; }
-    .feature-body h3 { font-size: 1.6rem; margin-bottom: 8px; }
-    .feature-body p { margin: 0; color: var(--muted); font-size: 0.94rem; }
 
-    .booking-panel {
-      background: var(--ink);
-      color: #FFF;
-      border-radius: 24px;
-      padding: 32px 24px;
-      display: grid;
-      gap: 28px;
-    }
-    .booking-panel h2 { color: #FFF; font-size: clamp(2rem, 5vw, 2.8rem); }
-    .booking-panel p { color: #D8C7CE; margin: 10px 0 0; }
-    .form-grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
-    label { display: block; font-size: 0.8rem; color: #E8D5DC; margin-bottom: 6px; font-weight: 500; }
-    input, select {
-      width: 100%;
-      padding: 12px 14px;
-      border-radius: 10px;
-      border: 1px solid #4A353E;
-      background: #2F1E25;
-      color: #FFF;
-      font-family: inherit;
-      font-size: 0.94rem;
-    }
-    .form-note { font-size: 0.8rem; color: #D8C7CE; margin-top: 8px; }
-    .form-confirm {
-      display: none;
-      background: #224433;
-      border: 1px solid #3C7A5B;
-      color: #E5FFF1;
-      padding: 14px 16px;
-      border-radius: 12px;
-      font-size: 0.9rem;
-      margin-top: 12px;
-    }
+main a:not(.btn), footer a:not(.btn){display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.socials a{display:inline-flex}
+.menu-links{justify-content:center}
+.gallery3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.gallery3 figure{margin:0;position:relative;aspect-ratio:4/3}
+.gallery3 figcaption{position:absolute;left:12px;bottom:12px;background:var(--cap-bg,#fff);color:var(--cap-fg,#1b1b1b);font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:4px}
+@media (max-width:760px){.gallery3{grid-template-columns:1fr;gap:14px}.gallery3 figure{aspect-ratio:16/10}}
+.hero-split{padding:56px 0 64px}
+.hero-split .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-split .hero-photo{aspect-ratio:4/3;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+@media (max-width:860px){.hero-split{padding:32px 0 44px}.hero-split .hero-grid{grid-template-columns:1fr;gap:26px}}
+.hero-full{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-full .hero-shade{position:absolute;inset:0;z-index:-1}
+.hero-full .hero-in{padding:110px 0 96px}
+.hero-full h1{max-width:780px}
+.hero-full p{max-width:580px;font-size:1.14rem}
+@media (max-width:760px){.hero-full .hero-in{padding:64px 0 56px}}
+.features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.feature{padding:24px;border-radius:var(--card-radius,16px);background:var(--feature-bg,var(--surface,#fff));border:1px solid var(--feature-line,var(--line))}
+.feature h3{margin-bottom:6px}
+.feature p{margin:0;color:var(--muted);font-size:.96rem}
+@media (max-width:900px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.features{grid-template-columns:1fr}}
+.band{padding:56px 0}
+.offer{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:32px 36px;border-radius:var(--card-radius,16px)}
+.offer h2{margin:0 0 6px}
+.offer p{margin:0}
+.offer-big{font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1}
+@media (max-width:760px){.offer{grid-template-columns:1fr;gap:14px;padding:26px 22px}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duo .photo{aspect-ratio:4/3}
+@media (max-width:760px){.duo{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--chip-line,var(--line));border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.timeline li{padding:24px;border-top:4px solid var(--accent);background:var(--surface,#fff);border-radius:0 0 12px 12px}
+.timeline .yr{font-family:var(--serif);font-size:1.8rem;font-weight:700;color:var(--accent)}
+@media (max-width:760px){.timeline{grid-template-columns:1fr}}
+.price-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.price-card{padding:30px 26px;border-radius:var(--card-radius,16px);text-align:center}
+.price-card .amt{font-family:var(--serif);font-size:2.8rem;font-weight:700;line-height:1;margin:8px 0}
+@media (max-width:760px){.price-cards{grid-template-columns:1fr}}
+.announce{text-align:center;font-weight:700;padding:9px 14px;font-size:.92rem}
 
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 40px 0;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-    .footer-grid { display: grid; gap: 24px; }
-    .footer-links a { color: var(--ink); text-decoration: none; font-weight: 500; }
-    .footer-links a:hover { color: var(--lotus); }
 
-    .mobile-bar {
-      position: fixed;
-      bottom: 0; left: 0; right: 0;
-      z-index: 50;
-      background: var(--paper);
-      border-top: 1px solid var(--border);
-      padding: 10px 14px;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.08);
-    }
-    .mobile-bar .btn { padding: 11px 12px; font-size: 0.88rem; border-radius: 12px; }
 
-    @media (min-width: 768px) {
-      body { padding-bottom: 0; }
-      nav { display: flex; }
-      .hero { grid-template-columns: 1.05fr 0.95fr; padding: 56px 0 64px; }
-      .info-grid { grid-template-columns: repeat(3, 1fr); }
-      .menu-grid { grid-template-columns: repeat(2, 1fr); }
-      .gallery-pair { grid-template-columns: repeat(2, 1fr); }
-      .booking-panel { grid-template-columns: 1fr 1.1fr; padding: 48px; align-items: center; }
-      .form-grid { grid-template-columns: repeat(2, 1fr); }
-      .footer-grid { grid-template-columns: 1.3fr 1fr 1fr; }
-      .mobile-bar { display: none; }
-    }
+
+:root{--bg:#ffffff;--ink:#2a1a28;--muted:#553f52;--line:#f1d9ea;--header-bg:#ffffff;--nav-fg:#5e0c51;
+--brand:#7e106c;--brand-sub:#a3006f;--serif:'Raleway',Arial,sans-serif;--sans:'Raleway',Arial,sans-serif;--hw:700;
+--btn-bg:#a3006f;--btn-fg:#ffffff;--btn-hover:#7e106c;--btn-radius:999px;--surface:#fdf3fa;--footer-bg:#5e0c51;--footer-fg:#ffffff;--footer-muted:#f6d9ee;
+--concept-bg:#5e0c51;--concept-fg:#ffd6f2;--img-radius:16px;--outline:#a3006f;--focus:#a3006f;--price:#a3006f;--accent:#a3006f}
+.topbar{background:#d50294;color:#ffffff;text-align:center;font-weight:600;font-size:.9rem;padding:8px 14px}
+.topbar a{color:#ffffff;font-weight:700}
+.brand-name{font-weight:800;letter-spacing:.02em;color:#7e106c}
+.brand-mark{display:inline-flex;align-items:center;gap:10px}
+h1{font-weight:800}
+.hero-t{background:#fdf3fa;padding:54px 0 60px}
+.hero-t .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-t h1 span{color:#a3006f}
+.hero-t .photo{aspect-ratio:4/3;border:6px solid #ffffff;box-shadow:0 18px 40px rgba(126,16,108,.18)}
+@media (max-width:860px){.hero-t{padding:30px 0 40px}.hero-t .grid{grid-template-columns:1fr;gap:26px}}
+.purple{background:#7e106c;color:#ffffff}
+.purple h2,.purple h3{color:#ffffff}
+.purple p,.purple .menu-note{color:#fbe6f5}
+.purple .eyebrow{color:#ffd0f0}
+.purple .dish{border-bottom-color:#a04a92}
+.purple .dish p{color:#fbe6f5}
+.purple .price{color:#ffd0f0}
+.purple .btn-primary{background:#ffffff;color:#7e106c}
+.purple .tab{border-color:#c98abb;color:#ffffff}
+.purple .tab[aria-selected="true"]{background:#ffffff;border-color:#ffffff;color:#7e106c}
+.pink{background:#fdf3fa}
+.sets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.set{background:#ffffff;border:2px solid #f1d9ea;border-radius:16px;padding:22px;text-align:center}
+.set h3{color:#7e106c;margin:0}
+@media (max-width:760px){.sets{grid-template-columns:1fr}}
+
   </style>
 </head>
-<body>
-  <div class="concept-bar">Private design concept by <strong>Apex Agentics</strong> — not an official site</div>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
 
-  <header>
-    <div class="nav-wrap">
-      <a class="brand" href="#top">
-        <span class="brand-mark">TH</span>
-        <span class="brand-text">Thai House<span class="brand-sub">Billericay High Street</span></span>
-      </a>
-      <nav aria-label="Primary">
-        <a href="#menu">Menu</a>
-        <a href="#dining">Dining &amp; Takeaway</a>
-        <a href="#visit">Hours &amp; Location</a>
-        <a href="#book">Reservations</a>
-      </nav>
-      <a class="btn btn-primary header-cta" href="#book">Book a Table</a>
-    </div>
-  </header>
-
-  <main id="top">
-    <div class="container">
-      <div class="hero">
-        <div>
-          <span class="eyebrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.7 Rated in Billericay · 71 Local Reviews</span>
-          <h1>Authentic Thai dining on Billericay High Street.</h1>
-          <p>Welcome to Thai House Restaurant — your local destination for freshly cooked Thai dishes, fragrant soups and classic noodles. Dine in with seating for up to 100 guests, or order for collection seven days a week.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#book"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book a Table</a>
-            <a class="btn btn-outline" href="tel:01277632424"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01277 632424</a>
-          </div>
-        </div>
-        <div class="hero-media">
-          <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=1400&q=80" alt="Freshly prepared Pad Thai with herbs and lime" loading="eager" />
-          <div class="hero-badge">
-            <strong>Open 7 Days a Week</strong>
-            Lunch 12:00–14:00 · Dinner 17:30–23:00 (incl. Bank Holidays)
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="info-strip" id="visit">
-      <div class="container">
-        <div class="info-grid">
-          <div class="info-item">
-            <div class="info-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-            <div><strong>21B High Street, Billericay</strong><span>Essex, CM12 9BA</span></div>
-          </div>
-          <div class="info-item">
-            <div class="info-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-            <div><strong>Open 7 Days a Week</strong><span>12:00–14:00 &amp; 17:30–23:00 (incl. Bank Holidays)</span></div>
-          </div>
-          <div class="info-item">
-            <div class="info-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
-            <div><strong>Reservations &amp; Takeaway</strong><span>01277 632424 · info@thaihouseessex.co.uk</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <section id="menu">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-kicker">House Favourites</span>
-          <h2>Highlights from Our Kitchen</h2>
-          <p>A selection of popular starters, soups, noodles and prawn dishes from our current menu — clearly priced and easy to read on any phone.</p>
-        </div>
-
-        <div class="tabs" role="tablist" aria-label="Menu categories">
-          <button class="tab-btn active" data-cat="all" role="tab" aria-selected="true">All Highlights</button>
-          <button class="tab-btn" data-cat="starters" role="tab" aria-selected="false">Appetisers &amp; Soups</button>
-          <button class="tab-btn" data-cat="mains" role="tab" aria-selected="false">Noodles &amp; Mains</button>
-        </div>
-
-        <div class="menu-grid" id="menuGrid">
-          <article class="dish-card" data-cat="starters">
-            <div>
-              <span class="dish-tag">Appetiser</span>
-              <h3>Spring Rolls (Popia Thod)</h3>
-              <p class="dish-desc">Crisp golden Thai spring rolls served hot with dipping sauce.</p>
-            </div>
-            <span class="dish-price">£5.60</span>
-          </article>
-          <article class="dish-card" data-cat="starters">
-            <div>
-              <span class="dish-tag">Soup</span>
-              <h3>Tom Yum Koong (Prawn)</h3>
-              <p class="dish-desc">Classic hot and sour Thai prawn soup with fragrant herbs.</p>
-            </div>
-            <span class="dish-price">£6.60</span>
-          </article>
-          <article class="dish-card" data-cat="mains">
-            <div>
-              <span class="dish-tag">Noodles</span>
-              <h3>Pad Thai (Chicken)</h3>
-              <p class="dish-desc">Traditional wok-fried Thai rice noodles with tender chicken.</p>
-            </div>
-            <span class="dish-price">£8.50</span>
-          </article>
-          <article class="dish-card" data-cat="mains">
-            <div>
-              <span class="dish-tag">Noodles</span>
-              <h3>Plain Noodles with Egg (Phad Guitiew)</h3>
-              <p class="dish-desc">Lightly wok-tossed noodles with egg — ideal alongside stir-fries.</p>
-            </div>
-            <span class="dish-price">£5.95</span>
-          </article>
-          <article class="dish-card" data-cat="mains">
-            <div>
-              <span class="dish-tag">Prawn Special</span>
-              <h3>Prawn Kratiem</h3>
-              <p class="dish-desc">Succulent prawns stir-fried with aromatic garlic and cracked pepper.</p>
-            </div>
-            <span class="dish-price">£9.95</span>
-          </article>
-          <article class="dish-card" data-cat="mains">
-            <div>
-              <span class="dish-tag">Prawn Special</span>
-              <h3>Prawn Krapraw</h3>
-              <p class="dish-desc">Wok-fired prawns cooked in traditional Thai basil style.</p>
-            </div>
-            <span class="dish-price">£9.95</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="dining" style="padding-top: 0;">
-      <div class="container">
-        <div class="gallery-pair">
-          <div class="feature-card">
-            <img src="https://images.unsplash.com/photo-1562565652-a0d8f0c59eb4?auto=format&fit=crop&w=1200&q=80" alt="Thai dishes served for sharing" loading="lazy" />
-            <div class="feature-body">
-              <h3>Spacious Dining for Up to 100 Guests</h3>
-              <p>Whether you're joining us for a quiet midweek lunch, a family celebration or a group dinner on Billericay High Street, our dining room comfortably seats up to 100 guests.</p>
-            </div>
-          </div>
-          <div class="feature-card">
-            <img src="https://images.unsplash.com/photo-1548943487-a2e4e43b4853?auto=format&fit=crop&w=1200&q=80" alt="Fragrant Thai prawn soup" loading="lazy" />
-            <div class="feature-body">
-              <h3>Eat In or Order Online</h3>
-              <p>Enjoy Thai House at our table or at yours. Call 01277 632424 to place an order or reserve your table directly — open every day including Bank Holidays.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="book" style="padding-top: 12px;">
-      <div class="container">
-        <div class="booking-panel">
-          <div>
-            <span class="section-kicker" style="color: #F2C97D;">Reservations</span>
-            <h2>Book Your Table at Thai House</h2>
-            <p>Reserve online in seconds or call us on <a href="tel:01277632424" style="color:#F2C97D;font-weight:600;text-decoration:none;">01277 632424</a> for same-day tables and large groups.</p>
-          </div>
-          <form id="bookForm">
-            <div class="form-grid">
-              <div>
-                <label for="b-date">Date</label>
-                <input id="b-date" type="date" required />
-              </div>
-              <div>
-                <label for="b-time">Service</label>
-                <select id="b-time">
-                  <option>Lunch — 12:30</option>
-                  <option>Lunch — 13:15</option>
-                  <option selected>Dinner — 19:00</option>
-                  <option>Dinner — 20:00</option>
-                  <option>Dinner — 21:00</option>
-                </select>
-              </div>
-              <div>
-                <label for="b-guests">Guests</label>
-                <select id="b-guests">
-                  <option>2 Guests</option>
-                  <option>4 Guests</option>
-                  <option>6 Guests</option>
-                  <option>8+ Group Booking</option>
-                </select>
-              </div>
-              <div>
-                <label for="b-name">Your Name</label>
-                <input id="b-name" type="text" placeholder="Full name" required />
-              </div>
-            </div>
-            <button type="submit" class="btn btn-primary" style="width:100%;margin-top:16px;background:var(--saffron);color:#1E1308;">Request Table</button>
-            <div class="form-confirm" id="bookConfirm">Demo preview: on the live site this request goes straight to Thai House Restaurant's booking system.</div>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <strong style="color:var(--ink);font-size:1rem;">Thai House Restaurant</strong>
-          <p style="margin:6px 0 0;">21B High Street, Billericay, Essex, CM12 9BA</p>
-        </div>
-        <div class="footer-links">
-          <strong style="color:var(--ink);display:block;margin-bottom:6px;">Contact</strong>
-          <a href="tel:01277632424">01277 632424</a><br />
-          <a href="mailto:info@thaihouseessex.co.uk">info@thaihouseessex.co.uk</a>
-        </div>
-        <div>
-          <strong style="color:var(--ink);display:block;margin-bottom:6px;">Hours</strong>
-          Daily: 12:00–14:00 &amp; 17:30–23:00<br />
-          Open 7 days including Bank Holidays
-        </div>
-      </div>
-      <p style="margin-top:28px;font-size:0.8rem;">© 2026 Thai House Restaurant, Billericay · Private design concept by Apex Agentics (not an official site).</p>
-    </div>
-  </footer>
-
-  <div class="mobile-bar" role="region" aria-label="Quick actions">
-    <a class="btn btn-outline" href="tel:01277632424"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call Now</a>
-    <a class="btn btn-primary" href="#book"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book Table</a>
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top">
+<span class="brand-name">Thai House</span>
+<span class="brand-sub brand-sub-m">Billericay</span><span class="brand-sub">Authentic Thai · Billericay</span>
+</a>
+    <nav class="nav-links" aria-label="Main">
+<a href="#about">Welcome</a>
+<a href="#menu">Menu</a>
+<a href="#sets">Set meals</a>
+<a href="#visit">Visit</a>
+</nav>
+    <a class="btn btn-primary btn-book" href="http://www.thaihouseessex.co.uk/BookTable/BookYourTable" target="_blank" rel="noopener">Book a Table</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile">
+<a href="#about">Welcome</a>
+<a href="#menu">Menu</a>
+<a href="#sets">Set meals</a>
+<a href="#visit">Visit</a>
+<a class="btn btn-primary" href="http://www.thaihouseessex.co.uk/BookTable/BookYourTable" target="_blank" rel="noopener">Book a Table</a>
+</nav>
+</header>
+<main>
 
-  <script>
-    const tabs = document.querySelectorAll('.tab-btn');
-    const cards = document.querySelectorAll('.dish-card');
-    tabs.forEach(btn => btn.addEventListener('click', () => {
-      tabs.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
-      btn.classList.add('active');
-      btn.setAttribute('aria-selected', 'true');
-      const cat = btn.dataset.cat;
-      cards.forEach(c => { c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'flex' : 'none'; });
-    }));
-    document.getElementById('bookForm').addEventListener('submit', e => {
-      e.preventDefault();
-      document.getElementById('bookConfirm').style.display = 'block';
+<div class="topbar">Open 7 days a week, including Bank Holidays · <a href="tel:01277632424">01277 632424</a></div>
+<section class="hero-t">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Thai House Restaurant · Billericay High Street</span>
+      <h1>Welcome to Thai House: <span>Sabai Sabai!</span></h1>
+      <p class="lead">Authentic Thai cuisine at 21B High Street, Billericay, with air-conditioned and heated seating for up to 100 guests.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="http://www.thaihouseessex.co.uk/BookTable/BookYourTable" target="_blank" rel="noopener">Book a Table</a>
+        <a class="btn btn-outline" href="http://www.thaihouseessex.co.uk/" target="_blank" rel="noopener">Order Food</a>
+      </div>
+    </div>
+    <figure class="photo"><img src="https://images.pexels.com/photos/34714657/pexels-photo-34714657.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Thai basil pork with rice, a fried egg, cucumber and mint on a white plate" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Sabai sabai</span>
+      <h2>Authentic Thai cuisine in Billericay</h2>
+      <p>Our experienced chef brings 35 years of culinary expertise from Thailand and London to your table. Step inside to enjoy a warm, inviting atmosphere with air-conditioned and heated seating for up to 100 guests.</p>
+      <p>Whether you're planning a family gathering, a casual dinner or a special celebration, you'll find genuine Thai flavours, a range of chilled alcoholic and non-alcoholic drinks, and friendly, attentive staff.</p>
+      <p>Thai House Essex will always be offering great food at affordable prices. Check our online ordering site for up to date prices and special offers.</p>
+    </div>
+    <figure class="photo" style="aspect-ratio:4/3"><img src="https://images.pexels.com/photos/34723306/pexels-photo-34723306.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Pad Thai noodles with prawns and peanuts on a white plate" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+  </div>
+</section>
+
+<section class="section purple" id="menu">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Our dishes</span>
+      <h2>Appetizers, prawn specials and noodles</h2>
+    </div>
+    <div class="tabs center" role="tablist" data-tabs>
+<button class="tab" role="tab" id="tm-0-tab" aria-controls="tm-0" aria-selected="true" tabindex="0">Appetizers</button>
+<button class="tab" role="tab" id="tm-1-tab" aria-controls="tm-1" aria-selected="false" tabindex="-1">Prawn specials &amp; noodles</button>
+</div>
+<div class="panel" role="tabpanel" id="tm-0" aria-labelledby="tm-0-tab">
+<div class="menu-grid">
+<div class="dish">
+<div class="dish-top">
+<h3>Spring Rolls / Popia Thod</h3>
+<span class="price">£5.90</span>
+</div>
+<p>Deep fried spring roll stuffed with vegetables and vermicelli, served with plum sauce.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Thoung Thong</h3>
+<span class="price">£5.90</span>
+</div>
+<p>Deep fried golden bags made from beancurd skin, filled with minced chicken, prawn and mushroom, served with plum sauce.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Thai House Vegetarian Platter For Two</h3>
+<span class="price">£8.50</span>
+</div>
+<p>A selection of Thai vegetarian starters, served with sweet chilli sauce.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Thai House Mixed Platter For Two</h3>
+<span class="price">£12.95</span>
+</div>
+<p>A selection of starters served with a variety of sauces.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Wonton / Giew Grob</h3>
+<span class="price">£5.90</span>
+</div>
+<p>Crispy wonton skin stuffed with minced chicken, deep fried and served with sweet chilli sauce.</p>
+</div>
+</div>
+</div>
+<div class="panel" role="tabpanel" id="tm-1" aria-labelledby="tm-1-tab" hidden>
+<div class="menu-grid">
+<div class="dish">
+<div class="dish-top">
+<h3>Prawn Kratiem</h3>
+<span class="price">£9.95</span>
+</div>
+<p>Prawns stir fried with garlic and pepper, garnished with coriander.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Prawn Krapraw</h3>
+<span class="price">£9.95</span>
+</div>
+<p>Whole prawn stir fried with fresh chilli and Thai basil leaves.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Tamarind Prawn</h3>
+<span class="price">£9.95</span>
+</div>
+<p>Whole prawns stir fried with pineapple and tomatoes in tamarind sauce.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Pad Thai (Chicken)</h3>
+<span class="price">£8.50</span>
+</div>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Plain Noodles with Egg / Phad Guitiew</h3>
+<span class="price">£5.95</span>
+</div>
+</div>
+</div>
+</div>
+    <div class="menu-links"><a class="btn btn-primary" href="http://www.thaihouseessex.co.uk/" target="_blank" rel="noopener">Order Food</a></div>
+    <div class="duo" style="margin-top:40px">
+      <figure class="photo"><img src="https://images.pexels.com/photos/34699469/pexels-photo-34699469.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Thai green papaya salad with peanuts and lime" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+      <figure class="photo"><img src="https://images.pexels.com/photos/12561886/pexels-photo-12561886.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Tom yum soup with prawns and chilli in a white bowl" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section pink" id="sets">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">From our menu</span>
+      <h2>Set meals and vegetarian specialties</h2>
+    </div>
+    <div class="sets">
+      <div class="set"><h3>Queen Set Meal</h3></div>
+      <div class="set"><h3>King Set Meal</h3></div>
+      <div class="set"><h3>Princess Set Meal</h3></div>
+    </div>
+    <p class="menu-note" style="text-align:center">Our menu also includes Thai soups, Thai salads, Thai curries, chef's specials and vegetarian specialties.</p>
+  </div>
+</section>
+
+<section class="section" id="visit">
+  <div class="wrap visit-grid">
+    <div class="card">
+      <h3>Opening hours</h3>
+      <ul class="hours">
+<li>
+<span>Every day, including Bank Holidays</span>
+<span>12 noon – 2:00 PM</span>
+</li>
+<li>
+<span>Evenings</span>
+<span>5:30 PM – 11:00 PM</span>
+</li>
+</ul>
+      <p class="menu-note">Open 7 days a week.</p>
+    </div>
+    <div class="card">
+      <h3>Reservations and find us</h3>
+      <p>Book a table online, or contact <a href="tel:01277632424">01277 632424</a> for any reservations or queries.</p>
+      <ul class="contact-list">
+        <li>Thai House<br>21B High Street<br>Billericay, Essex CM12 9BA</li>
+        <li><a href="tel:01277632424">01277 632424</a></li>
+        <li><a href="mailto:info@thaihouseessex.co.uk">info@thaihouseessex.co.uk</a></li>
+      </ul>
+      <a class="btn btn-primary" href="http://www.thaihouseessex.co.uk/BookTable/BookYourTable" target="_blank" rel="noopener">Book a Table</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+<div class="foot-brand">Thai House</div>
+<div class="foot-meta">21B High Street, Billericay CM12 9BA · 01277 632424</div>
+</div>
+    
+  </div>
+  <div class="wrap foot-bottom">
+<span>Thai House Restaurant, Billericay</span>
+<span>Private design concept by Apex Agentics — not an official site</span>
+</div>
+</footer>
+<script>
+
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
+      });
     });
-  </script>
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+
+</script>
 </body>
 </html>
