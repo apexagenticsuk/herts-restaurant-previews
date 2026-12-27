@@ -1,72 +1,432 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Chat House Indian Restaurant — South Croydon</title>
-<meta name="description" content="Indian restaurant and takeaway at 14-16 Brighton Road, South Croydon.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
-<style>
-*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;overflow-x:hidden}img{max-width:100%;display:block;height:auto}a{color:inherit}.concept-banner{font:500 12px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center;padding:6px 10px;background:#f3f3f3;color:#555;letter-spacing:.02em}.socials{display:flex;gap:12px;flex-wrap:wrap}.soc{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:1px solid currentColor;text-decoration:none}.mbar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));z-index:50;box-shadow:0 -4px 16px rgba(0,0,0,.18)}.mbar a{flex:1;text-align:center;padding:13px 8px;text-decoration:none;font-weight:700;border-radius:6px;font-family:system-ui,sans-serif}@media(min-width:900px){.mbar{display:none}}h1,h2,h3,p,ul,ol,dl,dd{margin-top:0}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Chat House Indian Restaurant and Takeaway, 14-16 Brighton Road, South Croydon. Book a table online or order online.">
+  <title>Chat House — Indian restaurant &amp; takeaway, South Croydon</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%231d1a17%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2734%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23efc465%27%3EC%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
 
-body{background:#1d0f1a;color:#f7ead2;font-family:'Kalam',cursive;font-size:17px;line-height:1.55;padding-bottom:80px}
-.ch-top{background:#f2b134;color:#3a1320;text-align:center;font-size:15px;padding:7px 12px;font-weight:700}
-.ch-nav{max-width:1120px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:16px 18px;gap:10px}
-.ch-brand{font-family:'Rozha One',serif;font-size:30px;color:#f2b134;line-height:1}
-.ch-brand span{display:block;font-family:'Kalam',cursive;font-size:12px;letter-spacing:.25em;text-transform:uppercase;color:#f7ead2;margin-top:4px}
-.ch-nav .socials{color:#f2b134}
-.ch-hero{max-width:1120px;margin:0 auto;padding:10px 18px 36px;display:grid;gap:22px}
-.ch-hero h1{font-family:'Rozha One',serif;font-weight:400;font-size:44px;line-height:1.08;margin:8px 0 12px;color:#fff4dd}
-.ch-hero h1 b{color:#f2b134;font-weight:400}
-.tag{display:inline-block;border:1px solid #c8452d;color:#ffb59f;padding:3px 12px;border-radius:999px;font-size:14px}
-.ch-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:700}
-.btn.a{background:#c8452d;color:#fff}.btn.b{background:#f2b134;color:#3a1320}
-.ch-img{position:relative}
-.ch-img img{width:100%;height:280px;object-fit:cover;border-radius:180px 180px 18px 18px;border:4px solid #f2b134}
-.ch-menu{background:#f7ead2;color:#2d1420;padding:44px 18px}
-.ch-menu .in{max-width:1120px;margin:0 auto}
-.ch-menu h2,.ch-hours h2{font-family:'Rozha One',serif;font-weight:400;font-size:36px;margin-bottom:4px}
-.ch-menu .sub{color:#7a3a2a;margin-bottom:20px}
-.grid{display:grid;gap:12px;grid-template-columns:1fr}
-.card{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border-left:6px solid #c8452d;padding:14px 16px;border-radius:10px;box-shadow:0 2px 0 #e6d3b0}
-.card .nm{font-weight:700;font-size:18px}.card .pr{font-family:'Rozha One',serif;color:#c8452d;font-size:20px;white-space:nowrap}
-.ch-hours{max-width:1120px;margin:0 auto;padding:44px 18px;display:grid;gap:26px}
-.ch-hours h2{color:#f2b134}
-.hrs{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0}
-.hrs dt{font-weight:700;color:#ffd98a}.hrs dd{margin:0}
-.box{border:1px solid #5a2c44;border-radius:16px;padding:20px}
-.box h3{font-family:'Rozha One',serif;font-weight:400;font-size:24px;color:#f2b134;margin-bottom:6px}
-.box a{color:#ffd98a}
-footer{text-align:center;padding:24px 18px;border-top:1px solid #5a2c44;font-size:15px;color:#cdb99c}
-.mbar{background:#2a1524}.mbar a.c{background:transparent;color:#f2b134;border:2px solid #f2b134;border-radius:999px}.mbar a.b{background:#c8452d;color:#fff;border-radius:999px}
-@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
-@media(min-width:900px){.ch-hero{grid-template-columns:1.1fr 1fr;align-items:center;padding-top:30px}.ch-hero h1{font-size:64px}.ch-img img{height:440px}.ch-hours{grid-template-columns:1.2fr 1fr 1fr}body{padding-bottom:0}}
 
-</style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
+}
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
+
+
+
+
+main a:not(.btn), footer a:not(.btn){display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.socials a{display:inline-flex}
+.menu-links{justify-content:center}
+.gallery3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.gallery3 figure{margin:0;position:relative;aspect-ratio:4/3}
+.gallery3 figcaption{position:absolute;left:12px;bottom:12px;background:var(--cap-bg,#fff);color:var(--cap-fg,#1b1b1b);font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:4px}
+@media (max-width:760px){.gallery3{grid-template-columns:1fr;gap:14px}.gallery3 figure{aspect-ratio:16/10}}
+.hero-split{padding:56px 0 64px}
+.hero-split .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-split .hero-photo{aspect-ratio:4/3;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+@media (max-width:860px){.hero-split{padding:32px 0 44px}.hero-split .hero-grid{grid-template-columns:1fr;gap:26px}}
+.hero-full{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-full .hero-shade{position:absolute;inset:0;z-index:-1}
+.hero-full .hero-in{padding:110px 0 96px}
+.hero-full h1{max-width:780px}
+.hero-full p{max-width:580px;font-size:1.14rem}
+@media (max-width:760px){.hero-full .hero-in{padding:64px 0 56px}}
+.features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.feature{padding:24px;border-radius:var(--card-radius,16px);background:var(--feature-bg,var(--surface,#fff));border:1px solid var(--feature-line,var(--line))}
+.feature h3{margin-bottom:6px}
+.feature p{margin:0;color:var(--muted);font-size:.96rem}
+@media (max-width:900px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.features{grid-template-columns:1fr}}
+.band{padding:56px 0}
+.offer{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:32px 36px;border-radius:var(--card-radius,16px)}
+.offer h2{margin:0 0 6px}
+.offer p{margin:0}
+.offer-big{font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1}
+@media (max-width:760px){.offer{grid-template-columns:1fr;gap:14px;padding:26px 22px}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duo .photo{aspect-ratio:4/3}
+@media (max-width:760px){.duo{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--chip-line,var(--line));border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.timeline li{padding:24px;border-top:4px solid var(--accent);background:var(--surface,#fff);border-radius:0 0 12px 12px}
+.timeline .yr{font-family:var(--serif);font-size:1.8rem;font-weight:700;color:var(--accent)}
+@media (max-width:760px){.timeline{grid-template-columns:1fr}}
+.price-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.price-card{padding:30px 26px;border-radius:var(--card-radius,16px);text-align:center}
+.price-card .amt{font-family:var(--serif);font-size:2.8rem;font-weight:700;line-height:1;margin:8px 0}
+@media (max-width:760px){.price-cards{grid-template-columns:1fr}}
+.announce{text-align:center;font-weight:700;padding:9px 14px;font-size:.92rem}
+
+
+
+
+:root{--bg:#f2f2f2;--ink:#1f1c19;--muted:#4a443e;--line:#e0dbd3;--header-bg:#1d1a17;--nav-fg:#ffffff;
+--brand:#efc465;--brand-sub:#e8dcc4;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Karla',Arial,sans-serif;--hw:600;
+--btn-bg:#efc465;--btn-fg:#1d1a17;--btn-hover:#f6d68c;--btn-radius:3px;--surface:#ffffff;--footer-bg:#1d1a17;--footer-fg:#ffffff;--footer-muted:#e8dcc4;
+--concept-bg:#1d1a17;--concept-fg:#efc465;--img-radius:4px;--outline:#1d1a17;--focus:#9a7424;--price:#7a5a14;--accent:#7a5a14}
+.burger{border-color:#8a8070;color:#ffffff}
+.drawer{background:#1d1a17}
+.drawer a{border-bottom-color:#3a342c}
+.brand-name{font-size:1.9rem}
+h2{font-size:clamp(2.2rem,4.4vw,3.2rem)}
+.hero-full .hero-shade{background:linear-gradient(90deg,rgba(20,17,14,.9),rgba(20,17,14,.74) 60%,rgba(20,17,14,.45))}
+.hero-full .eyebrow{color:#efc465}
+.hero-full .btn-outline{border-color:#efc465;color:#efc465;background:rgba(20,17,14,.72)}
+@media (max-width:860px){.hero-full .hero-shade{background:rgba(20,17,14,.82)}}
+.hero-full p{color:#ffffff}
+.white{background:#ffffff}
+.gold-line{border-top:4px solid #efc465}
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cards3 .card{border-top:4px solid #efc465}
+@media (max-width:760px){.cards3{grid-template-columns:1fr}}
+.dark{background:#1d1a17;color:#ffffff}
+.dark h2{color:#efc465}
+.dark p{color:#f3ecdf}
+.dark .eyebrow{color:#efc465}
+
+  </style>
 </head>
-<body>
-<div class="concept-banner">Private design concept by Apex Agentics — not an official site</div>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
 
-<div class="ch-top">Indian restaurant &amp; takeaway · 14-16 Brighton Road, South Croydon</div>
-<header class="ch-nav"><div class="ch-brand">Chat House<span>South Croydon</span></div><div class="socials "><a class="soc" href="https://www.facebook.com/chathouserestaurant/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5H16.6V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.1H7.6v3h2.6V21h3.3z"/></svg></a><a class="soc" href="https://www.instagram.com/chathouse_croydon/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a></div></header>
-<section class="ch-hero">
- <div><span class="tag">Biryanis · Tandoori starters · Takeaway</span>
- <h1>Biryani, tandoor and <b>Indian classics</b> on Brighton Road</h1>
- <p>Chat House Indian Restaurant, 14-16 Brighton Road, South Croydon. Book a table online or order for collection.</p>
- <div class="ch-btns"><a class="btn a" href="https://www.chathousecroydon.co.uk/book-a-table">Book a table</a><a class="btn b" href="https://www.chathousecroydon.co.uk/order">Order online</a></div></div>
- <div class="ch-img"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=1400&q=80" alt="Bowl of biryani" width="1400" height="933"></div>
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top">
+<span class="brand-name">Chat House</span>
+<span class="brand-sub">Indian · South Croydon</span>
+</a>
+    <nav class="nav-links" aria-label="Main">
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#events">Events</a>
+<a href="#visit">Visit</a>
+</nav>
+    <a class="btn btn-primary btn-book" href="https://www.chathousecroydon.co.uk/book-a-table" target="_blank" rel="noopener">Book a Table</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile">
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#events">Events</a>
+<a href="#visit">Visit</a>
+<a class="btn btn-primary" href="https://www.chathousecroydon.co.uk/book-a-table" target="_blank" rel="noopener">Book a Table</a>
+</nav>
+</header>
+<main>
+
+<section class="hero-full">
+  <img class="hero-bg" src="https://images.pexels.com/photos/38108860/pexels-photo-38108860.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Indian dal tadka in a traditional bowl on a red cloth" style="object-position:50% 50%" loading="eager" decoding="async">
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow">Indian restaurant &amp; takeaway · South Croydon</span>
+    <h1>Welcome to Chat House</h1>
+    <p>Mouth watering Indian food at 14-16 Brighton Road, South Croydon. Order online and get it delivered, or click and collect.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://www.chathousecroydon.co.uk/book-a-table" target="_blank" rel="noopener">Book a Table</a>
+      <a class="btn btn-outline" href="https://www.chathousecroydon.co.uk/order" target="_blank" rel="noopener">Order Online</a>
+    </div>
+  </div>
 </section>
-<section class="ch-menu"><div class="in"><h2>Menu highlights</h2><p class="sub">A few favourites from our online menu</p><div class="grid"><div class="card"><span class="nm">Chat House Special Biryani</span><span class="pr">£14.95</span></div><div class="card"><span class="nm">Chicken Biryani</span><span class="pr">£12.50</span></div><div class="card"><span class="nm">Lamb Biryani</span><span class="pr">£13.50</span></div><div class="card"><span class="nm">Fish Biryani</span><span class="pr">£13.95</span></div><div class="card"><span class="nm">Paneer Tikka</span><span class="pr">£5.95</span></div><div class="card"><span class="nm">Chicken Pakora (Boti)</span><span class="pr">£6.50</span></div></div></div></section>
-<section class="ch-hours">
- <div class="box"><h2>Opening hours</h2><dl class="hrs"><dt>Monday</dt><dd>17:00–22:30</dd><dt>Tuesday</dt><dd>Closed</dd><dt>Wednesday–Thursday</dt><dd>17:00–22:30</dd><dt>Friday–Saturday</dt><dd>17:00–23:00</dd><dt>Sunday</dt><dd>17:00–22:30</dd></dl></div>
- <div class="box"><h3>Find us</h3><p>14-16 Brighton Road,<br>South Croydon CR2 6AA</p></div>
- <div class="box"><h3>Call us</h3><p><a href="tel:+442086805719">020 8680 5719</a><br><a href="tel:+442086886327">020 8688 6327</a><br><a href="mailto:info@chathousecroydon.co.uk">info@chathousecroydon.co.uk</a></p></div>
+
+<section class="section white" id="about">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">About Chat House</span>
+      <h2>Marinated in a carefully chosen selection of herbs &amp; spices</h2>
+      <p>Our chefs have created various dishes with their own recipes, whilst only using the freshest and highest quality of ingredients. Each of our dishes is prepared individually, following special marinating in a carefully chosen selection of herbs &amp; spices.</p>
+      <p>If there is a dish you would like and cannot find on the menu, our chefs will usually be able to prepare it.</p>
+    </div>
+    <figure class="photo" style="aspect-ratio:4/3"><img src="https://images.pexels.com/photos/20446413/pexels-photo-20446413.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Indian naan bread with chutneys and sides" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+  </div>
 </section>
-<footer>Chat House Indian Restaurant · South Croydon</footer>
-<nav class="mbar" aria-label="Quick actions"><a class="c" href="tel:+442086805719">Call</a><a class="b" href="https://www.chathousecroydon.co.uk/book-a-table">Book a table</a></nav>
+
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Menu highlights</span>
+      <h2>Biryanis and tandoori starters</h2>
+      <p>All biryani dishes are cooked with pilau rice with medium spices, garnished with chopped tomatoes and cucumber, and served with a side vegetable curry.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="dish">
+<div class="dish-top">
+<h3>Chat House Special Biryani</h3>
+<span class="price">£14.95</span>
+</div>
+<p>Mix of chicken, lamb and tandoori, garnished with Chat House special ingredients.</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Chicken Biryani</h3>
+<span class="price">£12.50</span>
+</div>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Lamb Biryani</h3>
+<span class="price">£13.50</span>
+</div>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Fish Biryani</h3>
+<span class="price">£13.95</span>
+</div>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Paneer Tikka</h3>
+<span class="price">£5.95</span>
+</div>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Chicken Pakora (Boti)</h3>
+<span class="price">£6.50</span>
+</div>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Tandoori Mixed Grill</h3>
+<span class="price">£14.50</span>
+</div>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Onion Bhaji (4 pieces)</h3>
+<span class="price">£4.75</span>
+</div>
+</div>
+    </div>
+    <p class="menu-note" style="text-align:center">15% off on collection (minimum £20, cash only).</p>
+    <div class="menu-links"><a class="btn btn-outline" href="https://www.chathousecroydon.co.uk/order" target="_blank" rel="noopener">Order Online</a></div>
+  </div>
+</section>
+
+<section class="section white gold-line" id="events">
+  <div class="wrap">
+    <div class="cards3">
+      <div class="card"><h3>Parties &amp; catering</h3><p>We cater for birthday parties, weddings and anniversaries, and provide outdoor catering for all types of events.</p></div>
+      <div class="card"><h3>Tastecard &amp; dining cards</h3><p>We accept Tastecard, Gourmet Society and Meerkat Meals, Sunday to Thursday. Member ID required. Please book or call us.</p></div>
+      <div class="card"><h3>Mobile app</h3><p>Download our new mobile app to order from Chat House.</p></div>
+    </div>
+    <div class="duo" style="margin-top:36px">
+      <figure class="photo"><img src="https://images.pexels.com/photos/35375007/pexels-photo-35375007.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Indian curry with side dishes on a table" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+      <figure class="photo"><img src="https://images.pexels.com/photos/36885716/pexels-photo-36885716.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Assorted Indian thali with traditional dishes" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="visit">
+  <div class="wrap visit-grid">
+    <div class="card">
+      <h3>Opening times</h3>
+      <ul class="hours">
+<li>
+<span>Monday</span>
+<span>17:00 – 22:30</span>
+</li>
+<li>
+<span>Tuesday</span>
+<span>Closed</span>
+</li>
+<li>
+<span>Wednesday – Thursday</span>
+<span>17:00 – 22:30</span>
+</li>
+<li>
+<span>Friday – Saturday</span>
+<span>17:00 – 23:00</span>
+</li>
+<li>
+<span>Sunday</span>
+<span>17:00 – 22:30</span>
+</li>
+</ul>
+    </div>
+    <div class="card">
+      <h3>Find us</h3>
+      <ul class="contact-list">
+        <li>Chat House<br>14-16 Brighton Road<br>South Croydon CR2 6AA</li>
+        <li><a href="tel:02086805719">020 8680 5719</a></li>
+        <li><a href="tel:02086886327">020 8688 6327</a></li>
+        <li><a href="mailto:info@chathousecroydon.co.uk">info@chathousecroydon.co.uk</a></li>
+      </ul>
+      <a class="btn btn-primary" href="https://www.chathousecroydon.co.uk/book-a-table" target="_blank" rel="noopener">Book a Table</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+<div class="foot-brand">Chat House</div>
+<div class="foot-meta">14-16 Brighton Road, South Croydon CR2 6AA · 020 8680 5719</div>
+</div>
+    <div class="socials">
+<a href="https://www.facebook.com/chathouserestaurant/" target="_blank" rel="noopener" aria-label="Chat House on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+<a href="https://www.instagram.com/chathouse_croydon/" target="_blank" rel="noopener" aria-label="Chat House on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+<a href="https://www.tripadvisor.co.uk/Restaurant_Review-g504167-d1500455-Reviews-Chathouse_Tandoori_Restaurant-Croydon_Greater_London_England.html" target="_blank" rel="noopener" aria-label="Chat House on TripAdvisor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="6.8" cy="13" r="3.6"/><circle cx="17.2" cy="13" r="3.6"/><circle cx="6.8" cy="13" r="1.1" fill="currentColor"/><circle cx="17.2" cy="13" r="1.1" fill="currentColor"/><path d="M3 9.5c2.4-2.6 5.6-3.6 9-3.6s6.6 1 9 3.6M10.4 13a1.6 1.6 0 0 1 3.2 0M12 16.6l-1.4 2.2h2.8z"/></svg></a>
+</div>
+  </div>
+  <div class="wrap foot-bottom">
+<span>Chat House Indian Restaurant, South Croydon</span>
+<span>Private design concept by Apex Agentics — not an official site</span>
+</div>
+</footer>
+<script>
+
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
+      });
+    });
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+
+</script>
 </body>
 </html>

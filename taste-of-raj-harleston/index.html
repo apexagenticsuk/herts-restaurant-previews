@@ -4,120 +4,446 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Design concept for Taste Of Raj, 20-24 Broad Street, Harleston.">
-  <title>Taste Of Raj, Harleston — design concept</title>
+  <meta name="description" content="Taste Of Raj, an Indian restaurant and takeaway at 20-24 Broad Street, Harleston. Book a table online or order online.">
+  <title>Taste Of Raj — Indian restaurant &amp; takeaway, Harleston</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23e40f1b%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27%27Playfair%20Display%27%2Cserif%27%20font-size%3D%2734%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ffffff%27%3ER%3C%2Ftext%3E%3C%2Fsvg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
-<style>*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;overflow-x:hidden}
-img{max-width:100%;height:auto;display:block}
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
 a{color:inherit}
-h1,h2,h3,p,li,span,dd,dt,a,address{overflow-wrap:break-word}
-h1,h2,h3,p,ul,ol,dl,dd{margin-top:0}
-.concept-bar{font:500 12px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;padding:6px 10px;letter-spacing:.02em}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
 .socials{display:flex;gap:10px;flex-wrap:wrap}
-.soc{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;text-decoration:none}
-.hrs,.menu{list-style:none;margin:0;padding:0}
-.menu li{display:flex;align-items:baseline;gap:8px;padding:11px 0}
-.menu .dots{flex:1;border-bottom:1px dotted currentColor;opacity:.4;min-width:14px}
-.menu .price{font-variant-numeric:tabular-nums;white-space:nowrap}
-.abar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
-.abar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;text-decoration:none;font-weight:600;border-radius:6px}
-@media(min-width:900px){.abar{display:none}body{padding-bottom:0!important}}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
+}
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
 
 
-:root{--purple:#3b1d4a;--purple2:#542a68;--saffron:#e8a33d;--cream:#fdf8ef;--ink:#2c2230}
-body{background:var(--cream);color:var(--ink);font-family:'Lato',system-ui,sans-serif;line-height:1.7;padding-bottom:78px}
-h1,h2,h3{font-family:'Cinzel',Georgia,serif;font-weight:600;line-height:1.15}
-.concept-bar{background:#efe3cf;color:#6a5a3c}
-.top{background:var(--purple);color:#fdf8ef}
-.top .in{max-width:1160px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.brand{font-family:'Cinzel',serif;letter-spacing:.14em;font-size:1.15rem;text-decoration:none;color:var(--saffron)}
-.top .links{display:flex;gap:10px;flex-wrap:wrap}
-.top .links a{text-decoration:none;font-size:.88rem;font-weight:700;padding:7px 14px;border:1px solid var(--saffron);color:var(--saffron)}
-.hero{background:var(--purple);color:#fdf8ef;text-align:center;padding:48px 20px 0;overflow:hidden}
-.hero .orn{color:var(--saffron);letter-spacing:.5em;font-size:.9rem;margin-bottom:10px}
-.hero .k{letter-spacing:.3em;text-transform:uppercase;font-size:.74rem;color:var(--saffron)}
-.hero h1{font-size:clamp(2.3rem,8.5vw,4.6rem);margin:12px 0 14px}
-.hero p{max-width:34rem;margin:0 auto;color:#e6d9ec}
-.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:26px 0 36px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;text-decoration:none;font-weight:700;letter-spacing:.04em}
-.btn-s{background:var(--saffron);color:#2c1a05}
-.btn-o{border:1.5px solid #fdf8ef;color:#fdf8ef}
-.hero .arch{max-width:760px;margin:0 auto}
-.hero .arch img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:380px 380px 0 0;border:6px solid var(--saffron);border-bottom:0}
-.menu-sec{max-width:1100px;margin:0 auto;padding:60px 20px 10px;text-align:center}
-.menu-sec h2{font-size:clamp(1.9rem,6vw,2.8rem);color:var(--purple)}
-.menu-sec .orn{color:var(--saffron);letter-spacing:.5em;margin:6px 0 26px}
-.grid{display:grid;gap:14px;grid-template-columns:1fr}
-.dish-card{background:#fff;border:1px solid #ecdcc0;padding:22px 18px;position:relative}
-.dish-card::before{content:"";position:absolute;inset:6px;border:1px solid #f1e3c9;pointer-events:none}
-.dish-card b{display:block;font-family:'Cinzel',serif;font-size:1.05rem;color:var(--purple);margin-bottom:6px}
-.dish-card span{color:#a8651a;font-weight:700;font-size:1.15rem}
-.pics{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:1100px;margin:30px auto 0;padding:0 20px}
-.pics img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.visit{max-width:1100px;margin:56px auto 0;padding:0 20px 56px}
-.visit .box{border:2px solid var(--saffron);padding:8px;background:#fff}
-.visit .inner{border:1px solid #ecdcc0;padding:28px 18px;display:grid;gap:30px}
-.visit h2{font-size:1.6rem;color:var(--purple);margin-bottom:12px}
-.hrs li{padding:8px 0;border-bottom:1px dashed #e6d3b0}
-.hrs li b{display:block;color:var(--purple)}
-.hrs li.note{font-size:.92rem;color:#5d5260;border-bottom:0}
-.visit address{font-style:normal}
-.big{font-family:'Cinzel',serif;font-size:1.5rem;color:var(--purple);text-decoration:none}
-.soc{background:var(--purple);color:var(--saffron)}
-.foot{background:var(--purple);color:#d9c9e0;text-align:center;font-size:.82rem;padding:18px}
-@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
-@media(min-width:880px){.visit .inner{grid-template-columns:1.3fr 1fr 1fr;padding:40px}}
-.abar{background:rgba(59,29,74,.98)}.ab-call{border:1.5px solid #e8a33d;color:#e8a33d;border-radius:0!important}.ab-book{background:#e8a33d;color:#2c1a05;border-radius:0!important}
-</style>
+
+
+main a:not(.btn), footer a:not(.btn){display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.socials a{display:inline-flex}
+.menu-links{justify-content:center}
+.gallery3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.gallery3 figure{margin:0;position:relative;aspect-ratio:4/3}
+.gallery3 figcaption{position:absolute;left:12px;bottom:12px;background:var(--cap-bg,#fff);color:var(--cap-fg,#1b1b1b);font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:4px}
+@media (max-width:760px){.gallery3{grid-template-columns:1fr;gap:14px}.gallery3 figure{aspect-ratio:16/10}}
+.hero-split{padding:56px 0 64px}
+.hero-split .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-split .hero-photo{aspect-ratio:4/3;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+@media (max-width:860px){.hero-split{padding:32px 0 44px}.hero-split .hero-grid{grid-template-columns:1fr;gap:26px}}
+.hero-full{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-full .hero-shade{position:absolute;inset:0;z-index:-1}
+.hero-full .hero-in{padding:110px 0 96px}
+.hero-full h1{max-width:780px}
+.hero-full p{max-width:580px;font-size:1.14rem}
+@media (max-width:760px){.hero-full .hero-in{padding:64px 0 56px}}
+.features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.feature{padding:24px;border-radius:var(--card-radius,16px);background:var(--feature-bg,var(--surface,#fff));border:1px solid var(--feature-line,var(--line))}
+.feature h3{margin-bottom:6px}
+.feature p{margin:0;color:var(--muted);font-size:.96rem}
+@media (max-width:900px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.features{grid-template-columns:1fr}}
+.band{padding:56px 0}
+.offer{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:32px 36px;border-radius:var(--card-radius,16px)}
+.offer h2{margin:0 0 6px}
+.offer p{margin:0}
+.offer-big{font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1}
+@media (max-width:760px){.offer{grid-template-columns:1fr;gap:14px;padding:26px 22px}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duo .photo{aspect-ratio:4/3}
+@media (max-width:760px){.duo{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--chip-line,var(--line));border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.timeline li{padding:24px;border-top:4px solid var(--accent);background:var(--surface,#fff);border-radius:0 0 12px 12px}
+.timeline .yr{font-family:var(--serif);font-size:1.8rem;font-weight:700;color:var(--accent)}
+@media (max-width:760px){.timeline{grid-template-columns:1fr}}
+.price-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.price-card{padding:30px 26px;border-radius:var(--card-radius,16px);text-align:center}
+.price-card .amt{font-family:var(--serif);font-size:2.8rem;font-weight:700;line-height:1;margin:8px 0}
+@media (max-width:760px){.price-cards{grid-template-columns:1fr}}
+.announce{text-align:center;font-weight:700;padding:9px 14px;font-size:.92rem}
+
+
+
+
+:root{--bg:#ffffff;--ink:#2a1a12;--muted:#5a4438;--line:#f0dcc4;--header-bg:#ffffff;--nav-fg:#2a1a12;
+--brand:#b30c15;--brand-sub:#7a4a00;--serif:'Playfair Display',Georgia,serif;--sans:'Playfair Display',Georgia,serif;--hw:700;
+--btn-bg:#c8101b;--btn-fg:#ffffff;--btn-hover:#9c0b14;--btn-radius:6px;--surface:#fff7ec;--footer-bg:#b30c15;--footer-fg:#ffffff;--footer-muted:#ffe9c7;
+--concept-bg:#7a0a10;--concept-fg:#ffe9c7;--img-radius:10px;--outline:#b30c15;--focus:#b30c15;--price:#b30c15;--accent:#b30c15}
+.topband{height:8px;background:#fea500}
+.site-header{border-bottom:4px solid #fea500}
+.brand-name{font-weight:800;letter-spacing:.04em;text-transform:uppercase;font-size:1.6rem}
+.hero-raj{background:#fea500;padding:54px 0 60px}
+.hero-raj .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-raj h1{color:#3a0a0c;font-size:clamp(2.6rem,6vw,4.6rem)}
+.hero-raj .eyebrow{color:#5a0a0e}
+.hero-raj .lead{color:#3a0a0c}
+.hero-raj .btn-primary{background:#b30c15;color:#ffffff}
+.hero-raj .btn-outline{border-color:#3a0a0c;color:#3a0a0c;background:rgba(255,255,255,.55)}
+.hero-raj .photo{aspect-ratio:4/3;border:8px solid #ffffff;box-shadow:0 18px 40px rgba(90,20,0,.25)}
+@media (max-width:860px){.hero-raj{padding:30px 0 40px}.hero-raj .grid{grid-template-columns:1fr;gap:26px}}
+.red{background:#c8101b;color:#ffffff}
+.red h2,.red h3{color:#ffffff}
+.red p{color:#fff3e0}
+.red .eyebrow{color:#ffd58a}
+.red .btn-primary{background:#fea500;color:#3a0a0c}
+.red .btn-primary:hover{background:#ffb733}
+.warm{background:#fff7ec}
+.specials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.special{background:#ffffff;border:1px solid #f0dcc4;border-radius:10px;padding:24px 22px}
+.special h3{color:#b30c15}
+.special p{margin:0;color:#5a4438}
+@media (max-width:760px){.specials{grid-template-columns:1fr}}
+.offer-raj{background:#fea500;color:#3a0a0c}
+.offer-raj h2{color:#3a0a0c}
+.offer-raj p{color:#3a0a0c}
+.offer-raj .offer-big{color:#7a0a10}
+.offer-raj .btn-primary{background:#b30c15;color:#ffffff}
+.red .card,.red .card p,.red .card li,.red .card a,.red .card .menu-note{color:#2a1a12}
+.red .card .hours li span:last-child{color:#5a4438}
+
+  </style>
 </head>
-<body>
-<div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
 
-<header class="top"><div class="in">
-  <a class="brand" href="#">TASTE OF RAJ</a>
-  <div class="links"><a href="tel:01379854559">01379 854559</a><a href="https://tasteofraj-harleston.co.uk/order.aspx" target="_blank" rel="noopener">Order online</a></div>
-</div></header>
-<main>
-<section class="hero">
-  <p class="orn">✦ ✦ ✦</p>
-  <p class="k">Indian restaurant &amp; takeaway · Harleston</p>
-  <h1>Taste Of Raj</h1>
-  <p>Taste Of Raj is an Indian restaurant and takeaway at 20-24 Broad Street, Harleston.</p>
-  <div class="cta">
-    <a class="btn btn-s" href="https://tasteofraj-harleston.co.uk/booktable.aspx" target="_blank" rel="noopener">Book a table</a>
-    <a class="btn btn-o" href="https://tasteofraj-harleston.co.uk/order.aspx" target="_blank" rel="noopener">Order online</a>
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top">
+<span class="brand-name">Taste Of Raj</span>
+<span class="brand-sub brand-sub-m">Harleston</span><span class="brand-sub">Indian · Harleston</span>
+</a>
+    <nav class="nav-links" aria-label="Main">
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#offers">Offers</a>
+<a href="#visit">Visit</a>
+</nav>
+    <a class="btn btn-primary btn-book" href="https://tasteofraj-harleston.co.uk/booktable.aspx" target="_blank" rel="noopener">Book Table</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
-  <div class="arch"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1400&q=80" alt="Indian curries and dishes served together" width="1400" height="788"></div>
-</section>
-<section class="menu-sec" id="menu">
-  <h2>From our menu</h2>
-  <p class="orn">✦</p>
-  <div class="grid"><div class="dish-card"><b>Onion Bhajee 4 Pieces</b><span>£5.95</span></div><div class="dish-card"><b>Chicken Tikka (St)</b><span>£5.95</span></div><div class="dish-card"><b>Chicken Curry</b><span>£9.95</span></div><div class="dish-card"><b>Chicken Biryani</b><span>£12.95</span></div><div class="dish-card"><b>Tandoori Mixed Grill</b><span>£13.95</span></div></div>
-</section>
-<div class="pics">
-  <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80" alt="Samosas with dipping sauces" loading="lazy">
-  <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80" alt="Biryani rice dish in a bowl" loading="lazy">
-</div>
-<section class="visit" id="visit"><div class="box"><div class="inner">
-  <div><h2>Opening hours</h2><ul class="hrs">
-    <li><b>Monday to Sunday, 5:00pm – 10:00pm</b></li>
-    <li><b>Friday &amp; Saturday, 5:00pm – 10:00pm</b></li>
-    <li><b>Sunday lunch, 12 – 2pm</b></li>
-    <li><b>Closed on Tuesday</b></li>
-    <li class="note">As listed on our book-a-table page, which shows both “Monday to Sunday” and “Closed on Tuesday”. Please call 01379 854559 to confirm Tuesday opening.</li>
-  </ul></div>
-  <div><h2>Find us</h2><address>Taste Of Raj<br>20-24 Broad Street<br>Harleston IP20 9AZ</address>
-    <p style="margin:10px 0 4px"><a class="big" href="tel:01379854559">01379 854559</a></p>
-    <p><a href="mailto:info@tasteofraj-harleston.co.uk">info@tasteofraj-harleston.co.uk</a></p></div>
-  <div><h2>Follow us</h2><div class="socials"><a class="soc" href="https://www.facebook.com/share/1C6aKnV6zU/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.2H8v3h2.5V21h3z"/></svg></a></div></div>
-</div></div></section>
-</main>
-<footer class="foot">Taste Of Raj · 20-24 Broad Street, Harleston</footer>
-<nav class="abar" aria-label="Quick actions"><a class="ab-call" href="tel:01379854559"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call</a><a class="ab-book" href="https://tasteofraj-harleston.co.uk/booktable.aspx" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Book a table</a></nav>
+  <nav class="drawer" id="drawer" aria-label="Mobile">
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#offers">Offers</a>
+<a href="#visit">Visit</a>
+<a class="btn btn-primary" href="https://tasteofraj-harleston.co.uk/booktable.aspx" target="_blank" rel="noopener">Book Table</a>
+</nav>
+</header>
+<main>
 
+<div class="topband" aria-hidden="true"></div>
+<section class="hero-raj">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">A fine authentic cuisine</span>
+      <h1>Enjoy Our Food Experience</h1>
+      <p class="lead">Taste Of Raj is an Indian restaurant and takeaway at 20-24 Broad Street, Harleston.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://tasteofraj-harleston.co.uk/booktable.aspx" target="_blank" rel="noopener">Book Table</a>
+        <a class="btn btn-outline" href="https://tasteofraj-harleston.co.uk/order.aspx" target="_blank" rel="noopener">Order Online</a>
+      </div>
+    </div>
+    <figure class="photo"><img src="https://images.pexels.com/photos/35532821/pexels-photo-35532821.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Traditional Indian chicken curry in a metal karahi" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Welcome to Taste Of Raj</span>
+      <h2>Traditional and fusion dishes in Harleston</h2>
+      <p>Taste Of Raj uses only the very best ingredients to prepare your meal. In addition to the all time favourite dishes, we also offer our own specialities, creating unique meals for you to enjoy.</p>
+      <p>Our approach to healthy cooking is that we try to minimise additives in our dishes. So enjoy your meal and have a memorable experience!</p>
+      <p>If you require a dish that does not appear on the menu, please let us know and we will be happy to prepare it for you.</p>
+    </div>
+    <figure class="photo" style="aspect-ratio:4/5;max-height:560px"><img src="https://images.pexels.com/photos/37295815/pexels-photo-37295815.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Butter chicken in a creamy sauce" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+  </div>
+</section>
+
+<section class="section warm" id="menu">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">From our menu</span>
+      <h2>Starters, tandoori and biryanis</h2>
+    </div>
+    <div class="menu-grid">
+      <div class="dish">
+<div class="dish-top">
+<h3>Onion Bhajee 4 Pieces</h3>
+<span class="price">£5.95</span>
+</div>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Chicken Tikka (St)</h3>
+<span class="price">£5.95</span>
+</div>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Tandoori Mixed Grill</h3>
+<span class="price">£13.95</span>
+</div>
+<p>Chicken tikka, lamb tikka, sheek kebab and tandoori chicken.</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Chicken Biryani</h3>
+<span class="price">£12.95</span>
+</div>
+</div><div class="dish">
+<div class="dish-top">
+<h3>House Special Biryani</h3>
+<span class="price">£16.95</span>
+</div>
+<p>Chicken, lamb and prawn.</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Chicken Tikka Karahi</h3>
+<span class="price">£11.95</span>
+</div>
+<p>An ancient iron skillet dish. Medium spiced and cooked with green peppers, tomatoes and onions.</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Chicken Tikka Pasanda</h3>
+<span class="price">£11.95</span>
+</div>
+<p>Mildly spiced cubes of chicken cooked with ground almonds and fresh cream.</p>
+</div><div class="dish">
+<div class="dish-top">
+<h3>Vegetable Biryani</h3>
+<span class="price">£11.95</span>
+</div>
+</div>
+    </div>
+    <div class="menu-links"><a class="btn btn-outline" href="https://tasteofraj-harleston.co.uk/order.aspx" target="_blank" rel="noopener">Check the menu</a></div>
+  </div>
+</section>
+
+<section class="section" id="specials">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">House specialities</span>
+      <h2>Cooked to order</h2>
+    </div>
+    <div class="specials">
+      <div class="special"><h3>Karahi</h3><p>Chicken tikka or lamb tikka, medium spiced and cooked with green peppers, tomatoes and onions.</p></div>
+      <div class="special"><h3>Jalfrezi</h3><p>Spicy, fairly hot, cooked with fresh chillies, chopped onions, tomatoes and green peppers.</p></div>
+      <div class="special"><h3>Mala Chicken Tikka</h3><p>Mild. A whole chicken tikka specially marinated, pan cooked with sultanas, mango, honey and a touch of butter.</p></div>
+    </div>
+    <div class="duo" style="margin-top:40px">
+      <figure class="photo"><img src="https://images.pexels.com/photos/29684985/pexels-photo-29684985.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Spicy chicken curry in a traditional kadai" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+      <figure class="photo"><img src="https://images.pexels.com/photos/36460900/pexels-photo-36460900.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Assorted traditional Indian vegetarian dishes in small bowls" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band offer-raj" id="offers">
+  <div class="wrap offer">
+    <div class="offer-big">10%</div>
+    <div>
+      <h2>Off collection orders over £20</h2>
+      <p>Order online for collection.</p>
+    </div>
+    <a class="btn btn-primary" href="https://tasteofraj-harleston.co.uk/order.aspx" target="_blank" rel="noopener">Order Online</a>
+  </div>
+</section>
+
+<section class="section red" id="visit">
+  <div class="wrap visit-grid">
+    <div class="card" style="background:#ffffff;color:#2a1a12">
+      <h3 style="color:#b30c15">Opening hours</h3>
+      <ul class="hours">
+<li>
+<span>Monday to Sunday</span>
+<span>5:00pm – 10:00pm</span>
+</li>
+<li>
+<span>Sunday lunch</span>
+<span>12 – 2pm</span>
+</li>
+</ul>
+      <p class="menu-note">Please call <a href="tel:01379854559">01379 854559</a> to confirm opening times before visiting.</p>
+    </div>
+    <div class="card" style="background:#ffffff;color:#2a1a12">
+      <h3 style="color:#b30c15">Find us</h3>
+      <ul class="contact-list">
+        <li>Taste Of Raj<br>20-24 Broad Street<br>Harleston IP20 9AZ</li>
+        <li><a href="tel:01379854559">01379 854559</a></li>
+        <li><a href="mailto:info@tasteofraj-harleston.co.uk">info@tasteofraj-harleston.co.uk</a></li>
+      </ul>
+      <a class="btn btn-primary" href="https://tasteofraj-harleston.co.uk/booktable.aspx" target="_blank" rel="noopener">Book Table</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+<div class="foot-brand">Taste Of Raj</div>
+<div class="foot-meta">20-24 Broad Street, Harleston IP20 9AZ · 01379 854559</div>
+</div>
+    <div class="socials">
+<a href="https://www.facebook.com/share/1C6aKnV6zU/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Taste Of Raj on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+</div>
+  </div>
+  <div class="wrap foot-bottom">
+<span>Taste Of Raj, Harleston</span>
+<span>Private design concept by Apex Agentics — not an official site</span>
+</div>
+</footer>
+<script>
+
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
+      });
+    });
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+
+</script>
 </body>
 </html>
