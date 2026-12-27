@@ -1,300 +1,462 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Saffron Indian Restaurant | Fine Indian Dining &amp; Banquet Nights, Hoddesdon</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <meta name="description" content="Saffron Indian Restaurant at 25 High Street, Hoddesdon, with Banquet Night on Wednesdays and Sundays and themed corporate parties and celebrations.">
+  <title>Saffron Indian Restaurant — Hoddesdon</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%234d2400%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2734%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ff8a3d%27%3ES%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --bg: #12100E;
-      --surface: #1C1915;
-      --surface-2: #26211B;
-      --gold: #E2A83B;
-      --gold-soft: #F3D186;
-      --text: #F6EFE4;
-      --muted: #C2B6A6;
-      --line: rgba(226, 168, 59, 0.22);
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: 'Outfit', system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      overflow-x: hidden;
-      padding-bottom: 72px;
-    }
-    img { max-width: 100%; display: block; }
-    a { color: inherit; text-decoration: none; }
-    .concept-bar {
-      background: #0A0908;
-      color: var(--gold-soft);
-      font-size: 12px;
-      text-align: center;
-      padding: 7px 14px;
-      border-bottom: 1px solid var(--line);
-    }
-    header {
-      position: sticky; top: 0; z-index: 40;
-      background: rgba(18, 16, 14, 0.95);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
-    }
-    .nav-wrap {
-      max-width: 1160px; margin: 0 auto; padding: 15px 20px;
-      display: flex; align-items: center; justify-content: space-between; gap: 16px;
-    }
-    .brand {
-      font-family: 'Cinzel', Georgia, serif;
-      font-size: 1.5rem; font-weight: 700; color: var(--gold); letter-spacing: 0.08em;
-    }
-    .nav-links { display: none; gap: 26px; font-size: 0.9rem; color: var(--muted); }
-    .nav-links a:hover { color: var(--gold); }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 12px 22px; border-radius: 8px; font-weight: 600; font-size: 0.9rem;
-      border: 1.5px solid transparent; cursor: pointer;
-    }
-    .btn-gold { background: var(--gold); color: #12100E; }
-    .btn-gold:hover { background: var(--gold-soft); }
-    .btn-outline { border-color: var(--gold); color: var(--gold); background: transparent; }
-    .container { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
 
-    /* High-contrast hero */
-    .hero { padding: 40px 0 56px; }
-    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: center; }
-    .banquet-badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: var(--gold); color: #12100E;
-      font-weight: 700; font-size: 0.82rem; padding: 7px 14px; border-radius: 999px;
-      margin-bottom: 18px;
-    }
-    h1, h2, h3 { font-family: 'Cinzel', Georgia, serif; margin: 0; line-height: 1.15; }
-    .hero h1 { font-size: clamp(2.1rem, 5.5vw, 3.4rem); margin-bottom: 16px; color: #FFF9EF; }
-    .hero p { color: var(--muted); font-size: 1.04rem; margin: 0 0 26px; max-width: 50ch; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .hero-img-wrap {
-      border-radius: 20px; overflow: hidden; border: 1px solid var(--line);
-      aspect-ratio: 4 / 3;
-    }
-    .hero-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
 
-    /* Crisp Banquet Highlight Strip */
-    .banquet-strip {
-      background: linear-gradient(135deg, #2B2113 0%, #1C1915 100%);
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-      padding: 28px 0;
-    }
-    .banquet-inner {
-      display: flex; flex-direction: column; gap: 14px; justify-content: space-between; align-items: flex-start;
-    }
-    .banquet-inner h2 { font-size: 1.45rem; color: var(--gold); }
-    .banquet-inner p { margin: 4px 0 0; color: #F6EFE4; font-size: 0.96rem; }
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
+}
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-    section { padding: 56px 0; }
-    .section-sub { color: var(--muted); margin: 8px 0 26px; max-width: 58ch; }
-    .menu-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
-    .menu-item {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 20px 22px;
-      display: flex; justify-content: space-between; align-items: center; gap: 14px;
-    }
-    .menu-item h3 { font-family: 'Outfit', sans-serif; font-size: 1.08rem; font-weight: 600; color: #FFF9EF; }
-    .menu-item span.desc { display: block; font-size: 0.86rem; color: var(--muted); margin-top: 2px; }
-    .menu-item strong { color: var(--gold); font-size: 1.08rem; white-space: nowrap; }
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
 
-    /* Events & Booking */
-    .two-col { display: grid; grid-template-columns: 1fr; gap: 24px; }
-    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
-    .hours-list { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; font-size: 0.94rem; }
-    .hours-list li { display: flex; justify-content: space-between; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.08); gap: 12px; }
-    .hours-list li:last-child { border-bottom: 0; padding-bottom: 0; }
-    .res-form { display: grid; gap: 14px; margin-top: 16px; }
-    .form-row { display: grid; grid-template-columns: 1fr; gap: 12px; }
-    label { display: block; font-size: 0.84rem; color: var(--gold-soft); margin-bottom: 5px; font-weight: 500; }
-    input, select {
-      width: 100%; padding: 11px 14px; border-radius: 8px;
-      border: 1px solid var(--line); background: var(--bg); color: var(--text);
-      font-family: inherit; font-size: 0.95rem;
-    }
-    .form-note { display: none; padding: 12px; border-radius: 8px; background: rgba(226,168,59,0.14); color: var(--gold-soft); font-size: 0.9rem; }
 
-    footer { background: #0A0908; border-top: 1px solid var(--line); padding: 36px 0 44px; font-size: 0.86rem; color: var(--muted); }
-    .footer-inner { display: flex; flex-direction: column; gap: 16px; justify-content: space-between; }
-    .social-btn {
-      width: 38px; height: 38px; border-radius: 8px; border: 1px solid var(--line);
-      color: var(--gold); display: inline-flex; align-items: center; justify-content: center;
-    }
 
-    .mobile-bar {
-      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
-      background: #0E0C0A; border-top: 1px solid var(--line);
-      padding: 10px 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
-    }
-    .mobile-bar .btn { padding: 11px 10px; font-size: 0.86rem; }
 
-    @media (min-width: 768px) {
-      body { padding-bottom: 0; }
-      .mobile-bar { display: none; }
-      .nav-links { display: flex; }
-      .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 44px; }
-      .banquet-inner { flex-direction: row; align-items: center; }
-      .menu-grid { grid-template-columns: 1fr 1fr; }
-      .two-col { grid-template-columns: 1fr 1fr; }
-      .form-row { grid-template-columns: 1fr 1fr; }
-      .footer-inner { flex-direction: row; align-items: center; }
-    }
+main a:not(.btn), footer a:not(.btn){display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.socials a{display:inline-flex}
+.menu-links{justify-content:center}
+.gallery3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.gallery3 figure{margin:0;position:relative;aspect-ratio:4/3}
+.gallery3 figcaption{position:absolute;left:12px;bottom:12px;background:var(--cap-bg,#fff);color:var(--cap-fg,#1b1b1b);font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:4px}
+@media (max-width:760px){.gallery3{grid-template-columns:1fr;gap:14px}.gallery3 figure{aspect-ratio:16/10}}
+.hero-split{padding:56px 0 64px}
+.hero-split .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-split .hero-photo{aspect-ratio:4/3;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+@media (max-width:860px){.hero-split{padding:32px 0 44px}.hero-split .hero-grid{grid-template-columns:1fr;gap:26px}}
+.hero-full{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-full .hero-shade{position:absolute;inset:0;z-index:-1}
+.hero-full .hero-in{padding:110px 0 96px}
+.hero-full h1{max-width:780px}
+.hero-full p{max-width:580px;font-size:1.14rem}
+@media (max-width:760px){.hero-full .hero-in{padding:64px 0 56px}}
+.features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.feature{padding:24px;border-radius:var(--card-radius,16px);background:var(--feature-bg,var(--surface,#fff));border:1px solid var(--feature-line,var(--line))}
+.feature h3{margin-bottom:6px}
+.feature p{margin:0;color:var(--muted);font-size:.96rem}
+@media (max-width:900px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.features{grid-template-columns:1fr}}
+.band{padding:56px 0}
+.offer{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:32px 36px;border-radius:var(--card-radius,16px)}
+.offer h2{margin:0 0 6px}
+.offer p{margin:0}
+.offer-big{font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1}
+@media (max-width:760px){.offer{grid-template-columns:1fr;gap:14px;padding:26px 22px}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duo .photo{aspect-ratio:4/3}
+@media (max-width:760px){.duo{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--chip-line,var(--line));border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.timeline li{padding:24px;border-top:4px solid var(--accent);background:var(--surface,#fff);border-radius:0 0 12px 12px}
+.timeline .yr{font-family:var(--serif);font-size:1.8rem;font-weight:700;color:var(--accent)}
+@media (max-width:760px){.timeline{grid-template-columns:1fr}}
+.price-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.price-card{padding:30px 26px;border-radius:var(--card-radius,16px);text-align:center}
+.price-card .amt{font-family:var(--serif);font-size:2.8rem;font-weight:700;line-height:1;margin:8px 0}
+@media (max-width:760px){.price-cards{grid-template-columns:1fr}}
+.announce{text-align:center;font-weight:700;padding:9px 14px;font-size:.92rem}
+
+
+
+
+:root{--bg:#fffaf5;--ink:#2e1a0c;--muted:#5e4636;--accent:#b8420a;--line:#ecdccd;--header-bg:#4d2400;--nav-fg:#ffffff;
+--brand:#ffffff;--brand-sub:#ffb27a;--serif:'Playfair Display',Georgia,serif;--sans:'Karla',system-ui,sans-serif;--hw:600;
+--btn-bg:#c4460a;--btn-fg:#ffffff;--btn-hover:#a3390a;--btn-radius:3px;--surface:#ffffff;--footer-bg:#3a1b00;--footer-fg:#ffffff;--footer-muted:#ecd3bf;
+--concept-bg:#2c1400;--concept-fg:#f3e2d3;--price:#b8420a;--img-radius:4px;--social-line:rgba(255,178,122,.6);--social-fg:#ffb27a;--outline:#b8420a;--focus:#f95700}
+.brand-name{letter-spacing:.18em;text-transform:uppercase}
+.burger{border-color:rgba(255,178,122,.7);color:#fff;border-radius:3px}
+.hero-full .hero-shade{background:linear-gradient(90deg,rgba(45,20,0,.94),rgba(45,20,0,.86) 60%,rgba(45,20,0,.7))}
+.hero-full .eyebrow{color:#ffb27a}
+.banquet{background:#4d2400;color:#fff;padding:64px 0}
+.banquet .offer{background:#3a1b00;border:1px solid #7a4416}
+.banquet h2{color:#fff}
+.banquet p{color:#f3e2d3}
+.banquet .eyebrow{color:#ffb27a}
+.banquet .offer-big{color:#ff9a52}
+.events3{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+@media (max-width:860px){.events3{grid-template-columns:1fr}}
+
   </style>
 </head>
-<body>
-  <div class="concept-bar">Private design concept by Apex Agentics — not an official site</div>
+<body id="top">
+  <div class="concept">Private design concept by Apex Agentics — not an official site</div>
 
-  <header>
-    <div class="nav-wrap">
-      <a href="#top" class="brand">SAFFRON</a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#menu">Web Menu</a>
-        <a href="#events">Corporate &amp; Events</a>
-        <a href="#reserve">Reservations</a>
-      </nav>
-      <a href="#reserve" class="btn btn-gold">Book a Table</a>
-    </div>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="banquet-badge">Banquet Night · Wed &amp; Sun · £13.95</span>
-          <h1>Refined Indian dining on Hoddesdon High Street.</h1>
-          <p>Authentic starters, sharing platters, Wednesday and Sunday banquet nights, and welcoming hospitality for corporate dinners and themed evenings.</p>
-          <div class="hero-actions">
-            <a href="#reserve" class="btn btn-gold"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Reserve a Table</a>
-            <a href="tel:01992461171" class="btn btn-outline"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01992 461 171</a>
-          </div>
-          <p style="margin-top:20px;font-size:0.88rem;color:var(--gold-soft);">Rated 4.5 / 5 across 93 reviews · 25 High Street, Hoddesdon EN11 8SX</p>
-        </div>
-        <div class="hero-img-wrap">
-          <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1600&q=80" alt="Saffron Indian dishes" />
-        </div>
-      </div>
-    </section>
-
-    <div class="banquet-strip">
-      <div class="container banquet-inner">
-        <div>
-          <h2>Wednesday &amp; Sunday Banquet Night — £13.95</h2>
-          <p>A high-contrast, easy-to-read highlight for our popular midweek and Sunday set meal in Hoddesdon.</p>
-        </div>
-        <a href="#reserve" class="btn btn-gold">Book Banquet Night</a>
-      </div>
-    </div>
-
-    <section id="menu">
-      <div class="container">
-        <h2>Menu Highlights — No PDFs Needed</h2>
-        <p class="section-sub">Fast, mobile-friendly dishes right on the page so guests never have to download a PDF on their phone.</p>
-        <div class="menu-grid">
-          <div class="menu-item">
-            <div><h3>Saffron Special</h3><span class="desc">House signature starter platter</span></div>
-            <strong>£9.95</strong>
-          </div>
-          <div class="menu-item">
-            <div><h3>Seafood Special (Mixed Platter)</h3><span class="desc">Spiced seafood selection</span></div>
-            <strong>£9.95</strong>
-          </div>
-          <div class="menu-item">
-            <div><h3>Chicken Momo</h3><span class="desc">Steamed spiced chicken dumplings</span></div>
-            <strong>£4.95</strong>
-          </div>
-          <div class="menu-item">
-            <div><h3>Sheek Kebab</h3><span class="desc">Chargrilled spiced minced lamb</span></div>
-            <strong>£4.95</strong>
-          </div>
-          <div class="menu-item" style="border-color:var(--gold);">
-            <div><h3>Banquet Night Set Meal</h3><span class="desc">Available every Wednesday &amp; Sunday</span></div>
-            <strong>£13.95</strong>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="events" style="padding-top:10px;">
-      <div class="container two-col">
-        <div class="card">
-          <h2 style="font-size:1.7rem;color:var(--gold);margin-bottom:12px;">Corporate Parties &amp; Themed Nights</h2>
-          <p style="color:var(--muted);margin:0 0 18px;">From Christmas celebrations and themed dining evenings to private corporate parties, our team at 25 High Street takes care of every detail.</p>
-          <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=1000&q=80" alt="Tandoori platter" style="border-radius:12px;height:190px;width:100%;object-fit:cover;margin-bottom:18px;" loading="lazy" />
-          <ul class="hours-list">
-            <li><span>Monday – Thursday</span><strong>5:30pm – 11:00pm</strong></li>
-            <li><span>Friday – Saturday</span><strong>5:00pm – 11:30pm</strong></li>
-            <li><span>Sunday</span><strong>5:00pm – 10:30pm</strong></li>
-          </ul>
-          <p style="margin:16px 0 0;font-size:0.9rem;">Email: <a href="mailto:info@saffrononline.co.uk" style="color:var(--gold);">info@saffrononline.co.uk</a></p>
-        </div>
-
-        <div class="card" id="reserve">
-          <h2 style="font-size:1.7rem;color:var(--gold);margin-bottom:8px;">Book a Table</h2>
-          <p style="color:var(--muted);margin:0;font-size:0.92rem;">Sensible evening seating times pre-selected — no confusing 02:00 defaults.</p>
-          <form class="res-form" id="saffron-form">
-            <div class="form-row">
-              <div><label for="sf-date">Date</label><input id="sf-date" type="date" required /></div>
-              <div>
-                <label for="sf-time">Evening Time</label>
-                <select id="sf-time">
-                  <option>17:30</option><option>18:00</option><option>18:30</option>
-                  <option selected>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option>
-                </select>
-              </div>
-            </div>
-            <div class="form-row">
-              <div>
-                <label for="sf-guests">Guests</label>
-                <select id="sf-guests">
-                  <option>2 guests</option><option>4 guests</option><option>6 guests</option><option>8+ group / corporate</option>
-                </select>
-              </div>
-              <div><label for="sf-phone">Phone</label><input id="sf-phone" type="tel" required placeholder="07..." /></div>
-            </div>
-            <button type="submit" class="btn btn-gold">Request Reservation</button>
-            <div class="form-note" id="sf-note">Concept preview — connects directly to Saffron's live booking system when launched.</div>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-inner">
-      <div>
-        <strong style="color:#FFF9EF;">Saffron Indian Restaurant · 25 High Street, Hoddesdon EN11 8SX</strong><br />
-        <span>&copy; 2026 Saffron Indian Restaurant. Concept preview by Apex Agentics Web.</span>
-      </div>
-      <div>
-        <a class="social-btn" href="https://www.instagram.com/saffronrestaurant_hoddesdon" target="_blank" rel="noopener noreferrer" aria-label="Saffron Hoddesdon on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
-      </div>
-    </div>
-  </footer>
-
-  <div class="mobile-bar">
-    <a href="tel:01992461171" class="btn btn-outline"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</a>
-    <a href="#reserve" class="btn btn-gold"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Book Table</a>
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top">
+<span class="brand-name">Saffron</span>
+<span class="brand-sub">Indian Restaurant · Hoddesdon</span>
+</a>
+    <nav class="nav-links" aria-label="Main">
+<a href="#menu">Menu</a>
+<a href="#banquet">Banquet Night</a>
+<a href="#events">Events</a>
+<a href="#visit">Visit</a>
+</nav>
+    <a class="btn btn-primary btn-book" href="https://www.saffrononline.co.uk/reservations" target="_blank" rel="noopener">Reserve</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile">
+<a href="#menu">Menu</a>
+<a href="#banquet">Banquet Night</a>
+<a href="#events">Events</a>
+<a href="#visit">Visit</a>
+<a class="btn btn-primary" href="https://www.saffrononline.co.uk/reservations" target="_blank" rel="noopener">Reserve</a>
+</nav>
+</header>
+<main>
 
-  <script>
-    document.getElementById('saffron-form').addEventListener('submit', e => {
-      e.preventDefault();
-      document.getElementById('sf-note').style.display = 'block';
+<section class="hero-full">
+  <img class="hero-bg" src="https://images.pexels.com/photos/33430561/pexels-photo-33430561.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Indian vegetable curry in a creamy orange sauce in a pan" style="object-position:50% 50%" loading="eager" decoding="async">
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow">Indian restaurant · Hoddesdon town centre</span>
+    <h1>Indian cuisine, delivered to perfection</h1>
+    <p>Saffron is an award winning Indian restaurant in the heart of Hertfordshire, specialising in both traditional and non traditional Indian dishes.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://www.saffrononline.co.uk/reservations" target="_blank" rel="noopener">Reserve a Table</a>
+      <a class="btn btn-ghost-light" href="#menu" style="background:rgba(20,8,0,.55)">Menu</a>
+    </div>
+  </div>
+</section>
+
+<section class="banquet" id="banquet">
+  <div class="wrap">
+    <div class="offer">
+      <div class="offer-big">£13.95</div>
+      <div>
+        <span class="eyebrow">Banquet Night · Wednesdays &amp; Sundays</span>
+        <h2>Full course set meal for only £13.95</h2>
+        <p>Valid every Wednesday &amp; Sunday. Make sure to book in advance. King Prawns &amp; Fish £2.95 extra.</p>
+      </div>
+      <a class="btn btn-primary" href="https://www.saffrononline.co.uk/reservations" target="_blank" rel="noopener">Reserve a Table</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Menu</span>
+      <h2>Traditional and non traditional Indian dishes</h2>
+      <p>Our wide selection of dishes has an explosion of flavours, able to satisfy diners with a mild palate as well as those with a yearning for heat.</p>
+    </div>
+    <div class="tabs center" role="tablist" data-tabs>
+<button class="tab" role="tab" id="hodd-0-tab" aria-controls="hodd-0" aria-selected="true" tabindex="0">Starters</button>
+<button class="tab" role="tab" id="hodd-1-tab" aria-controls="hodd-1" aria-selected="false" tabindex="-1">Chef's Recommendations &amp; Tandoori</button>
+</div>
+<div class="panel" role="tabpanel" id="hodd-0" aria-labelledby="hodd-0-tab">
+<div class="menu-grid">
+<div class="dish">
+<div class="dish-top">
+<h3>Mixed Starter Vegetable <span class="tag">Vegetarian</span></h3>
+<span class="price">£9.95</span>
+</div>
+<p>Onion bhajee, vegetable samosa, vegetable pakora &amp; paneer tikka</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Saffron Mixed Starter</h3>
+</div>
+<p>Chicken tikka, lamb tikka, sheek kebab, meat samosa</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Seafood Special (Mixed Platter)</h3>
+</div>
+<p>Mussels, tiger king prawn and salmon</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Paneer Tikka <span class="tag">Vegetarian</span></h3>
+</div>
+<p>Indian cheese grilled with tandoor. Served with salad</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>King Prawn Butterfly</h3>
+<span class="price">£5.95</span>
+</div>
+<p>Jumbo king prawn dipped in breadcrumbs and fried in butter.</p>
+</div>
+</div>
+</div>
+<div class="panel" role="tabpanel" id="hodd-1" aria-labelledby="hodd-1-tab" hidden>
+<div class="menu-grid">
+<div class="dish">
+<div class="dish-top">
+<h3>Saffron House Speciality</h3>
+<span class="price">£13.95</span>
+</div>
+<p>(Honey) Marinated Chicken, Lamb &amp; King Prawn, barbecued in clay oven with fresh coriander leaves and herbs, in a thick sauce.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Chicken or Lamb Jalfrezi</h3>
+</div>
+<p>Special marinated fillet cooked with chillies, onion and coriander with a rich spicy sauce.</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Tandoori Chicken</h3>
+<span class="price">£7.95</span>
+</div>
+<p>(Half chicken on the bone)</p>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Chicken Tikka Biryani</h3>
+<span class="price">£10.95</span>
+</div>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Murgh Malcharian</h3>
+</div>
+<p>(Mild) Chicken breast with mango, yoghurt, methi, herbs and spices.</p>
+</div>
+</div>
+</div>
+    <div class="gallery3">
+      <figure class="photo"><img src="https://images.pexels.com/photos/30858420/pexels-photo-30858420.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Paneer tikka masala in a copper pan with peppers and spices" style="object-position:50% 50%" loading="eager" decoding="async"><figcaption>Paneer tikka masala</figcaption></figure>
+      <figure class="photo"><img src="https://images.pexels.com/photos/35539324/pexels-photo-35539324.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Indian thali with a variety of small dishes and breads" style="object-position:50% 50%" loading="eager" decoding="async"><figcaption>Indian thali</figcaption></figure>
+      <figure class="photo"><img src="https://images.pexels.com/photos/40674212/pexels-photo-40674212.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Palak paneer with garnishes in a dark bowl" style="object-position:50% 50%" loading="eager" decoding="async"><figcaption>Palak paneer</figcaption></figure>
+    </div>
+    <div class="menu-links"><a class="btn btn-outline" href="https://www.saffrononline.co.uk/menus" target="_blank" rel="noopener">See the full menu</a></div>
+  </div>
+</section>
+
+<section class="section" id="events" style="background:#fff">
+  <div class="wrap events3">
+    <div>
+      <span class="eyebrow">Events</span>
+      <h2>Themed corporate parties &amp; celebrations</h2>
+      <p>Saffron designs, plans &amp; organises events for our guests. We have the experience &amp; resources to create the right night for you.</p>
+      <p>Run by management with a combined 25+ years of experience in the industry. We can accommodate up to 80 diners at one time, and cater for individuals, couples, families and groups.</p>
+      <a class="btn btn-outline" href="mailto:info@saffrononline.co.uk">Ask about events</a>
+    </div>
+    <div class="card" style="background:#fffaf5">
+      <h3>Good to know</h3>
+      <p>One of the best restaurants in Hertfordshire.</p>
+      <p>5 Star Hygiene Rating.</p>
+      <p>Open on all bank holidays and party bookings.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="visit" style="background:#fffaf5">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Location &amp; hours</span>
+      <h2>Visit Saffron</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="card">
+        <h3>Opening hours</h3>
+        <ul class="hours">
+<li>
+<span>Monday – Thursday</span>
+<span>5:30pm – 11:00pm</span>
+</li>
+<li>
+<span>Friday – Saturday</span>
+<span>5:00pm – 11:30pm</span>
+</li>
+<li>
+<span>Sunday</span>
+<span>5:00pm – 10:30pm</span>
+</li>
+</ul>
+      </div>
+      <div class="card">
+        <h3>Contact</h3>
+        <ul class="contact-list">
+          <li>Saffron Indian Restaurant<br>25 High Street, Hoddesdon<br>Hertfordshire EN11 8SX</li>
+          <li><a href="tel:01992461171">01992 461 171</a></li>
+          <li><a href="mailto:info@saffrononline.co.uk">info@saffrononline.co.uk</a></li>
+        </ul>
+        <div class="actions"><a class="btn btn-primary" href="https://www.saffrononline.co.uk/reservations" target="_blank" rel="noopener">Reserve a Table</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+<div class="foot-brand">Saffron</div>
+<div class="foot-meta">25 High Street, Hoddesdon, Hertfordshire EN11 8SX · 01992 461 171</div>
+</div>
+    <div class="socials">
+<a href="https://www.instagram.com/saffronrestaurant_hoddesdon" target="_blank" rel="noopener" aria-label="Saffron Indian Restaurant on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+</div>
+  </div>
+  <div class="wrap foot-bottom">
+<span>Saffron Indian Restaurant, Hoddesdon</span>
+<span>Private design concept by Apex Agentics — not an official site</span>
+</div>
+</footer>
+<script>
+
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
+      });
     });
-  </script>
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+
+</script>
 </body>
 </html>
