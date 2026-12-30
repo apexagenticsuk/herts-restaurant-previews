@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Bengal Blue, contemporary Indian and Bangladeshi cuisine at 17-19 Walton Road, Aylesbury.">
+  <title>Bengal Blue | Contemporary Indian &amp; Bangladeshi Cuisine, Aylesbury</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23252525%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2743%27%20font-family%3D%27cursive%27%20font-size%3D%2734%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ffffff%27%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Raleway:wght@500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw,600);line-height:1.08;margin:0 0 .6em;letter-spacing:var(--hls,0)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.3rem;line-height:1.25}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus,var(--accent));outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.concept{background:var(--concept-bg,#1b1b1b);color:var(--concept-fg,#e8e2d6);text-align:center;font:500 12px/1.3 var(--sans);padding:7px 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(8px)}
+.nav-wrap{display:flex;align-items:center;gap:14px;min-height:72px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:44px;margin-right:auto;min-width:0;flex:0 1 auto;color:var(--brand,var(--ink))}
+.brand-name{font-family:var(--brand-font,var(--serif));font-size:1.7rem;font-weight:700;line-height:1;letter-spacing:var(--brand-ls,.01em);white-space:nowrap}
+.brand-sub{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;margin-top:4px;color:var(--brand-sub,var(--muted));white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--nav-fg,var(--ink));border-radius:6px}
+.nav-links a:hover{color:var(--accent)}
+.nav-phone{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.drawer a.btn{color:var(--btn-fg,#fff);border-bottom:0;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:var(--btn-radius,999px);font:600 .95rem/1.2 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-book,.burger{flex:none}
+.btn-primary{background:var(--btn-bg,var(--accent));color:var(--btn-fg,#fff)}
+.btn-primary:hover{background:var(--btn-hover,var(--accent-dark,var(--accent)));transform:translateY(-1px)}
+.btn-outline{border-color:var(--outline,var(--accent));color:var(--outline,var(--accent));background:transparent}
+.btn-outline:hover{background:var(--outline-hover,rgba(0,0,0,.04))}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-ghost-light{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12)}
+.burger{display:none;width:46px;height:46px;border-radius:var(--btn-radius,999px);border:1.5px solid var(--line);background:transparent;color:var(--nav-fg,var(--ink));align-items:center;justify-content:center;cursor:pointer;flex:none}
+.burger svg{width:22px;height:22px}
+.drawer{display:none;position:absolute;left:0;right:0;top:100%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.12);padding:8px 20px 18px}
+.drawer a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-weight:600;font-size:1.05rem;border-bottom:1px solid var(--line);color:var(--nav-fg,var(--ink))}
+.drawer .btn{margin-top:14px;width:100%;border-bottom:0}
+.eyebrow{display:inline-block;font:600 .74rem/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.lead{font-size:1.1rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+section{scroll-margin-top:84px}
+.section{padding:84px 0}
+.section-head{max-width:680px;margin-bottom:36px}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tabs.center{justify-content:center}
+.tab{min-height:46px;padding:8px 20px;border-radius:var(--tab-radius,999px);border:1.5px solid var(--tab-line,var(--line));background:var(--tab-bg,transparent);color:var(--tab-fg,var(--ink));font:600 .93rem/1.2 var(--sans);cursor:pointer;transition:all .2s}
+.tab[aria-selected="true"]{background:var(--tab-on-bg,var(--accent));border-color:var(--tab-on-bg,var(--accent));color:var(--tab-on-fg,#fff)}
+.panel[hidden]{display:none}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 48px}
+.dish{padding:16px 0;border-bottom:1px solid var(--line)}
+.dish-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.dish h3{font-size:1.22rem;margin:0}
+.dish .price{font-weight:700;color:var(--price,var(--accent));white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:700 .66rem/1 var(--sans);letter-spacing:.06em;padding:4px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.menu-note{margin-top:22px;color:var(--muted);font-size:.92rem}
+.menu-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.photo{overflow:hidden;border-radius:var(--img-radius,14px);background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{font-weight:600}
+.hours li span:last-child{text-align:right;color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:0 0 18px}
+.contact-list li{padding:4px 0}
+.contact-list a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-bottom:1px solid transparent}
+.contact-list a:hover{border-bottom-color:currentColor}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--surface,#fff);border:1px solid var(--line);border-radius:var(--card-radius,16px);padding:28px}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--social-line,rgba(255,255,255,.3));color:var(--social-fg,#fff);transition:background .2s}
+.socials a:hover{background:rgba(255,255,255,.12)}
+.socials svg{width:20px;height:20px}
+footer{background:var(--footer-bg,#1b1b1b);color:var(--footer-fg,#efe9df);padding:48px 0 28px}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.foot-brand{font-family:var(--brand-font,var(--serif));font-size:1.6rem;font-weight:700}
+.foot-meta{color:var(--footer-muted,#cfc7ba);font-size:.95rem}
+.foot-bottom{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--footer-muted,#cfc7ba)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:.9rem}
+.form input,.form select,.form textarea{min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:500 1rem var(--sans);background:var(--input-bg,#fff);color:var(--ink);width:100%}
+.form .full{grid-column:1/-1}
+.form .btn{justify-self:start}
+.form-status{grid-column:1/-1;margin:0;font-size:.92rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){
+  .nav-links,.nav-phone-desk{display:none}
+  .burger{display:inline-flex}
+  .drawer.open{display:block}
+  .site-header .btn-book{padding:8px 14px;font-size:.88rem;min-height:44px}
+}
+@media (min-width:961px){.drawer{display:none!important}}
+@media (max-width:760px){
+  .wrap{width:min(1160px,100% - 32px)}
+  .section{padding:60px 0}
+  .split,.visit-grid,.menu-grid{grid-template-columns:1fr;gap:28px}
+  .menu-grid{gap:0}
+  .form{grid-template-columns:1fr}
+  .nav-wrap{min-height:66px;gap:8px}
+  .brand-name{font-size:1.45rem}
+  .concept{font-size:11px;padding:6px 8px}
+  h1{font-size:clamp(2.3rem,10vw,3rem)}
+}
+@media (max-width:960px){.brand-name,.brand-sub{overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+@media (max-width:380px){.site-header .btn-book{padding:8px 11px}.brand-name{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.brand-sub-m{display:none}
+@media (max-width:960px){.brand-sub-m{display:block}.brand-sub-m+.brand-sub,.brand:has(.brand-sub-m) .brand-sub:not(.brand-sub-m){display:none}}
+
+
+
+
+main a:not(.btn), footer a:not(.btn){display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.socials a{display:inline-flex}
+.menu-links{justify-content:center}
+.gallery3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.gallery3 figure{margin:0;position:relative;aspect-ratio:4/3}
+.gallery3 figcaption{position:absolute;left:12px;bottom:12px;background:var(--cap-bg,#fff);color:var(--cap-fg,#1b1b1b);font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:4px}
+@media (max-width:760px){.gallery3{grid-template-columns:1fr;gap:14px}.gallery3 figure{aspect-ratio:16/10}}
+.hero-split{padding:56px 0 64px}
+.hero-split .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-split .hero-photo{aspect-ratio:4/3;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+@media (max-width:860px){.hero-split{padding:32px 0 44px}.hero-split .hero-grid{grid-template-columns:1fr;gap:26px}}
+.hero-full{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.hero-full .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-full .hero-shade{position:absolute;inset:0;z-index:-1}
+.hero-full .hero-in{padding:110px 0 96px}
+.hero-full h1{max-width:780px}
+.hero-full p{max-width:580px;font-size:1.14rem}
+@media (max-width:760px){.hero-full .hero-in{padding:64px 0 56px}}
+.features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.feature{padding:24px;border-radius:var(--card-radius,16px);background:var(--feature-bg,var(--surface,#fff));border:1px solid var(--feature-line,var(--line))}
+.feature h3{margin-bottom:6px}
+.feature p{margin:0;color:var(--muted);font-size:.96rem}
+@media (max-width:900px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.features{grid-template-columns:1fr}}
+.band{padding:56px 0}
+.offer{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:32px 36px;border-radius:var(--card-radius,16px)}
+.offer h2{margin:0 0 6px}
+.offer p{margin:0}
+.offer-big{font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1}
+@media (max-width:760px){.offer{grid-template-columns:1fr;gap:14px;padding:26px 22px}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.duo .photo{aspect-ratio:4/3}
+@media (max-width:760px){.duo{grid-template-columns:1fr}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--chip-line,var(--line));border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.timeline li{padding:24px;border-top:4px solid var(--accent);background:var(--surface,#fff);border-radius:0 0 12px 12px}
+.timeline .yr{font-family:var(--serif);font-size:1.8rem;font-weight:700;color:var(--accent)}
+@media (max-width:760px){.timeline{grid-template-columns:1fr}}
+.price-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.price-card{padding:30px 26px;border-radius:var(--card-radius,16px);text-align:center}
+.price-card .amt{font-family:var(--serif);font-size:2.8rem;font-weight:700;line-height:1;margin:8px 0}
+@media (max-width:760px){.price-cards{grid-template-columns:1fr}}
+.announce{text-align:center;font-weight:700;padding:9px 14px;font-size:.92rem}
+
+
+
+
+:root{--bg:#ffffff;--ink:#252525;--muted:#4a4a4a;--accent:#1f3f6b;--line:#e2e2e2;--surface:#f7f7f7;--header-bg:#252525;--nav-fg:#ffffff;--brand:#ffffff;--brand-sub:#c9d6ea;--btn-bg:#1f3f6b;--btn-fg:#ffffff;--btn-hover:#17304f;--serif:'Raleway',Arial,sans-serif;--sans:'Open Sans',Arial,sans-serif;--brand-font:'Italianno',cursive;--footer-bg:#252525;--footer-fg:#ffffff;--footer-muted:#d4d4d4;--price:#1f3f6b;--img-radius:6px;--btn-radius:4px;--focus:#1f3f6b;--outline:#1f3f6b;--hw:600;--social-line:rgba(255,255,255,.35)}
+.brand-name{font-size:2.5rem;font-weight:400;line-height:.9}
+.foot-brand{font-size:2.6rem;font-weight:400}
+.hero-full .hero-shade{background:linear-gradient(90deg,rgba(37,37,37,.95),rgba(37,37,37,.88) 55%,rgba(37,37,37,.7))}
+.hero-full .eyebrow{color:#c9d6ea}
+.hero-full h1{font-family:'Italianno',cursive;font-weight:400;font-size:clamp(4rem,11vw,7.5rem);line-height:1}
+.hero-full .btn-ghost-light{background:rgba(20,20,20,.55)}
+.script{font-family:'Italianno',cursive;font-weight:400}
+.offers{background:#f7f7f7}
+.offer-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.offer-card{background:#252525;color:#ffffff;border-radius:6px;padding:28px 24px;border-top:4px solid #1f3f6b}
+.offer-card .big{font-family:var(--serif);font-weight:700;font-size:2.2rem;color:#ffffff;line-height:1.1;margin-bottom:8px}
+.offer-card p{color:#ffffff;margin:0}
+.offer-card .how{display:block;margin-top:10px;color:#c9d6ea;font-size:.92rem;font-weight:600}
+@media (max-width:800px){.offer-cards{grid-template-columns:1fr}}
+.banquet{background:#1f3f6b;color:#ffffff}
+.banquet h2,.banquet p{color:#ffffff}
+.banquet .offer-big{color:#ffffff}
+.banquet .btn-primary{background:#ffffff;color:#1f3f6b}
+
+  </style>
+</head>
+<body id="top">
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#top">
+<span class="brand-name">Bengal Blue</span>
+<span class="brand-sub">Aylesbury · Since 2004</span>
+</a>
+    <nav class="nav-links" aria-label="Main">
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#offers">Offers</a>
+<a href="#visit">Visit</a>
+</nav>
+    <a class="btn btn-primary btn-book" href="https://orders.bengalblue.co.uk/app/reservations" target="_blank" rel="noopener">Book</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile">
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#offers">Offers</a>
+<a href="#visit">Visit</a>
+<a class="btn btn-primary" href="https://orders.bengalblue.co.uk/app/reservations" target="_blank" rel="noopener">Book</a>
+</nav>
+</header>
+<main>
+<section class="hero-full">
+  <img class="hero-bg" src="https://images.pexels.com/photos/33643313/pexels-photo-33643313.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Indian dum aloo potato curry in a traditional metal bowl" style="object-position:50% 50%" loading="eager" decoding="async">
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
+    <span class="eyebrow">Contemporary Indian &amp; Bangladeshi Cuisine</span>
+    <h1>Bengal Blue</h1>
+    <p>Contemporary Indian and Bangladeshi cuisine in Aylesbury since 2004, for large parties, couples and families.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://orders.bengalblue.co.uk/app/reservations" target="_blank" rel="noopener">Book a table</a>
+<a class="btn btn-ghost-light" href="#menu">See the menu</a>
+    </div>
+  </div>
+</section>
+<section class="section" id="about">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Welcome</span>
+      <h2>Serving Aylesbury since 2004</h2>
+      <p class="lead">Bengal Blue, previously known as Sheesh Mehal, has been trading in Aylesbury since 2004, serving contemporary Indian and Bangladeshi cuisine.</p>
+      <p>We cater for large parties, couples and families at 17–19 Walton Road.</p>
+    </div>
+    <figure class="photo" style="aspect-ratio:4/5;max-height:540px"><img src="https://images.pexels.com/photos/40964398/pexels-photo-40964398.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Bangladeshi-style fish curry in a white dish" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+  </div>
+</section>
+
+<section class="section" id="menu" style="background:#f7f7f7">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">Menu</span><h2>From our menu</h2></div>
+    <div class="menu-grid">
+<div class="dish">
+<div class="dish-top">
+<h3>Bengal Lamb</h3>
+<span class="price">£13.95</span>
+</div>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Naga Dishes</h3>
+<span class="price">from £10.50</span>
+</div>
+</div>
+<div class="dish">
+<div class="dish-top">
+<h3>Chicken Green Massala</h3>
+<span class="price">£12.95</span>
+</div>
+</div>
+</div>
+    <div class="menu-links"><a class="btn btn-outline" href="https://orders.bengalblue.co.uk/app/menu" target="_blank" rel="noopener">See the full menu and order</a></div>
+    <div class="duo" style="margin-top:36px">
+      <figure class="photo"><img src="https://images.pexels.com/photos/39536492/pexels-photo-39536492.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Chicken biryani on a white plate over a wooden board, with fresh coriander" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+      <figure class="photo"><img src="https://images.pexels.com/photos/41839103/pexels-photo-41839103.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Grilled paneer starter with green chutney and sliced onion" style="object-position:50% 50%" loading="eager" decoding="async"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section offers" id="offers">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">Collection offers</span><h2>Offers on collection orders</h2></div>
+    <div class="offer-cards">
+      <div class="offer-card"><div class="big">20% off</div><p>20% off collection orders over £30.</p></div>
+      <div class="offer-card"><div class="big">10% off</div><p>10% off collection orders over £15.</p></div>
+      <div class="offer-card"><div class="big">3 for 2</div><p>Any 3 main meals for the price of 2.</p><span class="how">Phone orders only</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band banquet">
+  <div class="wrap">
+    <div class="offer">
+      <div class="offer-big">£15.95</div>
+      <div><h2>Wednesday Banquet Night</h2><p>Join us on Wednesday for Banquet Night, £15.95.</p></div>
+      <a class="btn btn-primary" href="https://orders.bengalblue.co.uk/app/reservations" target="_blank" rel="noopener">Book a table</a>
+    </div>
+  </div>
+</section>
+<section class="section" id="visit">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">Find us</span><h2>Visit Bengal Blue</h2></div>
+    <div class="visit-grid">
+      <div class="card">
+        <h3>Address</h3>
+        <p>Bengal Blue<br>17–19 Walton Road<br>Aylesbury HP21 7SR</p>
+        <h3>Call us</h3>
+        <ul class="contact-list">
+<li><a href="tel:01296422122">01296 422122</a></li><li><a href="tel:01296709312">01296 709312</a></li>
+        </ul>
+        <a class="btn btn-primary" href="https://orders.bengalblue.co.uk/app/reservations" target="_blank" rel="noopener">Book a table</a><p class="menu-note">Book online or call <a href="tel:01296422122">01296 422122</a> or <a href="tel:01296709312">01296 709312</a>.</p>
+      </div>
+      <div class="card">
+        <h3>Opening hours</h3>
+<ul class="hours">
+<li>
+<span>Monday</span>
+<span>Closed</span>
+</li>
+<li>
+<span>Tuesday – Sunday</span>
+<span>5:30pm – 11:00pm</span>
+</li>
+</ul>
+        <p class="menu-note">Please check with us about allergens.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+<div class="foot-brand">Bengal Blue</div>
+<div class="foot-meta">Contemporary Indian &amp; Bangladeshi · Aylesbury</div>
+</div>
+    <div class="socials">
+<a href="https://www.facebook.com/BengalBlueAylesbury1" target="_blank" rel="noopener" aria-label="Bengal Blue on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+<a href="https://www.instagram.com/bengal_blue_aylesbury" target="_blank" rel="noopener" aria-label="Bengal Blue on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+</div>
+  </div>
+  <div class="wrap foot-bottom">
+<span>17–19 Walton Road, Aylesbury HP21 7SR</span>
+</div>
+</footer>
+<script>
+
+(function(){
+  var b=document.querySelector('.burger'),d=document.getElementById('drawer');
+  if(b&&d){
+    function set(open){b.setAttribute('aria-expanded',open?'true':'false');d.classList.toggle('open',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+    d.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});
+    window.addEventListener('resize',function(){if(window.innerWidth>960)set(false);});
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function(group){
+    var tabs=[].slice.call(group.querySelectorAll('[role="tab"]'));
+    function activate(t){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){activate(t);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+        if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+        if(n){e.preventDefault();activate(n);n.focus();}
+      });
+    });
+  });
+  document.querySelectorAll('form[data-mailto]').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var lines=[];
+      f.querySelectorAll('input,select,textarea').forEach(function(el){
+        if(!el.name)return;
+        var lab=f.querySelector('label[for="'+el.id+'"]');
+        lines.push((lab?lab.textContent.trim():el.name)+': '+el.value);
+      });
+      var subject=f.getAttribute('data-subject')||'Table request';
+      window.location.href='mailto:'+f.getAttribute('data-mailto')+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+      var s=f.querySelector('.form-status');
+      if(s)s.textContent='Your email app should open with your request ready to send. You can also call us on '+f.getAttribute('data-phone')+'.';
+    });
+  });
+})();
+
+</script>
+</body>
+</html>
